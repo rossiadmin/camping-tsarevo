@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import AccommodationCard from '../components/AccommodationCard.astro';
+import Tiles from '../components/Tiles.astro';
+import CTA from '../components/CTA.astro';
+import { getDict, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = getDict(lang);
+const p = d.campers;
+---
+<Base lang={lang} page="campers" title={p.title} description={p.description}>
+  <Hero a={p.h1a} b={p.h1b} text={p.text} />
+  <section class="ap-sec" style="padding-top:20px">
+    <div class="ap-w ap-types">
+      <AccommodationCard code="caravan" lang={lang} />
+      <AccommodationCard code="camper" lang={lang} />
+    </div>
+  </section>
+  <Tiles a={p.tilesA} b={p.tilesB} items={p.tiles} />
+  <CTA lang={lang} />
+</Base>

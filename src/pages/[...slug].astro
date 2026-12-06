@@ -1,0 +1,36 @@
+---
+// Една страница-шаблон генерира всички адреси на всички езици:
+//   /  /bungalows/ …            (български)
+//   /en/  /en/bungalows/ …      (английски) и т.н.
+import { locales, pageKeys, defaultLang, type Lang, type PageKey } from '../i18n';
+import Home from '../views/Home.astro';
+import Bungalows from '../views/Bungalows.astro';
+import Apartments from '../views/Apartments.astro';
+import Campers from '../views/Campers.astro';
+import Pool from '../views/Pool.astro';
+import Prices from '../views/Prices.astro';
+import Contact from '../views/Contact.astro';
+
+export function getStaticPaths() {
+  return locales.flatMap((lang) =>
+    pageKeys.map((page) => {
+      // Адресът без подпапката на сайта: '' / 'pool' / 'en' / 'en/pool'
+      const slug = [lang === defaultLang ? '' : lang, page].filter(Boolean).join('/');
+      return { params: { slug: slug || undefined }, props: { lang, page } };
+    }),
+  );
+}
+
+const { lang, page } = Astro.props as { lang: Lang; page: PageKey };
+const views = {
+  '': Home,
+  bungalows: Bungalows,
+  apartments: Apartments,
+  campers: Campers,
+  pool: Pool,
+  prices: Prices,
+  contact: Contact,
+};
+const View = views[page];
+---
+<View lang={lang} />

@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import CallButton from '../components/CallButton.astro';
+import { site } from '../data/site';
+import { getDict, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = getDict(lang);
+const p = d.contact;
+---
+<Base lang={lang} page="contact" title={p.title} description={p.description}>
+  <Hero a={p.h1a} b={p.h1b} text={p.text} />
+  <section class="ap-sec" style="padding-top:20px">
+    <div class="ap-w">
+      <div class="ap-contact">
+        <div class="ap-tile"><div class="ap-ico" aria-hidden="true"></div><b>{d.ui.phone}</b>{site.phones.map((t) => <a class="ap-tel" href={t.href}>{t.label}</a>)}</div>
+        <div class="ap-tile"><div class="ap-ico" aria-hidden="true"></div><b>{d.ui.email}</b><a href={site.emailHref}>{site.email}</a></div>
+        <div class="ap-tile"><div class="ap-ico" aria-hidden="true"></div><b>{d.ui.address}</b><span>{d.ui.location}</span></div>
+      </div>
+      <div class="btn-row" style="margin-top:36px">
+        <CallButton lang={lang} />
+        <a class="ap-btn ap-out" href={site.emailHref}>{d.ui.writeUs}</a>
+      </div>
+    </div>
+  </section>
+</Base>

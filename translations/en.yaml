@@ -1,0 +1,422 @@
+# =====================================================================
+#  Camping Tsarevo – all website text in ENGLISH
+# =====================================================================
+#
+#  bg.yaml (Bulgarian) is the original. This file has exactly the same
+#  names and the same number of items in every list.
+#
+#  HOW TO EDIT:
+#   - Change only the text AFTER the colon.  title: Prices
+#   - Never change the names BEFORE the colon (title:, h1a:, b:, s: …).
+#   - Keep the spaces at the start of each line exactly as they are.
+#   - Lines starting with "-" are list items. Keep the same number of items.
+#   - Text inside "double quotes" must stay inside the quotes.
+#     Use quotes when a text contains ": " (colon + space) or starts with "&".
+#   - Lines starting with # are notes for you; they are not shown on the site.
+#
+#  Short names used below:
+#   h1a + h1b = page heading; h1b is shown in italic colour on a new line
+#   b = big number/word, s = small text under it
+#   t = title, p = text, desc = short description
+# ---------------------------------------------------------------------
+
+htmlLang: en   # do not change
+siteName: Camping Tsarevo
+place: Popski beach · first line by the sea
+description: Camping Tsarevo is right on the sea, between Tsarevo and Arapya. Bungalows, apartments, rooms, caravan and camper pitches and a salt-water pool.
+
+# --- Words used on every page (buttons, menu, footer, photo viewer) ---
+ui:
+  call: Call us ↗
+  menu: Menu
+  skip: Skip to content
+  phone: Phone
+  email: Email
+  address: Where we are
+  location: First line by the beach, between Tsarevo and Arapya
+  photo: Photo
+  of: of
+  close: Close
+  prev: Previous photo
+  next: Next photo
+  from: From
+  perNight: per night
+  language: Language
+  pages: Pages
+  contacts: Contact
+  rights: All rights reserved.
+  footerText: A first-line campsite between Tsarevo and Arapya.
+  writeUs: Write to us
+  notFoundTitle: Page not found
+  notFoundText: The page you are looking for does not exist or has moved.
+  backHome: Back to home
+
+# --- Main menu ---
+nav:
+  home: Home
+  bungalows: Bungalows
+  apartments: Hotel rooms
+  campers: Caravans & campers
+  pool: Pool
+  prices: Prices
+  contact: Contact
+
+# --- Dark "call us" band at the bottom of most pages (a + b = heading) ---
+cta:
+  a: Give us a call and
+  b: pick your dates.
+  text: Call or write to us and we will help you choose the right place for your holiday.
+
+# =====================================================================
+#  FRONT PAGE
+# =====================================================================
+home:
+  title: Camping Tsarevo – first line by the sea
+  h1a: Your summer
+  h1b: starts here.
+  text: The sea is only a step away. Bungalows, apartments and caravan pitches in the fresh air of the southern Black Sea coast.
+  btnStay: Explore accommodation ↗
+  # Descriptions of the 4 carousel photos (for blind visitors and Google)
+  heroAlt:
+    - The campsite from above, right by the sea
+    - The sun over the sea, seen from the campsite
+    - The pool and sun loungers at sunset
+    - The campsite and the beach from above
+  # The 3 white boxes with icons under the big photo
+  stats:
+    - b: 13 daa
+      s: right by the beach
+    - b: 25
+      s: bungalows
+    - b: 6×12 m
+      s: salt-water pool
+  introA: A campsite right on the shore,
+  introB: between Tsarevo and Arapya
+  p1: The campsite covers 13 decares (1.3 ha) on the first line by the beach, with easy access to the main road. You will find 25 bungalows, a hotel part with apartments and rooms, 26 caravan pitches and a camper area.
+  p2: After the beach, a pool with a sea view awaits, with sun loungers and umbrellas free of charge.
+  boxTitle: Everything in one place
+  box:
+    - First line by the sea
+    - Pool with a children’s section
+    - Guest parking
+    - Power, water and drain for caravans
+  cardsA: Choose how to
+  cardsB: spend your summer
+  # The 4 photo cards. "key" is technical – do not change it.
+  cards:
+    - key: bungalows
+      t: Bungalows
+      p: 25 bungalows for 4–6 guests, on the first line and in the second and third rows.
+    - key: apartments
+      t: Hotel rooms
+      p: A VIP apartment, one-bedroom apartments and double rooms.
+    - key: campers
+      t: Caravans & campers
+      p: Pitches with power, water and drain, service buildings and washing machines.
+    - key: pool
+      t: Pool
+      p: A 6×12 m salt-water pool with a view of the sea.
+
+# =====================================================================
+#  BUNGALOWS PAGE
+# =====================================================================
+bungalows:
+  title: Bungalows
+  description: Bungalows for 4–6 guests on the first line by the sea at Camping Tsarevo.
+  h1a: Bungalows
+  h1b: a step from the sea
+  text: Twenty-five bungalows in three locations – on the first line and in the second and third rows. Each has air conditioning, a bathroom and an equipped kitchen.
+  compareA: Compare the
+  compareB: bungalow types
+  # Comparison table: 3 columns; each row = label + 3 values
+  compare:
+    cols: ["Type 1 – first line", "Type 1 – second & third row", "Type 2"]
+    rows:
+      - label: Location
+        values: ["First line", "Second & third row", "Within the campsite"]
+      - label: Bedrooms
+        values: ["2 separate", "2 separate", "2, separate air conditioners"]
+      - label: Guests
+        values: ["4–6", "4–6", "up to 4"]
+      - label: Living room & kitchen
+        values: ["Yes, with sofa bed", "Yes, with sofa bed", "Equipped kitchen"]
+      - label: Bathroom & boiler
+        values: ["Yes", "Yes", "Yes"]
+      - label: Veranda
+        values: ["Table and 4 chairs", "Table and 4 chairs", "Wooden, with sofa and table"]
+      - label: Pool & parking
+        values: ["Yes", "Yes", "Yes"]
+        yes: true   # do not change (shows green ticks)
+
+# =====================================================================
+#  HOTEL PART PAGE (apartments and rooms)
+# =====================================================================
+apartments:
+  title: Hotel rooms & apartments
+  description: A VIP apartment, one-bedroom apartments and double rooms in the hotel part of Camping Tsarevo.
+  h1a: Hotel rooms
+  h1b: "& apartments"
+  text: "The hotel part of the campsite: one three-room VIP apartment, three one-bedroom apartments and two double rooms. All guests have access to the pool and parking."
+  compareA: Compare the
+  compareB: types of accommodation
+  compare:
+    cols: ["VIP apartment", "One-bedroom apartment", "Double room"]
+    rows:
+      - label: Location
+        values: ["First line", "Reception building", "Reception building"]
+      - label: Bedrooms
+        values: ["2", "1", "One room"]
+      - label: Guests
+        values: ["4–6", "2 (+2 on the sofa)", "2"]
+      - label: Bathroom
+        values: ["1", "1", "Own bathroom and WC"]
+      - label: Kitchen
+        values: ["Living room with equipped kitchen", "Living room with kitchen", "None"]
+      - label: Terrace
+        values: ["Large terrace over the sea", "Terrace or veranda", "None"]
+      - label: Pool & parking
+        values: ["Yes", "Yes", "Yes"]
+        yes: true   # do not change (shows green ticks)
+
+# =====================================================================
+#  CARAVANS & CAMPERS PAGE
+# =====================================================================
+campers:
+  title: Caravans & campers
+  description: Caravan and camper pitches with power, water and drain, on the first line by the sea at Camping Tsarevo.
+  h1a: Caravans
+  h1b: "& campers"
+  text: Pitches with power, water and drain, modern service buildings and washing machines. Pool access is included in the price.
+  tilesA: Everything you need
+  tilesB: for your stay
+  # 6 small boxes: t = title, s = text under it
+  tiles:
+    - t: Power
+      s: at every pitch
+    - t: Water & drain
+      s: at every pitch
+    - t: Service buildings
+      s: two, with toilets and showers
+    - t: Washing machines
+      s: for guests
+    - t: 6×7 m canopy
+      s: for seasonal rental of a caravan pitch
+    - t: Pool
+      s: included in the price
+
+# =====================================================================
+#  POOL PAGE
+# =====================================================================
+pool:
+  title: Pool
+  # Descriptions of the 4 pool photos, in the order they are shown
+  photoAlt:
+    - The pool with sun loungers and umbrellas at sunset, overlooking the sea
+    - The pool and the first-line bungalows
+    - Sunset over the sea, seen from the pool
+    - A beanbag with the campsite logo by the pool at sunset
+  description: A 6×12 m salt-water pool on the first line, with a sea view.
+  h1a: A pool
+  h1b: with a sea view
+  poolA: Cool off
+  poolB: after the beach
+  sub: The pool is on the first line and is available to all guests of the campsite.
+  facts:
+    - b: 6×12 m
+      s: size
+    - b: 1.40 m
+      s: depth
+    - b: Salt
+      s: salt hydrolysis
+  list:
+    - Children’s section
+    - Sun loungers and umbrellas – free to use
+    - Tables and chairs for coffee and drinks
+    - Sea view
+
+# =====================================================================
+#  PRICES PAGE
+# =====================================================================
+prices:
+  title: Prices
+  description: Accommodation prices at Camping Tsarevo.
+  h1a: Prices
+  h1b: "& conditions"
+  text: Current prices depend on the season and the number of guests. Call us and we will tell you the available dates and the best price.
+  cols: ["Accommodation", "Price from", "Note"]
+  note: Prices will be added before publishing.
+  # Each row: accommodation, price, note
+  rows:
+    - ["Bungalow, Type 1 – first line", "XX €", "per night"]
+    - ["Bungalow, Type 1 – second & third row", "XX €", "per night"]
+    - ["Bungalow, Type 2", "XX €", "per night"]
+    - ["VIP apartment", "XX €", "per night"]
+    - ["One-bedroom apartment", "XX €", "per night"]
+    - ["Double room", "XX €", "per night"]
+    - ["Caravan pitch", "XX €", "per night, pool included"]
+    - ["Camper pitch", "XX €", "per night, pool included"]
+
+# =====================================================================
+#  CONTACT PAGE
+# =====================================================================
+contact:
+  title: Contact
+  description: Get in touch with Camping Tsarevo – phone, email and location.
+  h1a: Get in
+  h1b: touch
+  text: Call or write to us – we will gladly help you choose accommodation and dates.
+
+# =====================================================================
+#  ACCOMMODATION CARDS (photo gallery + text), used on the pages above
+#   badge = small label on the photo, label = name for the photo viewer,
+#   title, desc, facts (b + s), features = list with ticks
+# =====================================================================
+items:
+  b1:   # Bungalow Type 1 – first line
+    badge: TYPE 1
+    label: Bungalow Type 1 – first line
+    title: Type 1 – first line
+    desc: "Closest to the sea: two separate bedrooms and a large living room with a sofa bed."
+    facts:
+      - b: 4–6
+        s: guests
+      - b: 2
+        s: bedrooms
+      - b: 1
+        s: bathroom
+    features:
+      - Two separate bedrooms
+      - Large living room with kitchen and a retractable sofa bed
+      - Air conditioning
+      - Fully equipped kitchen with dishes
+      - Bathroom with boiler
+      - Veranda with a table and four chairs
+      - Access to the pool and parking
+
+  b2:   # Bungalow Type 1 – second and third row
+    badge: TYPE 1
+    label: Bungalow Type 1 – second & third row
+    title: Type 1 – second & third row
+    desc: The same bungalow, a little further back – a short walk from the beach.
+    facts:
+      - b: 4–6
+        s: guests
+      - b: 2
+        s: bedrooms
+      - b: 1
+        s: bathroom
+    features:
+      - Two separate bedrooms
+      - Large living room with kitchen and a retractable sofa bed
+      - Air conditioning
+      - Fully equipped kitchen with dishes
+      - Bathroom with boiler
+      - Veranda with a table and four chairs
+      - Access to the pool and parking
+
+  b3:   # Bungalow Type 2
+    badge: TYPE 2
+    label: Bungalow Type 2
+    title: Type 2
+    desc: A cosy bungalow for a smaller group, with a wooden-deck veranda.
+    facts:
+      - b: up to 4
+        s: guests
+      - b: 2
+        s: bedrooms
+      - b: 1
+        s: bathroom
+    features:
+      - Two bedrooms with separate air conditioners (two single beds or one double)
+      - Bathroom with boiler
+      - Equipped kitchen
+      - Wooden-deck veranda with a sofa and a small table
+      - Access to the pool and parking
+
+  vip:   # VIP apartment
+    badge: VIP
+    label: VIP apartment
+    title: VIP apartment
+    desc: On the first line, with a large terrace hanging over the sea.
+    facts:
+      - b: 4–6
+        s: guests
+      - b: 2
+        s: bedrooms
+      - b: 1
+        s: bathroom
+    features:
+      - First line by the sea
+      - Two bedrooms and one bathroom
+      - Living room with equipped kitchen and a sofa bed
+      - Large terrace over the sea, with table and chairs
+      - Access to the pool and parking
+
+  apt:   # One-bedroom apartment
+    badge: APARTMENT
+    label: One-bedroom apartment
+    title: One-bedroom apartment
+    desc: Three apartments in the reception building, in the upper part of the campsite.
+    facts:
+      - b: 2 (+2)
+        s: guests
+      - b: 1
+        s: bedroom
+      - b: 1
+        s: bathroom
+    features:
+      - Two on the first floor with a terrace, one on the ground floor with a veranda facing the sea
+      - Living room with kitchen and a sofa bed
+      - Bathroom
+      - Access to the pool and parking
+
+  room:   # Double room
+    badge: ROOM
+    label: Double room
+    title: Double room
+    desc: Two rooms in the reception building – no kitchen, with their own bathroom and WC.
+    facts:
+      - b: 2
+        s: guests
+      - b: 1
+        s: bathroom
+    features:
+      - Own bathroom and WC
+      - Double bed (can be split into two single beds)
+      - Wardrobe, dresser and nightstands
+      - TV
+      - No kitchen
+      - Access to the pool and parking
+
+  caravan:   # Caravan pitches
+    badge: CARAVANS
+    label: Caravan pitches
+    title: Caravan pitches
+    desc: 26 pitches with power, water and drain; seasonal rental under a canopy is available.
+    facts:
+      - b: 26
+        s: pitches
+      - b: 6×7 m
+        s: canopy
+    features:
+      - Power, water and drain at every pitch
+      - Built canopy of 6×7 m for seasonal rental
+      - Two service buildings with modern bathrooms, toilets and showers
+      - Washing machines
+      - Pool access included in the price
+
+  camper:   # Camper area
+    badge: CAMPERS
+    label: Camper area
+    title: Camper area
+    desc: A camper area with all the amenities and access to the pool.
+    facts:
+      - b: 25
+        s: pitches
+      - b: 2
+        s: service buildings
+    features:
+      - Power, water and drain at every pitch
+      - Two service buildings with modern bathrooms, toilets and showers
+      - Washing machines
+      - Pool access included in the price

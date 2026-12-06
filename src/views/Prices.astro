@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import CTA from '../components/CTA.astro';
+import { getDict, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const p = getDict(lang).prices;
+---
+<Base lang={lang} page="prices" title={p.title} description={p.description}>
+  <Hero a={p.h1a} b={p.h1b} text={p.text} />
+  <section class="ap-sec" style="padding-top:20px">
+    <div class="ap-w">
+      <div class="ap-tbl">
+        <table>
+          <thead><tr>{p.cols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+          <tbody>
+            {p.rows.map((r) => (
+              <tr>
+                <th scope="row">{r[0]}</th>
+                <td data-label={p.cols[1]}>{r[1]}</td>
+                <td data-label={p.cols[2]}>{r[2]}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="ap-sub" style="margin-top:20px">{p.note}</p>
+    </div>
+  </section>
+  <CTA lang={lang} />
+</Base>

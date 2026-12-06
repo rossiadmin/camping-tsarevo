@@ -1,0 +1,26 @@
+---
+interface Row { label: string; values: string[]; yes?: boolean }
+interface Props { a: string; b: string; cols: string[]; rows: Row[] }
+const { a, b, cols, rows } = Astro.props;
+---
+<section class="ap-sec">
+  <div class="ap-w">
+    <h2 class="ap-h2">{a} <em>{b}</em></h2>
+    <div class="ap-sub"></div>
+    <div class="ap-tbl">
+      <table>
+        <thead>
+          <tr><th scope="col"></th>{cols.map((c) => <th scope="col">{c}</th>)}</tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr>
+              <th scope="row">{r.label}</th>
+              {r.values.map((v, i) => <td data-label={cols[i]} class={r.yes ? 'ap-yes' : undefined}>{v}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>

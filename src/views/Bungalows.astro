@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import AccommodationCard from '../components/AccommodationCard.astro';
+import CompareTable from '../components/CompareTable.astro';
+import CTA from '../components/CTA.astro';
+import { getDict, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = getDict(lang);
+const p = d.bungalows;
+---
+<Base lang={lang} page="bungalows" title={p.title} description={p.description}>
+  <Hero a={p.h1a} b={p.h1b} text={p.text} />
+  <section class="ap-sec" style="padding-top:20px">
+    <div class="ap-w ap-types">
+      <AccommodationCard code="b1" lang={lang} />
+      <AccommodationCard code="b2" lang={lang} />
+      <AccommodationCard code="b3" lang={lang} />
+    </div>
+  </section>
+  <CompareTable a={p.compareA} b={p.compareB} cols={p.compare.cols} rows={p.compare.rows} />
+  <CTA lang={lang} />
+</Base>

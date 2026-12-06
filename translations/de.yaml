@@ -1,0 +1,422 @@
+# =====================================================================
+#  Camping Tsarevo – all website text in GERMAN (Deutsch)
+# =====================================================================
+#
+#  bg.yaml (Bulgarian) is the original. This file has exactly the same
+#  names and the same number of items in every list.
+#
+#  HOW TO EDIT:
+#   - Change only the text AFTER the colon.  title: Preise
+#   - Never change the names BEFORE the colon (title:, h1a:, b:, s: …).
+#   - Keep the spaces at the start of each line exactly as they are.
+#   - Lines starting with "-" are list items. Keep the same number of items.
+#   - Text inside "double quotes" must stay inside the quotes.
+#     Use quotes when a text contains ": " (colon + space) or starts with "&".
+#   - Lines starting with # are notes for you; they are not shown on the site.
+#
+#  Short names used below:
+#   h1a + h1b = page heading; h1b is shown in italic colour on a new line
+#   b = big number/word, s = small text under it
+#   t = title, p = text, desc = short description
+# ---------------------------------------------------------------------
+
+htmlLang: de   # do not change
+siteName: Camping Tsarevo
+place: Popski-Strand · erste Reihe am Meer
+description: Camping Tsarevo liegt direkt am Meer, zwischen Tsarevo und Arapya. Bungalows, Apartments, Zimmer, Stellplätze für Wohnwagen und Wohnmobile und ein Salzwasser-Pool.
+
+# --- Words used on every page (buttons, menu, footer, photo viewer) ---
+ui:
+  call: Rufen Sie an ↗
+  menu: Menü
+  skip: Zum Inhalt springen
+  phone: Telefon
+  email: E-Mail
+  address: So finden Sie uns
+  location: Erste Reihe am Strand, zwischen Tsarevo und Arapya
+  photo: Foto
+  of: von
+  close: Schließen
+  prev: Vorheriges Foto
+  next: Nächstes Foto
+  from: Ab
+  perNight: pro Nacht
+  language: Sprache
+  pages: Seiten
+  contacts: Kontakt
+  rights: Alle Rechte vorbehalten.
+  footerText: Campingplatz in erster Reihe, zwischen Tsarevo und Arapya.
+  writeUs: Schreiben Sie uns
+  notFoundTitle: Seite nicht gefunden
+  notFoundText: Die gesuchte Seite existiert nicht oder wurde verschoben.
+  backHome: Zur Startseite
+
+# --- Main menu ---
+nav:
+  home: Start
+  bungalows: Bungalows
+  apartments: Hotelteil
+  campers: Wohnwagen & Wohnmobile
+  pool: Pool
+  prices: Preise
+  contact: Kontakt
+
+# --- Dark "call us" band at the bottom of most pages (a + b = heading) ---
+cta:
+  a: Rufen Sie an und
+  b: wählen Sie Ihre Daten.
+  text: Rufen Sie uns an oder schreiben Sie uns, und wir helfen Ihnen, den passenden Platz für Ihren Urlaub zu finden.
+
+# =====================================================================
+#  FRONT PAGE
+# =====================================================================
+home:
+  title: Camping Tsarevo – erste Reihe am Meer
+  h1a: Hier beginnt
+  h1b: Ihr Sommer.
+  text: Das Meer ist nur einen Schritt entfernt. Bungalows, Apartments und Stellplätze für Wohnwagen in der frischen Luft der südlichen Schwarzmeerküste.
+  btnStay: Unterkünfte ansehen ↗
+  # Descriptions of the 4 carousel photos (for blind visitors and Google)
+  heroAlt:
+    - Der Campingplatz aus der Luft, direkt am Meer
+    - Die Sonne über dem Meer, vom Campingplatz aus gesehen
+    - Der Pool mit Sonnenliegen bei Sonnenuntergang
+    - Der Campingplatz und der Strand aus der Luft
+  # The 3 white boxes with icons under the big photo
+  stats:
+    - b: 13 Dekar
+      s: direkt am Strand
+    - b: 25
+      s: Bungalows
+    - b: 6×12 m
+      s: Salzwasser-Pool
+  introA: Ein Campingplatz direkt am Ufer,
+  introB: zwischen Tsarevo und Arapya
+  p1: Der Campingplatz erstreckt sich über 13 Dekar (1,3 ha) in erster Reihe am Strand, mit einfacher Anbindung an die Hauptstraße. Sie finden hier 25 Bungalows, einen Hotelteil mit Apartments und Zimmern, 26 Stellplätze für Wohnwagen und einen Bereich für Wohnmobile.
+  p2: Nach dem Strand wartet ein Pool mit Meerblick, Sonnenliegen und Sonnenschirme sind kostenlos.
+  boxTitle: Alles an einem Ort
+  box:
+    - Erste Reihe am Meer
+    - Pool mit Kinderbereich
+    - Parkplatz für Gäste
+    - Strom, Wasser und Abwasser für Wohnwagen
+  cardsA: Wählen Sie, wie Sie
+  cardsB: Ihren Sommer verbringen
+  # The 4 photo cards. "key" is technical – do not change it.
+  cards:
+    - key: bungalows
+      t: Bungalows
+      p: 25 Bungalows für 4–6 Gäste, in erster Reihe sowie in zweiter und dritter Reihe.
+    - key: apartments
+      t: Hotelteil
+      p: Ein VIP-Apartment, Apartments mit einem Schlafzimmer und Doppelzimmer.
+    - key: campers
+      t: Wohnwagen & Wohnmobile
+      p: Stellplätze mit Strom, Wasser und Abwasser, Sanitärgebäude und Waschmaschinen.
+    - key: pool
+      t: Pool
+      p: Ein 6×12 m großer Salzwasser-Pool mit Blick aufs Meer.
+
+# =====================================================================
+#  BUNGALOWS PAGE
+# =====================================================================
+bungalows:
+  title: Bungalows
+  description: Bungalows für 4–6 Gäste in erster Reihe am Meer im Camping Tsarevo.
+  h1a: Bungalows
+  h1b: einen Schritt vom Meer
+  text: Fünfundzwanzig Bungalows in drei Lagen – in erster Reihe sowie in zweiter und dritter Reihe. Jeder hat Klimaanlage, Bad und eine ausgestattete Küche.
+  compareA: Vergleichen Sie die
+  compareB: Bungalow-Typen
+  # Comparison table: 3 columns; each row = label + 3 values
+  compare:
+    cols: ["Typ 1 – erste Reihe", "Typ 1 – zweite & dritte Reihe", "Typ 2"]
+    rows:
+      - label: Lage
+        values: ["Erste Reihe", "Zweite & dritte Reihe", "Auf dem Campingplatz"]
+      - label: Schlafzimmer
+        values: ["2 getrennte", "2 getrennte", "2, mit getrennten Klimaanlagen"]
+      - label: Gäste
+        values: ["4–6", "4–6", "bis zu 4"]
+      - label: Wohnzimmer & Küche
+        values: ["Ja, mit Schlafsofa", "Ja, mit Schlafsofa", "Ausgestattete Küche"]
+      - label: Bad & Boiler
+        values: ["Ja", "Ja", "Ja"]
+      - label: Veranda
+        values: ["Tisch und 4 Stühle", "Tisch und 4 Stühle", "Aus Holz, mit Sofa und Tisch"]
+      - label: Pool & Parkplatz
+        values: ["Ja", "Ja", "Ja"]
+        yes: true   # do not change (shows green ticks)
+
+# =====================================================================
+#  HOTEL PART PAGE (apartments and rooms)
+# =====================================================================
+apartments:
+  title: Hotelteil – Apartments & Zimmer
+  description: Ein VIP-Apartment, Apartments mit einem Schlafzimmer und Doppelzimmer im Hotelteil des Camping Tsarevo.
+  h1a: Hotelteil
+  h1b: Apartments & Zimmer
+  text: "Der Hotelteil des Campingplatzes: ein VIP-Apartment mit drei Zimmern, drei Apartments mit einem Schlafzimmer und zwei Doppelzimmer. Alle Gäste nutzen Pool und Parkplatz."
+  compareA: Vergleichen Sie die
+  compareB: Unterkunftsarten
+  compare:
+    cols: ["VIP-Apartment", "Apartment mit einem Schlafzimmer", "Doppelzimmer"]
+    rows:
+      - label: Lage
+        values: ["Erste Reihe", "Rezeptionsgebäude", "Rezeptionsgebäude"]
+      - label: Schlafzimmer
+        values: ["2", "1", "Ein Zimmer"]
+      - label: Gäste
+        values: ["4–6", "2 (+2 auf dem Sofa)", "2"]
+      - label: Bad
+        values: ["1", "1", "Eigenes Bad und WC"]
+      - label: Küche
+        values: ["Wohnzimmer mit ausgestatteter Küche", "Wohnzimmer mit Küche", "Keine"]
+      - label: Terrasse
+        values: ["Große Terrasse über dem Meer", "Terrasse oder Veranda", "Keine"]
+      - label: Pool & Parkplatz
+        values: ["Ja", "Ja", "Ja"]
+        yes: true   # do not change (shows green ticks)
+
+# =====================================================================
+#  CARAVANS & CAMPERS PAGE
+# =====================================================================
+campers:
+  title: Wohnwagen & Wohnmobile
+  description: Stellplätze für Wohnwagen und Wohnmobile mit Strom, Wasser und Abwasser, in erster Reihe am Meer im Camping Tsarevo.
+  h1a: Wohnwagen
+  h1b: "& Wohnmobile"
+  text: Stellplätze mit Strom, Wasser und Abwasser, moderne Sanitärgebäude und Waschmaschinen. Der Poolzugang ist im Preis enthalten.
+  tilesA: Alles, was Sie
+  tilesB: für Ihren Aufenthalt brauchen
+  # 6 small boxes: t = title, s = text under it
+  tiles:
+    - t: Strom
+      s: an jedem Stellplatz
+    - t: Wasser & Abwasser
+      s: an jedem Stellplatz
+    - t: Sanitärgebäude
+      s: zwei, mit Toiletten und Duschen
+    - t: Waschmaschinen
+      s: für Gäste
+    - t: Überdachung 6×7 m
+      s: für die Saisonmiete eines Wohnwagenplatzes
+    - t: Pool
+      s: im Preis enthalten
+
+# =====================================================================
+#  POOL PAGE
+# =====================================================================
+pool:
+  title: Pool
+  # Descriptions of the 4 pool photos, in the order they are shown
+  photoAlt:
+    - Der Pool mit Sonnenliegen und Schirmen bei Sonnenuntergang, mit Blick aufs Meer
+    - Der Pool und die Bungalows in erster Reihe
+    - Sonnenuntergang über dem Meer, vom Pool aus gesehen
+    - Ein Sitzsack mit dem Logo des Campingplatzes am Pool bei Sonnenuntergang
+  description: Ein 6×12 m großer Salzwasser-Pool in erster Reihe, mit Meerblick.
+  h1a: Ein Pool
+  h1b: mit Meerblick
+  poolA: Erfrischen Sie sich
+  poolB: nach dem Strand
+  sub: Der Pool liegt in erster Reihe und steht allen Gästen des Campingplatzes zur Verfügung.
+  facts:
+    - b: 6×12 m
+      s: Größe
+    - b: 1,40 m
+      s: Tiefe
+    - b: Salz
+      s: Salzelektrolyse
+  list:
+    - Kinderbereich
+    - Sonnenliegen und Sonnenschirme – kostenlos nutzbar
+    - Tische und Stühle für Kaffee und Getränke
+    - Meerblick
+
+# =====================================================================
+#  PRICES PAGE
+# =====================================================================
+prices:
+  title: Preise
+  description: Unterkunftspreise im Camping Tsarevo.
+  h1a: Preise
+  h1b: "& Bedingungen"
+  text: Die aktuellen Preise hängen von der Saison und der Gästezahl ab. Rufen Sie uns an, und wir nennen Ihnen freie Termine und den besten Preis.
+  cols: ["Unterkunft", "Preis ab", "Hinweis"]
+  note: Die Preise werden vor der Veröffentlichung ergänzt.
+  # Each row: accommodation, price, note
+  rows:
+    - ["Bungalow, Typ 1 – erste Reihe", "XX €", "pro Nacht"]
+    - ["Bungalow, Typ 1 – zweite & dritte Reihe", "XX €", "pro Nacht"]
+    - ["Bungalow, Typ 2", "XX €", "pro Nacht"]
+    - ["VIP-Apartment", "XX €", "pro Nacht"]
+    - ["Apartment mit einem Schlafzimmer", "XX €", "pro Nacht"]
+    - ["Doppelzimmer", "XX €", "pro Nacht"]
+    - ["Wohnwagenplatz", "XX €", "pro Nacht, Pool inklusive"]
+    - ["Wohnmobilplatz", "XX €", "pro Nacht, Pool inklusive"]
+
+# =====================================================================
+#  CONTACT PAGE
+# =====================================================================
+contact:
+  title: Kontakt
+  description: Kontaktieren Sie das Camping Tsarevo – Telefon, E-Mail und Lage.
+  h1a: Nehmen Sie
+  h1b: Kontakt auf
+  text: Rufen Sie an oder schreiben Sie uns – wir helfen Ihnen gern bei der Wahl von Unterkunft und Terminen.
+
+# =====================================================================
+#  ACCOMMODATION CARDS (photo gallery + text), used on the pages above
+#   badge = small label on the photo, label = name for the photo viewer,
+#   title, desc, facts (b + s), features = list with ticks
+# =====================================================================
+items:
+  b1:   # Bungalow Type 1 – first line
+    badge: TYP 1
+    label: Bungalow Typ 1 – erste Reihe
+    title: Typ 1 – erste Reihe
+    desc: "Am nächsten am Meer: zwei getrennte Schlafzimmer und ein großes Wohnzimmer mit Schlafsofa."
+    facts:
+      - b: 4–6
+        s: Gäste
+      - b: 2
+        s: Schlafzimmer
+      - b: 1
+        s: Bad
+    features:
+      - Zwei getrennte Schlafzimmer
+      - Großes Wohnzimmer mit Küche und ausziehbarem Schlafsofa
+      - Klimaanlage
+      - Voll ausgestattete Küche mit Geschirr
+      - Bad mit Boiler
+      - Veranda mit Tisch und vier Stühlen
+      - Zugang zu Pool und Parkplatz
+
+  b2:   # Bungalow Type 1 – second and third row
+    badge: TYP 1
+    label: Bungalow Typ 1 – zweite & dritte Reihe
+    title: Typ 1 – zweite & dritte Reihe
+    desc: Derselbe Bungalow, etwas weiter hinten – nur ein kurzer Spaziergang zum Strand.
+    facts:
+      - b: 4–6
+        s: Gäste
+      - b: 2
+        s: Schlafzimmer
+      - b: 1
+        s: Bad
+    features:
+      - Zwei getrennte Schlafzimmer
+      - Großes Wohnzimmer mit Küche und ausziehbarem Schlafsofa
+      - Klimaanlage
+      - Voll ausgestattete Küche mit Geschirr
+      - Bad mit Boiler
+      - Veranda mit Tisch und vier Stühlen
+      - Zugang zu Pool und Parkplatz
+
+  b3:   # Bungalow Type 2
+    badge: TYP 2
+    label: Bungalow Typ 2
+    title: Typ 2
+    desc: Ein gemütlicher Bungalow für kleinere Gruppen, mit Holzveranda.
+    facts:
+      - b: bis 4
+        s: Gäste
+      - b: 2
+        s: Schlafzimmer
+      - b: 1
+        s: Bad
+    features:
+      - Zwei Schlafzimmer mit getrennten Klimaanlagen (zwei Einzelbetten oder ein Doppelbett)
+      - Bad mit Boiler
+      - Ausgestattete Küche
+      - Holzveranda mit Sofa und kleinem Tisch
+      - Zugang zu Pool und Parkplatz
+
+  vip:   # VIP apartment
+    badge: VIP
+    label: VIP-Apartment
+    title: VIP-Apartment
+    desc: In erster Reihe, mit einer großen Terrasse, die über dem Meer hängt.
+    facts:
+      - b: 4–6
+        s: Gäste
+      - b: 2
+        s: Schlafzimmer
+      - b: 1
+        s: Bad
+    features:
+      - Erste Reihe am Meer
+      - Zwei Schlafzimmer und ein Bad
+      - Wohnzimmer mit ausgestatteter Küche und Schlafsofa
+      - Große Terrasse über dem Meer, mit Tisch und Stühlen
+      - Zugang zu Pool und Parkplatz
+
+  apt:   # One-bedroom apartment
+    badge: APARTMENT
+    label: Apartment mit einem Schlafzimmer
+    title: Apartment mit einem Schlafzimmer
+    desc: Drei Apartments im Rezeptionsgebäude, im oberen Teil des Campingplatzes.
+    facts:
+      - b: 2 (+2)
+        s: Gäste
+      - b: 1
+        s: Schlafzimmer
+      - b: 1
+        s: Bad
+    features:
+      - Zwei im ersten Stock mit Terrasse, eines im Erdgeschoss mit Veranda zum Meer
+      - Wohnzimmer mit Küche und Schlafsofa
+      - Bad
+      - Zugang zu Pool und Parkplatz
+
+  room:   # Double room
+    badge: ZIMMER
+    label: Doppelzimmer
+    title: Doppelzimmer
+    desc: Zwei Zimmer im Rezeptionsgebäude – ohne Küche, mit eigenem Bad und WC.
+    facts:
+      - b: 2
+        s: Gäste
+      - b: 1
+        s: Bad
+    features:
+      - Eigenes Bad und WC
+      - Doppelbett (kann in zwei Einzelbetten getrennt werden)
+      - Kleiderschrank, Kommode und Nachttische
+      - Fernseher
+      - Ohne Küche
+      - Zugang zu Pool und Parkplatz
+
+  caravan:   # Caravan pitches
+    badge: WOHNWAGEN
+    label: Wohnwagenplätze
+    title: Wohnwagenplätze
+    desc: 26 Stellplätze mit Strom, Wasser und Abwasser; Saisonmiete unter einer Überdachung möglich.
+    facts:
+      - b: 26
+        s: Stellplätze
+      - b: 6×7 m
+        s: Überdachung
+    features:
+      - Strom, Wasser und Abwasser an jedem Stellplatz
+      - Gebaute Überdachung von 6×7 m für die Saisonmiete
+      - Zwei Sanitärgebäude mit modernen Bädern, Toiletten und Duschen
+      - Waschmaschinen
+      - Poolzugang im Preis enthalten
+
+  camper:   # Camper area
+    badge: WOHNMOBILE
+    label: Wohnmobilbereich
+    title: Wohnmobilbereich
+    desc: Ein Bereich für Wohnmobile mit allen Annehmlichkeiten und Zugang zum Pool.
+    facts:
+      - b: 25
+        s: Stellplätze
+      - b: 2
+        s: Sanitärgebäude
+    features:
+      - Strom, Wasser und Abwasser an jedem Stellplatz
+      - Zwei Sanitärgebäude mit modernen Bädern, Toiletten und Duschen
+      - Waschmaschinen
+      - Poolzugang im Preis enthalten

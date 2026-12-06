@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { getDict, pagePath, defaultLang } from '../i18n';
+
+const d = getDict(defaultLang);
+---
+<Base lang={defaultLang} page="" title={d.ui.notFoundTitle} noindex>
+  <section class="ap-hero">
+    <div class="ap-w">
+      <h1>404 <em>{d.ui.notFoundTitle}</em></h1>
+      <p>{d.ui.notFoundText}</p>
+      <p><a class="ap-btn ap-sea" href={pagePath(defaultLang)}>{d.ui.backHome}</a></p>
+    </div>
+  </section>
+</Base>

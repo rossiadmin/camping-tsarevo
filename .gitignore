@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+.env
+
+# Owner's original files (vector logos, full-size photos) – kept on this computer only,
+# never uploaded to the public GitHub repository. The site uses the copies in public/images/.
+resources/
+
+# Temporary design mockups and local tool settings
+mockups/
+public/mockups/
+.claude/settings.local.json

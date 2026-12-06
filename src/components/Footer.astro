@@ -1,0 +1,36 @@
+---
+import { site } from '../data/site';
+import { asset } from '../data/base';
+import { getDict, pagePath, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = getDict(lang);
+const year = new Date().getFullYear();
+const keys = ['bungalows', 'apartments', 'campers', 'pool', 'prices', 'contact'] as const;
+---
+<footer class="site-footer">
+  <div class="ap-w">
+    <div class="cols">
+      <div>
+        <div class="brand"><img src={asset('/logo-transparent.png')} alt="" width="50" height="46" /><span>{d.siteName}</span></div>
+        <p>{d.ui.footerText}</p>
+        <p>{d.ui.location}</p>
+      </div>
+      <div>
+        <h4>{d.ui.pages}</h4>
+        <ul>
+          {keys.map((k) => <li><a href={pagePath(lang, k)}>{d.nav[k]}</a></li>)}
+        </ul>
+      </div>
+      <div>
+        <h4>{d.ui.contacts}</h4>
+        {site.phones.map((t) => <p><a href={t.href}>{t.label}</a></p>)}
+        <p><a href={site.emailHref}>{site.email}</a></p>
+      </div>
+    </div>
+    <div class="base">
+      <span>© {year} {d.siteName}. {d.ui.rights}</span>
+    </div>
+  </div>
+</footer>

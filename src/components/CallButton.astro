@@ -1,0 +1,31 @@
+---
+// Бутон „Обадете се“ с падащо меню с двата телефона (site.phones).
+// Без JavaScript: <details>/<summary>. Повторно натискане затваря менюто.
+import { site } from '../data/site';
+import { getDict, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  variant?: 'ap-sea' | 'ap-sun' | 'ap-ghost'; // същите стилове като обикновените бутони
+  extra?: string;                              // допълнителен клас, напр. header-cta
+  up?: boolean;                                // менюто се отваря нагоре (в картите)
+}
+const { lang, variant = 'ap-sea', extra = '', up = false } = Astro.props;
+const d = getDict(lang);
+const label = d.ui.call.replace(/\s*↗\s*$/, '');
+---
+<details class:list={['ap-call', { 'ap-call-up': up }]}>
+  <summary class:list={['ap-btn', variant, extra]}>
+    {label}<span class="ap-call-chev" aria-hidden="true"></span>
+  </summary>
+  <ul class="ap-call-menu">
+    {site.phones.map((t) => (
+      <li>
+        <a href={t.href}>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" /></svg>
+          {t.label}
+        </a>
+      </li>
+    ))}
+  </ul>
+</details>

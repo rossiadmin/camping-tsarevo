@@ -1,0 +1,422 @@
+# =====================================================================
+#  Camping Tsarevo – all website text in ROMANIAN (Română)
+# =====================================================================
+#
+#  bg.yaml (Bulgarian) is the original. This file has exactly the same
+#  names and the same number of items in every list.
+#
+#  HOW TO EDIT:
+#   - Change only the text AFTER the colon.  title: Prețuri
+#   - Never change the names BEFORE the colon (title:, h1a:, b:, s: …).
+#   - Keep the spaces at the start of each line exactly as they are.
+#   - Lines starting with "-" are list items. Keep the same number of items.
+#   - Text inside "double quotes" must stay inside the quotes.
+#     Use quotes when a text contains ": " (colon + space) or starts with "&".
+#   - Lines starting with # are notes for you; they are not shown on the site.
+#
+#  Short names used below:
+#   h1a + h1b = page heading; h1b is shown in italic colour on a new line
+#   b = big number/word, s = small text under it
+#   t = title, p = text, desc = short description
+# ---------------------------------------------------------------------
+
+htmlLang: ro   # do not change
+siteName: Camping Tsarevo
+place: Plaja Popski · prima linie la mare
+description: Camping Tsarevo se află chiar pe malul mării, între Tsarevo și Arapya. Bungalouri, apartamente, camere, locuri pentru rulote și autorulote și o piscină cu apă sărată.
+
+# --- Words used on every page (buttons, menu, footer, photo viewer) ---
+ui:
+  call: Sunați-ne ↗
+  menu: Meniu
+  skip: Treci la conținut
+  phone: Telefon
+  email: E-mail
+  address: Unde ne aflăm
+  location: Prima linie la plajă, între Tsarevo și Arapya
+  photo: Fotografia
+  of: din
+  close: Închide
+  prev: Fotografia anterioară
+  next: Fotografia următoare
+  from: De la
+  perNight: pe noapte
+  language: Limba
+  pages: Pagini
+  contacts: Contact
+  rights: Toate drepturile rezervate.
+  footerText: Camping pe prima linie, între Tsarevo și Arapya.
+  writeUs: Scrieți-ne
+  notFoundTitle: Pagina nu a fost găsită
+  notFoundText: Pagina căutată nu există sau a fost mutată.
+  backHome: Înapoi la pagina principală
+
+# --- Main menu ---
+nav:
+  home: Acasă
+  bungalows: Bungalouri
+  apartments: Zona hotelieră
+  campers: Rulote și autorulote
+  pool: Piscină
+  prices: Prețuri
+  contact: Contact
+
+# --- Dark "call us" band at the bottom of most pages (a + b = heading) ---
+cta:
+  a: Sunați-ne și
+  b: alegeți datele.
+  text: Sunați-ne sau scrieți-ne și vă ajutăm să alegeți locul potrivit pentru vacanța dumneavoastră.
+
+# =====================================================================
+#  FRONT PAGE
+# =====================================================================
+home:
+  title: Camping Tsarevo – prima linie la mare
+  h1a: Aici începe
+  h1b: vara voastră.
+  text: Marea este la doar un pas. Bungalouri, apartamente și locuri pentru rulote în aerul proaspăt al litoralului sudic al Mării Negre.
+  btnStay: Vedeți cazarea ↗
+  # Descriptions of the 4 carousel photos (for blind visitors and Google)
+  heroAlt:
+    - Campingul văzut de sus, chiar lângă mare
+    - Soarele deasupra mării, văzut din camping
+    - Piscina cu șezlonguri la apus
+    - Campingul și plaja văzute de sus
+  # The 3 white boxes with icons under the big photo
+  stats:
+    - b: 13 decare
+      s: chiar lângă plajă
+    - b: 25
+      s: bungalouri
+    - b: 6×12 m
+      s: piscină cu apă sărată
+  introA: Un camping chiar pe mal,
+  introB: între Tsarevo și Arapya
+  p1: Campingul se întinde pe 13 decare (1,3 ha) pe prima linie la plajă, cu acces ușor la drumul principal. Aici găsiți 25 de bungalouri, o parte hotelieră cu apartamente și camere, 26 de locuri pentru rulote și o zonă pentru autorulote.
+  p2: După plajă vă așteaptă o piscină cu vedere la mare, cu șezlonguri și umbrele gratuite.
+  boxTitle: Totul într-un singur loc
+  box:
+    - Prima linie la mare
+    - Piscină cu zonă pentru copii
+    - Parcare pentru oaspeți
+    - Curent, apă și canalizare pentru rulote
+  cardsA: Alegeți cum să
+  cardsB: vă petreceți vara
+  # The 4 photo cards. "key" is technical – do not change it.
+  cards:
+    - key: bungalows
+      t: Bungalouri
+      p: 25 de bungalouri pentru 4–6 oaspeți, pe prima linie și în rândurile al doilea și al treilea.
+    - key: apartments
+      t: Zona hotelieră
+      p: Un apartament VIP, apartamente cu un dormitor și camere duble.
+    - key: campers
+      t: Rulote și autorulote
+      p: Locuri cu curent, apă și canalizare, clădiri sanitare și mașini de spălat.
+    - key: pool
+      t: Piscină
+      p: O piscină cu apă sărată de 6×12 m, cu vedere la mare.
+
+# =====================================================================
+#  BUNGALOWS PAGE
+# =====================================================================
+bungalows:
+  title: Bungalouri
+  description: Bungalouri pentru 4–6 oaspeți, pe prima linie la mare, în Camping Tsarevo.
+  h1a: Bungalouri
+  h1b: la un pas de mare
+  text: Douăzeci și cinci de bungalouri în trei amplasamente – pe prima linie și în rândurile al doilea și al treilea. Fiecare are aer condiționat, baie și bucătărie utilată.
+  compareA: Comparați
+  compareB: tipurile de bungalouri
+  # Comparison table: 3 columns; each row = label + 3 values
+  compare:
+    cols: ["Tip 1 – prima linie", "Tip 1 – rândul 2 și 3", "Tip 2"]
+    rows:
+      - label: Amplasare
+        values: ["Prima linie", "Rândul 2 și 3", "În incinta campingului"]
+      - label: Dormitoare
+        values: ["2 separate", "2 separate", "2, cu aere condiționate separate"]
+      - label: Oaspeți
+        values: ["4–6", "4–6", "până la 4"]
+      - label: Living și bucătărie
+        values: ["Da, cu canapea extensibilă", "Da, cu canapea extensibilă", "Bucătărie utilată"]
+      - label: Baie și boiler
+        values: ["Da", "Da", "Da"]
+      - label: Verandă
+        values: ["Masă și 4 scaune", "Masă și 4 scaune", "Din lemn, cu canapea și masă"]
+      - label: Piscină și parcare
+        values: ["Da", "Da", "Da"]
+        yes: true   # do not change (shows green ticks)
+
+# =====================================================================
+#  HOTEL PART PAGE (apartments and rooms)
+# =====================================================================
+apartments:
+  title: Zona hotelieră – apartamente și camere
+  description: Un apartament VIP, apartamente cu un dormitor și camere duble în partea hotelieră a Camping Tsarevo.
+  h1a: Zona hotelieră
+  h1b: apartamente și camere
+  text: "Partea hotelieră a campingului: un apartament VIP cu trei camere, trei apartamente cu un dormitor și două camere duble. Toți oaspeții au acces la piscină și la parcare."
+  compareA: Comparați
+  compareB: tipurile de cazare
+  compare:
+    cols: ["Apartament VIP", "Apartament cu un dormitor", "Cameră dublă"]
+    rows:
+      - label: Amplasare
+        values: ["Prima linie", "Clădirea recepției", "Clădirea recepției"]
+      - label: Dormitoare
+        values: ["2", "1", "O cameră"]
+      - label: Oaspeți
+        values: ["4–6", "2 (+2 pe canapea)", "2"]
+      - label: Baie
+        values: ["1", "1", "Baie și WC proprii"]
+      - label: Bucătărie
+        values: ["Living cu bucătărie utilată", "Living cu bucătărie", "Nu"]
+      - label: Terasă
+        values: ["Terasă mare deasupra mării", "Terasă sau verandă", "Nu"]
+      - label: Piscină și parcare
+        values: ["Da", "Da", "Da"]
+        yes: true   # do not change (shows green ticks)
+
+# =====================================================================
+#  CARAVANS & CAMPERS PAGE
+# =====================================================================
+campers:
+  title: Rulote și autorulote
+  description: Locuri pentru rulote și autorulote cu curent, apă și canalizare, pe prima linie la mare, în Camping Tsarevo.
+  h1a: Rulote
+  h1b: și autorulote
+  text: Locuri cu curent, apă și canalizare, clădiri sanitare moderne și mașini de spălat. Accesul la piscină este inclus în preț.
+  tilesA: Tot ce vă trebuie
+  tilesB: pentru sejurul dumneavoastră
+  # 6 small boxes: t = title, s = text under it
+  tiles:
+    - t: Curent electric
+      s: la fiecare loc
+    - t: Apă și canalizare
+      s: la fiecare loc
+    - t: Clădiri sanitare
+      s: două, cu toalete și dușuri
+    - t: Mașini de spălat
+      s: pentru oaspeți
+    - t: Copertină 6×7 m
+      s: pentru închirierea sezonieră a unui loc pentru rulotă
+    - t: Piscină
+      s: inclusă în preț
+
+# =====================================================================
+#  POOL PAGE
+# =====================================================================
+pool:
+  title: Piscină
+  # Descriptions of the 4 pool photos, in the order they are shown
+  photoAlt:
+    - Piscina cu șezlonguri și umbrele la apus, cu vedere la mare
+    - Piscina și bungalourile din prima linie
+    - Apus deasupra mării, văzut de la piscină
+    - Un puf cu logoul campingului lângă piscină, la apus
+  description: O piscină cu apă sărată de 6×12 m, pe prima linie, cu vedere la mare.
+  h1a: O piscină
+  h1b: cu vedere la mare
+  poolA: Răcoriți-vă
+  poolB: după plajă
+  sub: Piscina se află pe prima linie și este la dispoziția tuturor oaspeților campingului.
+  facts:
+    - b: 6×12 m
+      s: dimensiuni
+    - b: 1,40 m
+      s: adâncime
+    - b: Sare
+      s: hidroliză salină
+  list:
+    - Zonă pentru copii
+    - Șezlonguri și umbrele – gratuite
+    - Mese și scaune pentru cafea și băuturi
+    - Vedere la mare
+
+# =====================================================================
+#  PRICES PAGE
+# =====================================================================
+prices:
+  title: Prețuri
+  description: Prețurile cazării în Camping Tsarevo.
+  h1a: Prețuri
+  h1b: și condiții
+  text: Prețurile actuale depind de sezon și de numărul de oaspeți. Sunați-ne și vă spunem datele libere și cel mai bun preț.
+  cols: ["Cazare", "Preț de la", "Observații"]
+  note: Prețurile vor fi adăugate înainte de publicare.
+  # Each row: accommodation, price, note
+  rows:
+    - ["Bungalou, Tip 1 – prima linie", "XX €", "pe noapte"]
+    - ["Bungalou, Tip 1 – rândul 2 și 3", "XX €", "pe noapte"]
+    - ["Bungalou, Tip 2", "XX €", "pe noapte"]
+    - ["Apartament VIP", "XX €", "pe noapte"]
+    - ["Apartament cu un dormitor", "XX €", "pe noapte"]
+    - ["Cameră dublă", "XX €", "pe noapte"]
+    - ["Loc pentru rulotă", "XX €", "pe noapte, piscina inclusă"]
+    - ["Loc pentru autorulotă", "XX €", "pe noapte, piscina inclusă"]
+
+# =====================================================================
+#  CONTACT PAGE
+# =====================================================================
+contact:
+  title: Contact
+  description: Contactați Camping Tsarevo – telefon, e-mail și locație.
+  h1a: Luați legătura
+  h1b: cu noi
+  text: Sunați-ne sau scrieți-ne – vă ajutăm cu plăcere să alegeți cazarea și datele.
+
+# =====================================================================
+#  ACCOMMODATION CARDS (photo gallery + text), used on the pages above
+#   badge = small label on the photo, label = name for the photo viewer,
+#   title, desc, facts (b + s), features = list with ticks
+# =====================================================================
+items:
+  b1:   # Bungalow Type 1 – first line
+    badge: TIP 1
+    label: Bungalou Tip 1 – prima linie
+    title: Tip 1 – prima linie
+    desc: "Cel mai aproape de mare: două dormitoare separate și un living mare cu canapea extensibilă."
+    facts:
+      - b: 4–6
+        s: oaspeți
+      - b: 2
+        s: dormitoare
+      - b: 1
+        s: baie
+    features:
+      - Două dormitoare separate
+      - Living mare cu bucătărie și canapea extensibilă
+      - Aer condiționat
+      - Bucătărie complet utilată, cu veselă
+      - Baie cu boiler
+      - Verandă cu masă și patru scaune
+      - Acces la piscină și parcare
+
+  b2:   # Bungalow Type 1 – second and third row
+    badge: TIP 1
+    label: Bungalou Tip 1 – rândul 2 și 3
+    title: Tip 1 – rândul 2 și 3
+    desc: Același bungalou, ceva mai în interior – la mică distanță de plajă.
+    facts:
+      - b: 4–6
+        s: oaspeți
+      - b: 2
+        s: dormitoare
+      - b: 1
+        s: baie
+    features:
+      - Două dormitoare separate
+      - Living mare cu bucătărie și canapea extensibilă
+      - Aer condiționat
+      - Bucătărie complet utilată, cu veselă
+      - Baie cu boiler
+      - Verandă cu masă și patru scaune
+      - Acces la piscină și parcare
+
+  b3:   # Bungalow Type 2
+    badge: TIP 2
+    label: Bungalou Tip 2
+    title: Tip 2
+    desc: Un bungalou confortabil pentru un grup mai mic, cu verandă din lemn.
+    facts:
+      - b: până la 4
+        s: oaspeți
+      - b: 2
+        s: dormitoare
+      - b: 1
+        s: baie
+    features:
+      - Două dormitoare cu aere condiționate separate (două paturi single sau unul dublu)
+      - Baie cu boiler
+      - Bucătărie utilată
+      - Verandă din lemn cu canapea și masă mică
+      - Acces la piscină și parcare
+
+  vip:   # VIP apartment
+    badge: VIP
+    label: Apartament VIP
+    title: Apartament VIP
+    desc: Pe prima linie, cu o terasă mare suspendată deasupra mării.
+    facts:
+      - b: 4–6
+        s: oaspeți
+      - b: 2
+        s: dormitoare
+      - b: 1
+        s: baie
+    features:
+      - Prima linie la mare
+      - Două dormitoare și o baie
+      - Living cu bucătărie utilată și canapea extensibilă
+      - Terasă mare deasupra mării, cu masă și scaune
+      - Acces la piscină și parcare
+
+  apt:   # One-bedroom apartment
+    badge: APARTAMENT
+    label: Apartament cu un dormitor
+    title: Apartament cu un dormitor
+    desc: Trei apartamente în clădirea recepției, în partea de sus a campingului.
+    facts:
+      - b: 2 (+2)
+        s: oaspeți
+      - b: 1
+        s: dormitor
+      - b: 1
+        s: baie
+    features:
+      - Două la etajul întâi, cu terasă, unul la parter, cu verandă spre mare
+      - Living cu bucătărie și canapea extensibilă
+      - Baie
+      - Acces la piscină și parcare
+
+  room:   # Double room
+    badge: CAMERĂ
+    label: Cameră dublă
+    title: Cameră dublă
+    desc: Două camere în clădirea recepției – fără bucătărie, cu baie și WC proprii.
+    facts:
+      - b: 2
+        s: oaspeți
+      - b: 1
+        s: baie
+    features:
+      - Baie și WC proprii
+      - Pat dublu (poate fi separat în două paturi single)
+      - Dulap, comodă și noptiere
+      - Televizor
+      - Fără bucătărie
+      - Acces la piscină și parcare
+
+  caravan:   # Caravan pitches
+    badge: RULOTE
+    label: Locuri pentru rulote
+    title: Locuri pentru rulote
+    desc: 26 de locuri cu curent, apă și canalizare; posibilitate de închiriere sezonieră sub copertină.
+    facts:
+      - b: 26
+        s: locuri
+      - b: 6×7 m
+        s: copertină
+    features:
+      - Curent, apă și canalizare la fiecare loc
+      - Copertină construită de 6×7 m pentru închiriere sezonieră
+      - Două clădiri sanitare cu băi, toalete și dușuri moderne
+      - Mașini de spălat
+      - Accesul la piscină este inclus în preț
+
+  camper:   # Camper area
+    badge: AUTORULOTE
+    label: Zona pentru autorulote
+    title: Zona pentru autorulote
+    desc: O zonă pentru autorulote, cu toate facilitățile și acces la piscină.
+    facts:
+      - b: 25
+        s: locuri
+      - b: 2
+        s: clădiri sanitare
+    features:
+      - Curent, apă și canalizare la fiecare loc
+      - Două clădiri sanitare cu băi, toalete și dușuri moderne
+      - Mașini de spălat
+      - Accesul la piscină este inclus în preț

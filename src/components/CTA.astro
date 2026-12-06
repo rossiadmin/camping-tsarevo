@@ -1,0 +1,19 @@
+---
+import { site } from '../data/site';
+import CallButton from './CallButton.astro';
+import { getDict, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = getDict(lang);
+---
+<section class="ap-sec ap-cta">
+  <div class="ap-w">
+    <h2 class="ap-h2">{d.cta.a} <em>{d.cta.b}</em></h2>
+    <p>{d.cta.text}</p>
+    <div class="btn-row">
+      <CallButton lang={lang} variant="ap-sun" />
+      <a class="ap-btn ap-out" href={site.emailHref}>{d.ui.writeUs}</a>
+    </div>
+  </div>
+</section>

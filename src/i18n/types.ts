@@ -1,0 +1,66 @@
+// Структура на текстовете в translations/*.yaml (еднаква за всички езици).
+// Ако добавите ново поле в bg.yaml, добавете го и тук, и в другите езици.
+
+type Fact = { b: string; s: string };
+type CompareTable = {
+  cols: string[];
+  rows: { label: string; values: string[]; yes?: boolean }[];
+};
+type Item = {
+  badge: string;
+  label: string;
+  title: string;
+  desc: string;
+  facts: Fact[];
+  features: string[];
+};
+
+export interface Dict {
+  htmlLang: string;
+  siteName: string;
+  place: string;
+  description: string;
+  ui: {
+    call: string; menu: string; skip: string; phone: string; email: string; address: string;
+    location: string; photo: string; of: string; close: string; prev: string; next: string;
+    from: string; perNight: string; language: string; pages: string; contacts: string;
+    rights: string; footerText: string; writeUs: string; notFoundTitle: string;
+    notFoundText: string; backHome: string;
+  };
+  nav: {
+    home: string; bungalows: string; apartments: string; campers: string;
+    pool: string; prices: string; contact: string;
+  };
+  cta: { a: string; b: string; text: string };
+  home: {
+    title: string; h1a: string; h1b: string; text: string; btnStay: string;
+    heroAlt: string[];
+    stats: Fact[];
+    introA: string; introB: string; p1: string; p2: string;
+    boxTitle: string; box: string[];
+    cardsA: string; cardsB: string;
+    cards: { key: string; t: string; p: string }[];
+  };
+  bungalows: {
+    title: string; description: string; h1a: string; h1b: string; text: string;
+    compareA: string; compareB: string; compare: CompareTable;
+  };
+  apartments: {
+    title: string; description: string; h1a: string; h1b: string; text: string;
+    compareA: string; compareB: string; compare: CompareTable;
+  };
+  campers: {
+    title: string; description: string; h1a: string; h1b: string; text: string;
+    tilesA: string; tilesB: string; tiles: { t: string; s: string }[];
+  };
+  pool: {
+    title: string; photoAlt: string[]; description: string; h1a: string; h1b: string;
+    poolA: string; poolB: string; sub: string; facts: Fact[]; list: string[];
+  };
+  prices: {
+    title: string; description: string; h1a: string; h1b: string; text: string;
+    cols: string[]; note: string; rows: string[][];
+  };
+  contact: { title: string; description: string; h1a: string; h1b: string; text: string };
+  items: Record<'b1' | 'b2' | 'b3' | 'vip' | 'apt' | 'room' | 'caravan' | 'camper', Item>;
+}

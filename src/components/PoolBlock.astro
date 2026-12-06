@@ -1,0 +1,41 @@
+---
+// Страница „Басейн“: списък с удобства + галерия; кликване отваря снимката на цял екран (само CSS, :target)
+import { poolPhotos } from '../data/photos';
+import { getDict, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = getDict(lang);
+const p = d.pool;
+const ui = d.ui;
+const total = poolPhotos.length;
+const id = (n: number) => `pool-${n}`;
+---
+<section class="ap-sec pool-info">
+  <div class="ap-w">
+    <h2 class="ap-h2">{p.poolA} <em>{p.poolB}</em></h2>
+    <ul class="ap-list pool-list">
+      {p.list.map((i) => <li>{i}</li>)}
+    </ul>
+    <div class="pool-gal">
+      {poolPhotos.map((src, i) => (
+        <a href={`#${id(i + 1)}`} style={`background-image:url(${src})`} aria-label={`${p.photoAlt[i]} – ${ui.photo} ${i + 1} ${ui.of} ${total}`}></a>
+      ))}
+    </div>
+  </div>
+</section>
+{poolPhotos.map((src, i) => {
+  const n = i + 1;
+  const prev = n === 1 ? total : n - 1;
+  const next = n === total ? 1 : n + 1;
+  return (
+    <div class="ap-lbx" id={id(n)} role="dialog" aria-label={`${p.title} – ${ui.photo} ${n} ${ui.of} ${total}`}>
+      <a class="ap-lbx-bg" href="#!" aria-label={ui.close}></a>
+      <img src={src} alt={p.photoAlt[i]} loading="lazy" />
+      <a class="ap-lbx-b ap-lbx-x" href="#!" aria-label={ui.close}>×</a>
+      <a class="ap-lbx-b ap-lbx-p" href={`#${id(prev)}`} aria-label={ui.prev}>‹</a>
+      <a class="ap-lbx-b ap-lbx-n" href={`#${id(next)}`} aria-label={ui.next}>›</a>
+      <div class="ap-lbx-c">{n} / {total}</div>
+    </div>
+  );
+})}

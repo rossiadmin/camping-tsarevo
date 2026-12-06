@@ -1,0 +1,56 @@
+---
+import { site } from '../data/site';
+import CallButton from './CallButton.astro';
+import { asset } from '../data/base';
+import { getDict, locales, langNames, pagePath, type Lang, type PageKey } from '../i18n';
+
+interface Props { lang: Lang; page: PageKey }
+const { lang, page } = Astro.props;
+const d = getDict(lang);
+const keys = ['', 'bungalows', 'apartments', 'campers', 'pool', 'prices', 'contact'] as const;
+const labels: Record<string, string> = {
+  '': d.nav.home,
+  bungalows: d.nav.bungalows,
+  apartments: d.nav.apartments,
+  campers: d.nav.campers,
+  pool: d.nav.pool,
+  prices: d.nav.prices,
+  contact: d.nav.contact,
+};
+---
+<div class="topbar">
+  <div class="ap-w">
+    <span class="topbar-place">{d.place}</span>
+    <div class="topbar-r">
+      {site.phones.map((t) => <a href={t.href}>{t.label}</a>)}
+      <a href={site.emailHref}>{site.email}</a>
+      <nav class="langs" aria-label={d.ui.language}>
+        {locales.map((l) => (
+          <a
+            href={pagePath(l, page)}
+            hreflang={l}
+            lang={l}
+            title={langNames[l]}
+            aria-current={l === lang ? 'true' : undefined}
+          >{l.toUpperCase()}</a>
+        ))}
+      </nav>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="ap-w">
+    <a class="brand" href={pagePath(lang)}>
+      <img src={asset('/logo-transparent.png')} alt="" width="50" height="46" />
+      <span>{d.siteName}</span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label={d.ui.menu} />
+    <label for="nav-toggle" class="burger" aria-hidden="true"><span></span><span></span><span></span></label>
+    <nav class="nav" aria-label={d.ui.menu}>
+      {keys.map((k) => (
+        <a href={pagePath(lang, k)} aria-current={k === page ? 'page' : undefined}>{labels[k]}</a>
+      ))}
+    </nav>
+    <CallButton lang={lang} extra="header-cta" />
+  </div>
+</header>

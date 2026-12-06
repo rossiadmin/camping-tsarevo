@@ -1,0 +1,10 @@
+---
+interface Props { a: string; b: string; text: string }
+const { a, b, text } = Astro.props;
+---
+<section class="ap-hero">
+  <div class="ap-w">
+    <h1>{a} <em>{b}</em></h1>
+    <p>{text}</p>
+  </div>
+</section>

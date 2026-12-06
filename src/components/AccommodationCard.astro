@@ -1,0 +1,77 @@
+---
+import CallButton from './CallButton.astro';
+import { photosFor } from '../data/photos';
+import { getDict, type Lang } from '../i18n';
+
+interface Props {
+  code: 'b1' | 'b2' | 'b3' | 'vip' | 'apt' | 'room' | 'caravan' | 'camper';
+  lang: Lang;
+  showPrice?: boolean;
+}
+const { code, lang, showPrice = true } = Astro.props;
+const d = getDict(lang);
+const ui = d.ui;
+const item = d.items[code];
+const photos = photosFor(code);
+const total = photos.length;
+const id = (n: number) => `lb-${code}-${n}`;
+const factsClass = item.facts.length === 2 ? 'f2' : item.facts.length === 3 ? 'f3' : '';
+---
+<article class="ap-card ap-room" id={code}>
+  <div class="ap-gal">
+    <div class="ap-stage">
+      {photos.map((src, i) => (
+        <a
+          class={`ap-slide ap-s${i + 1}`}
+          href={`#${id(i + 1)}`}
+          style={`background-image:url(${src})`}
+          aria-label={`${item.label} – ${ui.photo} ${i + 1} ${ui.of} ${total}`}
+        ></a>
+      ))}
+      <span class="ap-badge">{item.badge}</span>
+    </div>
+    <div class="ap-thumbs">
+      {photos.map((src, i) => (
+        <a
+          class={`ap-th ap-s${i + 1}`}
+          href={`#${id(i + 1)}`}
+          style={`background-image:url(${src})`}
+          aria-label={`${ui.photo} ${i + 1}`}
+        ></a>
+      ))}
+    </div>
+  </div>
+  <div class="ap-body">
+    <h2>{item.title}</h2>
+    <p>{item.desc}</p>
+    <div class={`ap-facts ${factsClass}`}>
+      {item.facts.map((f) => <div><b>{f.b}</b><small>{f.s}</small></div>)}
+    </div>
+    <ul class="ap-list">
+      {item.features.map((f) => <li>{f}</li>)}
+    </ul>
+    {showPrice && (
+      <div class="ap-foot">
+        <div class="ap-price">{ui.from} XX €<small>{ui.perNight}</small></div>
+        <div class="ap-btns">
+          <CallButton lang={lang} up />
+        </div>
+      </div>
+    )}
+  </div>
+</article>
+{photos.map((src, i) => {
+  const n = i + 1;
+  const prev = n === 1 ? total : n - 1;
+  const next = n === total ? 1 : n + 1;
+  return (
+    <div class="ap-lbx" id={id(n)} role="dialog" aria-label={`${item.label} – ${ui.photo} ${n} ${ui.of} ${total}`}>
+      <a class="ap-lbx-bg" href="#!" aria-label={ui.close}></a>
+      <img src={src} alt={`${item.label} – ${ui.photo} ${n}`} loading="lazy" />
+      <a class="ap-lbx-b ap-lbx-x" href="#!" aria-label={ui.close}>×</a>
+      <a class="ap-lbx-b ap-lbx-p" href={`#${id(prev)}`} aria-label={ui.prev}>‹</a>
+      <a class="ap-lbx-b ap-lbx-n" href={`#${id(next)}`} aria-label={ui.next}>›</a>
+      <div class="ap-lbx-c">{n} / {total}</div>
+    </div>
+  );
+})}

@@ -1,0 +1,15 @@
+---
+interface Props { a: string; b: string; items: { t: string; s: string }[] }
+const { a, b, items } = Astro.props;
+---
+<section class="ap-sec">
+  <div class="ap-w">
+    <h2 class="ap-h2">{a} <em>{b}</em></h2>
+    <div class="ap-sub"></div>
+    <div class="ap-grid">
+      {items.map((i) => (
+        <div class="ap-tile"><div class="ap-ico" aria-hidden="true"></div><b>{i.t}</b><span>{i.s}</span></div>
+      ))}
+    </div>
+  </div>
+</section>
