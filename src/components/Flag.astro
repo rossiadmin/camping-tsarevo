@@ -1,0 +1,33 @@
+---
+// Малко знаме (SVG – емоджи знамената не се виждат в Windows).
+// uid е нужно, защото британското знаме ползва clipPath с id.
+import type { Lang } from '../i18n';
+
+interface Props { lang: Lang; uid?: string }
+const { lang, uid = 'f' } = Astro.props;
+const c = `uk-${uid}`;
+---
+<span class="flag" aria-hidden="true">
+  {lang === 'bg' && (
+    <svg viewBox="0 0 5 3" preserveAspectRatio="none"><rect width="5" height="1" fill="#fff" /><rect y="1" width="5" height="1" fill="#00966e" /><rect y="2" width="5" height="1" fill="#d62612" /></svg>
+  )}
+  {lang === 'de' && (
+    <svg viewBox="0 0 5 3" preserveAspectRatio="none"><rect width="5" height="1" fill="#000" /><rect y="1" width="5" height="1" fill="#dd0000" /><rect y="2" width="5" height="1" fill="#ffce00" /></svg>
+  )}
+  {lang === 'fr' && (
+    <svg viewBox="0 0 3 2" preserveAspectRatio="none"><rect width="1" height="2" fill="#002654" /><rect x="1" width="1" height="2" fill="#fff" /><rect x="2" width="1" height="2" fill="#ce1126" /></svg>
+  )}
+  {lang === 'ro' && (
+    <svg viewBox="0 0 3 2" preserveAspectRatio="none"><rect width="1" height="2" fill="#002b7f" /><rect x="1" width="1" height="2" fill="#fcd116" /><rect x="2" width="1" height="2" fill="#ce1126" /></svg>
+  )}
+  {lang === 'en' && (
+    <svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice">
+      <clipPath id={c}><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z" /></clipPath>
+      <rect width="60" height="30" fill="#012169" />
+      <path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6" />
+      <path d="M0,0L60,30M60,0L0,30" clip-path={`url(#${c})`} stroke="#c8102e" stroke-width="4" />
+      <path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10" />
+      <path d="M30,0v30M0,15h60" stroke="#c8102e" stroke-width="6" />
+    </svg>
+  )}
+</span>

@@ -67,11 +67,28 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
 .ap-call-menu svg { flex: none; color: var(--em); }
 
 /* ---------- горна лента и хедър ---------- */
-.topbar { background: var(--sun); color: var(--dark); font-size: 15px; }
+.topbar { position: relative; z-index: 60; background: var(--sun); color: var(--dark); font-size: 15px; }
 .topbar .ap-w { display: flex; justify-content: space-between; align-items: center; gap: 8px 24px; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
 .topbar a:hover { text-decoration: underline; }
-.topbar-r { display: flex; gap: 8px 24px; flex-wrap: wrap; }
-@media (max-width: 760px) { .topbar-r { justify-content: center; gap: 4px 16px; } }
+.topbar-r { display: flex; align-items: center; gap: 8px 24px; flex-wrap: wrap; }
+
+/* Език: знаме + падащо меню (LangSwitch.astro, <details> без JS) */
+.flag { display: inline-flex; flex: none; width: 24px; height: 16px; border-radius: 3px; overflow: hidden; box-shadow: 0 0 0 1px rgba(14, 80, 99, .35); }
+.flag svg { width: 100%; height: 100%; display: block; }
+.lang-sw { position: relative; }
+.lang-sw > summary { list-style: none; display: flex; align-items: center; gap: 6px; padding: 3px 6px; border-radius: 8px; cursor: pointer; user-select: none; }
+.lang-sw > summary::-webkit-details-marker { display: none; }
+.lang-sw > summary:hover, .lang-sw[open] > summary { background: rgba(14, 80, 99, .1); }
+.lang-sw-chev { width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .2s; }
+.lang-sw[open] .lang-sw-chev { transform: translateY(1px) rotate(-135deg); }
+.lang-sw-menu { position: absolute; top: calc(100% + 6px); right: 0; min-width: 170px; padding: 6px; display: grid; gap: 2px; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 14px 40px rgba(14, 80, 99, .18); }
+.lang-sw-menu a { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 9px; color: var(--dark); font-weight: 600; white-space: nowrap; }
+.topbar .lang-sw-menu a:hover { text-decoration: none; background: var(--bg); }
+.lang-sw-menu a[aria-current="true"] { background: var(--bg); color: var(--em); font-weight: 800; }
+/* На телефон: само двата телефона и езикът (имейлът е в долната част и на „Контакти“) */
+@media (max-width: 760px) { .topbar-r { justify-content: center; gap: 4px 14px; } .topbar-mail { display: none; } }
+@media (max-width: 400px) { .topbar { font-size: 14px; } .topbar-r { gap: 4px 10px; } }
+@media (max-width: 370px) { .topbar { font-size: 13px; } .topbar-r { gap: 4px 8px; } }
 @media (max-width: 760px) { .topbar-place { display: none; } .topbar .ap-w { justify-content: center; } }
 
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; box-shadow: 0 1px 0 rgba(0, 0, 0, .08); }
@@ -289,8 +306,5 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
 }
 
 /* ---------- превключвател на езика ---------- */
-.langs { display: flex; gap: 2px; }
-.langs a { padding: 0 8px; font-weight: 700; border-radius: 6px; }
-.langs a[aria-current="true"] { background: var(--dark); color: #fff; }
 .ap-h2 + .ap-sub:empty { margin: 0 0 24px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

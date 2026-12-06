@@ -29,6 +29,7 @@ Owner: Bulgarian campsite "Къмпинг Царево" (campingtsarevo.com), Bl
 - Home hero = full-bleed auto-rotating photo carousel (4 photos, 6 s each, 24 s cycle, CSS keyframes only, no JS, honours prefers-reduced-motion) with teal overlay, transparent logo on the right, yellow progress bars.
 - No JavaScript for galleries/nav: CSS-only (checkbox nav, `:target` lightbox).
 - Two phone numbers, in this order: +359 882 654 945, +359 896 362 243 (`site.phones` in src/data/site.ts). Top bar, footer and Contact tile list both. Every call button is `CallButton.astro`: "Обадете се ▾" opening a dropdown with both numbers (owner chose option "A – dropdown"; CSS-only `<details>`, prop `up` opens it upwards inside accommodation cards) – no online booking.
+- Language switch in the yellow top bar = small flag of the current language + dropdown with flag and language name (LangSwitch.astro + Flag.astro, inline SVG flags because Windows doesn't show emoji flags; CSS-only `<details>`). Owner's request 2026-12-06.
 - Mobile-friendly comparison tables, one uniform page background, class prefix `ap-`.
 
 ## Content facts (from the owner)

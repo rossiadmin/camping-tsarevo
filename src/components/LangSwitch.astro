@@ -1,0 +1,26 @@
+---
+// Превключвател на езика в жълтата лента: знаме на текущия език + падащо меню
+// с всички езици. Без JavaScript (<details>), като бутона „Обадете се“.
+import Flag from './Flag.astro';
+import { getDict, locales, langNames, pagePath, type Lang, type PageKey } from '../i18n';
+
+interface Props { lang: Lang; page: PageKey }
+const { lang, page } = Astro.props;
+const d = getDict(lang);
+---
+<details class="lang-sw">
+  <summary aria-label={`${d.ui.language}: ${langNames[lang]}`} title={d.ui.language}>
+    <Flag lang={lang} uid="cur" />
+    <span class="lang-sw-chev" aria-hidden="true"></span>
+  </summary>
+  <nav class="lang-sw-menu" aria-label={d.ui.language}>
+    {locales.map((l) => (
+      <a
+        href={pagePath(l, page)}
+        hreflang={l}
+        lang={l}
+        aria-current={l === lang ? 'true' : undefined}
+      ><Flag lang={l} uid={l} />{langNames[l]}</a>
+    ))}
+  </nav>
+</details>

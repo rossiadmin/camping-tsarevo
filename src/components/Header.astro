@@ -1,8 +1,9 @@
 ---
 import { site } from '../data/site';
 import CallButton from './CallButton.astro';
+import LangSwitch from './LangSwitch.astro';
 import { asset } from '../data/base';
-import { getDict, locales, langNames, pagePath, type Lang, type PageKey } from '../i18n';
+import { getDict, pagePath, type Lang, type PageKey } from '../i18n';
 
 interface Props { lang: Lang; page: PageKey }
 const { lang, page } = Astro.props;
@@ -23,18 +24,8 @@ const labels: Record<string, string> = {
     <span class="topbar-place">{d.place}</span>
     <div class="topbar-r">
       {site.phones.map((t) => <a href={t.href}>{t.label}</a>)}
-      <a href={site.emailHref}>{site.email}</a>
-      <nav class="langs" aria-label={d.ui.language}>
-        {locales.map((l) => (
-          <a
-            href={pagePath(l, page)}
-            hreflang={l}
-            lang={l}
-            title={langNames[l]}
-            aria-current={l === lang ? 'true' : undefined}
-          >{l.toUpperCase()}</a>
-        ))}
-      </nav>
+      <a class="topbar-mail" href={site.emailHref}>{site.email}</a>
+      <LangSwitch lang={lang} page={page} />
     </div>
   </div>
 </div>
