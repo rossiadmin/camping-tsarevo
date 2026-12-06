@@ -240,22 +240,61 @@ pool:
 # =====================================================================
 prices:
   title: Tarifs
-  description: Tarifs des hébergements au Camping Tsarevo.
+  # {year} is replaced by the season year from src/data/prices.ts
+  description: "Tarifs de la saison {year} au Camping Tsarevo – bungalows, appartements, chambres et emplacements pour caravanes et camping-cars."
   h1a: Tarifs
   h1b: et conditions
-  text: Les tarifs en vigueur dépendent de la saison et du nombre de personnes. Appelez-nous, nous vous indiquerons les dates disponibles et le meilleur prix.
-  cols: ["Hébergement", "Prix à partir de", "Remarque"]
-  note: Les tarifs seront ajoutés avant la publication.
-  # Each row: accommodation, price, note
+  text: "Saison {year} · prix par nuit pour tout le bungalow, l'appartement ou la chambre, en euros."
+  # Table heads: accommodation, May/June/September, July–August
+  cols: ["Hébergement", "Mai, juin, septembre", "Juillet – août"]
+  # Group titles inside the table, in this order
+  groups: ["Bungalows", "Partie hôtel", "Caravanes et camping-cars", "Suppléments"]
+  # Small text under the one-price-for-the-season row
+  seasonLabel: "pour toute la saison"
+  # Table rows: t = name, s = small grey text after it. The PRICES are in src/data/prices.ts
   rows:
-    - ["Bungalow, Type 1 – première ligne", "XX €", "par nuit"]
-    - ["Bungalow, Type 1 – 2e et 3e rangées", "XX €", "par nuit"]
-    - ["Bungalow, Type 2", "XX €", "par nuit"]
-    - ["Appartement VIP", "XX €", "par nuit"]
-    - ["Appartement d’une chambre", "XX €", "par nuit"]
-    - ["Chambre double", "XX €", "par nuit"]
-    - ["Emplacement caravane", "XX €", "par nuit, piscine incluse"]
-    - ["Emplacement camping-car", "XX €", "par nuit, piscine incluse"]
+    b1:
+      t: "Type 1 – première ligne"
+      s: "4–6 personnes"
+    b2:
+      t: "Type 1 – deuxième et troisième rang"
+      s: "4–6 personnes"
+    b3:
+      t: "Type 2"
+      s: "jusqu'à 4 personnes"
+    vip:
+      t: "Appartement VIP, deux chambres"
+      s: "4–6 personnes"
+    apt:
+      t: "Appartement une chambre"
+      s: "2–4 personnes"
+    room:
+      t: "Chambre double"
+      s: "2 personnes"
+    pitch:
+      t: "Emplacement avec électricité et eau"
+      s: "jusqu'à 4 personnes"
+    extra:
+      t: "Chaque personne en plus"
+      s: "caravane ou camping-car"
+    season:
+      t: "Caravane pour toute la saison"
+      s: "emplacement avec auvent de 6×7 m, sans électricité ni eau"
+    pet:
+      t: "Animal jusqu'à 5 kg"
+      s: "par jour, en bungalow, appartement et chambre"
+  rulesA: "Bon"
+  rulesB: "à savoir"
+  # Rule cards under the table: t = title, s = text
+  rules:
+    - t: "Séjour minimum"
+      s: "5 nuits – Type 1 première ligne et appartement VIP. 3 nuits – tous les autres. Séjours plus courts à partir du 1er juin, selon les disponibilités."
+    - t: "Animaux"
+      s: "15 € par jour en bungalow et chambre, uniquement sur demande lors de la réservation. Gratuit avec votre camping-car ou caravane. Chiens jusqu'à 5 kg, de plus de 8 mois, avec passeport et vaccins, toujours en laisse. Pas d'accès à la piscine."
+    - t: "Réservation"
+      s: "Acompte de 50 % sous 3 jours ouvrés après notre confirmation. Le solde par virement jusqu'à 3 jours ouvrés avant l'arrivée, ou sur place avant 17h00."
+    - t: "Annulation"
+      s: "Jusqu'à 30 jours avant l'arrivée, l'acompte est remboursé intégralement. Après, et pour les séjours plus courts que le minimum, il n'est pas remboursé."
 
 # =====================================================================
 #  CONTACT PAGE

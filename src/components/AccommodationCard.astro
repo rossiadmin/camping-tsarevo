@@ -1,6 +1,7 @@
 ---
 import CallButton from './CallButton.astro';
 import { photosFor } from '../data/photos';
+import { fromPrice, euro } from '../data/prices';
 import { getDict, type Lang } from '../i18n';
 
 interface Props {
@@ -52,7 +53,7 @@ const factsClass = item.facts.length === 2 ? 'f2' : item.facts.length === 3 ? 'f
     </ul>
     {showPrice && (
       <div class="ap-foot">
-        <div class="ap-price">{ui.from} XX €<small>{ui.perNight}</small></div>
+        <div class="ap-price">{ui.from} {euro(fromPrice[code])}<small>{ui.perNight}</small></div>
         <div class="ap-btns">
           <CallButton lang={lang} up />
         </div>

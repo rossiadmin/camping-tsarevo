@@ -59,7 +59,10 @@ export interface Dict {
   };
   prices: {
     title: string; description: string; h1a: string; h1b: string; text: string;
-    cols: string[]; note: string; rows: string[][];
+    cols: string[]; groups: string[];
+    seasonLabel: string;
+    rows: Record<'b1' | 'b2' | 'b3' | 'vip' | 'apt' | 'room' | 'pitch' | 'extra' | 'season' | 'pet', { t: string; s: string }>;
+    rulesA: string; rulesB: string; rules: { t: string; s: string }[];
   };
   contact: { title: string; description: string; h1a: string; h1b: string; text: string };
   items: Record<'b1' | 'b2' | 'b3' | 'vip' | 'apt' | 'room' | 'caravan' | 'camper', Item>;

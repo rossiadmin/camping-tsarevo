@@ -239,22 +239,61 @@ pool:
 # =====================================================================
 prices:
   title: Prices
-  description: Accommodation prices at Camping Tsarevo.
+  # {year} is replaced by the season year from src/data/prices.ts
+  description: "Prices for the {year} season at Camping Tsarevo – bungalows, apartments, rooms and caravan and camper pitches."
   h1a: Prices
   h1b: "& conditions"
-  text: Current prices depend on the season and the number of guests. Call us and we will tell you the available dates and the best price.
-  cols: ["Accommodation", "Price from", "Note"]
-  note: Prices will be added before publishing.
-  # Each row: accommodation, price, note
+  text: "Season {year} · prices are per night for the whole bungalow, apartment or room, in euro."
+  # Table heads: accommodation, May/June/September, July–August
+  cols: ["Accommodation", "May, June, September", "July – August"]
+  # Group titles inside the table, in this order
+  groups: ["Bungalows", "Hotel rooms", "Caravans & campers", "Extras"]
+  # Small text under the one-price-for-the-season row
+  seasonLabel: "for the whole season"
+  # Table rows: t = name, s = small grey text after it. The PRICES are in src/data/prices.ts
   rows:
-    - ["Bungalow, Type 1 – first line", "XX €", "per night"]
-    - ["Bungalow, Type 1 – second & third row", "XX €", "per night"]
-    - ["Bungalow, Type 2", "XX €", "per night"]
-    - ["VIP apartment", "XX €", "per night"]
-    - ["One-bedroom apartment", "XX €", "per night"]
-    - ["Double room", "XX €", "per night"]
-    - ["Caravan pitch", "XX €", "per night, pool included"]
-    - ["Camper pitch", "XX €", "per night, pool included"]
+    b1:
+      t: "Type 1 – first line"
+      s: "4–6 guests"
+    b2:
+      t: "Type 1 – second & third row"
+      s: "4–6 guests"
+    b3:
+      t: "Type 2"
+      s: "up to 4 guests"
+    vip:
+      t: "VIP apartment, two bedrooms"
+      s: "4–6 guests"
+    apt:
+      t: "One-bedroom apartment"
+      s: "2–4 guests"
+    room:
+      t: "Double room"
+      s: "2 guests"
+    pitch:
+      t: "Pitch with power and water"
+      s: "up to 4 people"
+    extra:
+      t: "Each extra person"
+      s: "caravan or camper"
+    season:
+      t: "Caravan for the whole season"
+      s: "pitch with a 6×7 m canopy, power and water not included"
+    pet:
+      t: "Pet up to 5 kg"
+      s: "per day, in bungalows, apartments and rooms"
+  rulesA: "Good"
+  rulesB: "to know"
+  # Rule cards under the table: t = title, s = text
+  rules:
+    - t: "Minimum stay"
+      s: "5 nights – Type 1 first line and VIP apartment. 3 nights – all others. Shorter stays from 1 June, when dates are free."
+    - t: "Pets"
+      s: "15 € per day in bungalows and rooms, only if requested when booking. Free with your own camper or caravan. Dogs up to 5 kg, older than 8 months, with passport and vaccinations, always on a lead. No access to the pool."
+    - t: "Booking"
+      s: "50% deposit within 3 working days of our confirmation. The rest by bank transfer up to 3 working days before arrival, or on site by 17:00."
+    - t: "Cancellation"
+      s: "Up to 30 days before arrival the deposit is refunded in full. Later, and for stays shorter than the minimum, the deposit is not refunded."
 
 # =====================================================================
 #  CONTACT PAGE

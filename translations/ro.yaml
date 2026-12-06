@@ -239,22 +239,61 @@ pool:
 # =====================================================================
 prices:
   title: Prețuri
-  description: Prețurile cazării în Camping Tsarevo.
+  # {year} is replaced by the season year from src/data/prices.ts
+  description: "Prețuri pentru sezonul {year} la Camping Tsarevo – bungalouri, apartamente, camere și locuri pentru rulote și autorulote."
   h1a: Prețuri
   h1b: și condiții
-  text: Prețurile actuale depind de sezon și de numărul de oaspeți. Sunați-ne și vă spunem datele libere și cel mai bun preț.
-  cols: ["Cazare", "Preț de la", "Observații"]
-  note: Prețurile vor fi adăugate înainte de publicare.
-  # Each row: accommodation, price, note
+  text: "Sezonul {year} · prețul este pe noapte pentru tot bungaloul, apartamentul sau camera, în euro."
+  # Table heads: accommodation, May/June/September, July–August
+  cols: ["Cazare", "Mai, iunie, septembrie", "Iulie – august"]
+  # Group titles inside the table, in this order
+  groups: ["Bungalouri", "Zona hotelieră", "Rulote și autorulote", "Suplimente"]
+  # Small text under the one-price-for-the-season row
+  seasonLabel: "pentru tot sezonul"
+  # Table rows: t = name, s = small grey text after it. The PRICES are in src/data/prices.ts
   rows:
-    - ["Bungalou, Tip 1 – prima linie", "XX €", "pe noapte"]
-    - ["Bungalou, Tip 1 – rândul 2 și 3", "XX €", "pe noapte"]
-    - ["Bungalou, Tip 2", "XX €", "pe noapte"]
-    - ["Apartament VIP", "XX €", "pe noapte"]
-    - ["Apartament cu un dormitor", "XX €", "pe noapte"]
-    - ["Cameră dublă", "XX €", "pe noapte"]
-    - ["Loc pentru rulotă", "XX €", "pe noapte, piscina inclusă"]
-    - ["Loc pentru autorulotă", "XX €", "pe noapte, piscina inclusă"]
+    b1:
+      t: "Tip 1 – prima linie"
+      s: "4–6 persoane"
+    b2:
+      t: "Tip 1 – al doilea și al treilea rând"
+      s: "4–6 persoane"
+    b3:
+      t: "Tip 2"
+      s: "până la 4 persoane"
+    vip:
+      t: "Apartament VIP, două dormitoare"
+      s: "4–6 persoane"
+    apt:
+      t: "Apartament cu un dormitor"
+      s: "2–4 persoane"
+    room:
+      t: "Cameră dublă"
+      s: "2 persoane"
+    pitch:
+      t: "Loc cu curent și apă"
+      s: "până la 4 persoane"
+    extra:
+      t: "Fiecare persoană în plus"
+      s: "rulotă sau autorulotă"
+    season:
+      t: "Rulotă pentru tot sezonul"
+      s: "loc cu copertină de 6×7 m, fără curent și apă"
+    pet:
+      t: "Animal de companie până la 5 kg"
+      s: "pe zi, în bungalouri, apartamente și camere"
+  rulesA: "Bine"
+  rulesB: "de știut"
+  # Rule cards under the table: t = title, s = text
+  rules:
+    - t: "Sejur minim"
+      s: "5 nopți – Tip 1 prima linie și apartamentul VIP. 3 nopți – toate celelalte. Sejururi mai scurte după 1 iunie, în funcție de disponibilitate."
+    - t: "Animale de companie"
+      s: "15 € pe zi în bungalouri și camere, doar la cerere la rezervare. Gratuit cu autorulota sau rulota proprie. Câini de până la 5 kg, mai mari de 8 luni, cu pașaport și vaccinuri, mereu în lesă. Fără acces la piscină."
+    - t: "Rezervare"
+      s: "Avans de 50% în 3 zile lucrătoare de la confirmarea noastră. Restul prin transfer bancar până la 3 zile lucrătoare înainte de sosire sau la fața locului până la ora 17:00."
+    - t: "Anulare"
+      s: "Până la 30 de zile înainte de sosire avansul se returnează integral. După aceea, precum și pentru sejururi mai scurte decât minimul, avansul nu se returnează."
 
 # =====================================================================
 #  CONTACT PAGE

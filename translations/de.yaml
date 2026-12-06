@@ -239,22 +239,61 @@ pool:
 # =====================================================================
 prices:
   title: Preise
-  description: Unterkunftspreise im Camping Tsarevo.
+  # {year} is replaced by the season year from src/data/prices.ts
+  description: "Preise für die Saison {year} im Camping Tsarevo – Bungalows, Apartments, Zimmer und Stellplätze für Wohnwagen und Wohnmobile."
   h1a: Preise
   h1b: "& Bedingungen"
-  text: Die aktuellen Preise hängen von der Saison und der Gästezahl ab. Rufen Sie uns an, und wir nennen Ihnen freie Termine und den besten Preis.
-  cols: ["Unterkunft", "Preis ab", "Hinweis"]
-  note: Die Preise werden vor der Veröffentlichung ergänzt.
-  # Each row: accommodation, price, note
+  text: "Saison {year} · Preis pro Nacht für den ganzen Bungalow, das ganze Apartment oder Zimmer, in Euro."
+  # Table heads: accommodation, May/June/September, July–August
+  cols: ["Unterkunft", "Mai, Juni, September", "Juli – August"]
+  # Group titles inside the table, in this order
+  groups: ["Bungalows", "Hotelteil", "Wohnwagen & Wohnmobile", "Zuschläge"]
+  # Small text under the one-price-for-the-season row
+  seasonLabel: "für die ganze Saison"
+  # Table rows: t = name, s = small grey text after it. The PRICES are in src/data/prices.ts
   rows:
-    - ["Bungalow, Typ 1 – erste Reihe", "XX €", "pro Nacht"]
-    - ["Bungalow, Typ 1 – zweite & dritte Reihe", "XX €", "pro Nacht"]
-    - ["Bungalow, Typ 2", "XX €", "pro Nacht"]
-    - ["VIP-Apartment", "XX €", "pro Nacht"]
-    - ["Apartment mit einem Schlafzimmer", "XX €", "pro Nacht"]
-    - ["Doppelzimmer", "XX €", "pro Nacht"]
-    - ["Wohnwagenplatz", "XX €", "pro Nacht, Pool inklusive"]
-    - ["Wohnmobilplatz", "XX €", "pro Nacht, Pool inklusive"]
+    b1:
+      t: "Typ 1 – erste Reihe"
+      s: "4–6 Gäste"
+    b2:
+      t: "Typ 1 – zweite & dritte Reihe"
+      s: "4–6 Gäste"
+    b3:
+      t: "Typ 2"
+      s: "bis 4 Gäste"
+    vip:
+      t: "VIP-Apartment, zwei Schlafzimmer"
+      s: "4–6 Gäste"
+    apt:
+      t: "Apartment mit einem Schlafzimmer"
+      s: "2–4 Gäste"
+    room:
+      t: "Doppelzimmer"
+      s: "2 Gäste"
+    pitch:
+      t: "Stellplatz mit Strom und Wasser"
+      s: "bis 4 Personen"
+    extra:
+      t: "Jede weitere Person"
+      s: "Wohnwagen oder Wohnmobil"
+    season:
+      t: "Wohnwagen für die ganze Saison"
+      s: "Stellplatz mit Überdachung 6×7 m, ohne Strom und Wasser"
+    pet:
+      t: "Haustier bis 5 kg"
+      s: "pro Tag, in Bungalows, Apartments und Zimmern"
+  rulesA: "Gut"
+  rulesB: "zu wissen"
+  # Rule cards under the table: t = title, s = text
+  rules:
+    - t: "Mindestaufenthalt"
+      s: "5 Nächte – Typ 1 erste Reihe und VIP-Apartment. 3 Nächte – alle anderen. Kürzere Aufenthalte ab 1. Juni, wenn Termine frei sind."
+    - t: "Haustiere"
+      s: "15 € pro Tag in Bungalows und Zimmern, nur nach Anmeldung bei der Buchung. Kostenlos mit eigenem Wohnmobil oder Wohnwagen. Hunde bis 5 kg, älter als 8 Monate, mit Heimtierausweis und Impfungen, immer an der Leine. Kein Zugang zum Pool."
+    - t: "Buchung"
+      s: "50 % Anzahlung innerhalb von 3 Werktagen nach unserer Bestätigung. Der Rest per Überweisung bis 3 Werktage vor der Anreise oder vor Ort bis 17:00 Uhr."
+    - t: "Stornierung"
+      s: "Bis 30 Tage vor der Anreise wird die Anzahlung voll erstattet. Danach, und bei Aufenthalten unter dem Mindestaufenthalt, wird sie nicht erstattet."
 
 # =====================================================================
 #  CONTACT PAGE

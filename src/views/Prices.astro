@@ -2,31 +2,59 @@
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import CTA from '../components/CTA.astro';
+import RuleIcon from '../components/RuleIcon.astro';
+import { prices, seasonPrices, priceGroups, season, euro } from '../data/prices';
 import { getDict, type Lang } from '../i18n';
+
+// rule cards: icon per card (0 moon, 1 dog on a lead, 3 calendar ✓, 4 calendar ×)
+const ruleIcons = [0, 1, 3, 4];
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const p = getDict(lang).prices;
+const y = (s: string) => s.replaceAll('{year}', String(season));
 ---
-<Base lang={lang} page="prices" title={p.title} description={p.description}>
-  <Hero a={p.h1a} b={p.h1b} text={p.text} />
+<Base lang={lang} page="prices" title={p.title} description={y(p.description)}>
+  <Hero a={p.h1a} b={p.h1b} text={y(p.text)} />
   <section class="ap-sec" style="padding-top:20px">
     <div class="ap-w">
-      <div class="ap-tbl">
+      <div class="ap-tbl pr-tbl">
         <table>
-          <thead><tr>{p.cols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
-          <tbody>
-            {p.rows.map((r) => (
-              <tr>
-                <th scope="row">{r[0]}</th>
-                <td data-label={p.cols[1]}>{r[1]}</td>
-                <td data-label={p.cols[2]}>{r[2]}</td>
-              </tr>
-            ))}
-          </tbody>
+          <thead><tr>{p.cols.map((c, i) => <th scope="col" class={i ? 'pr-n' : undefined}>{c}</th>)}</tr></thead>
+          {priceGroups.map((codes, g) => (
+            <tbody>
+              <tr class="pr-g"><th colspan="3" scope="colgroup">{p.groups[g]}</th></tr>
+              {codes.map((c) => (
+                <tr>
+                  <th scope="row">{p.rows[c].t} <small>{p.rows[c].s}</small></th>
+                  {c in seasonPrices ? (
+                    <td class="pr-n pr-season" colspan="2" data-label={p.seasonLabel}>
+                      {euro(seasonPrices[c as keyof typeof seasonPrices])} <small>{p.seasonLabel}</small>
+                    </td>
+                  ) : (
+                    <>
+                      <td class="pr-n" data-label={p.cols[1]}>{euro(prices[c as keyof typeof prices].low)}</td>
+                      <td class="pr-n" data-label={p.cols[2]}>{euro(prices[c as keyof typeof prices].high)}</td>
+                    </>
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          ))}
         </table>
       </div>
-      <p class="ap-sub" style="margin-top:20px">{p.note}</p>
+    </div>
+  </section>
+
+  <section class="ap-sec" style="padding-top:0">
+    <div class="ap-w">
+      <h2 class="ap-h2">{p.rulesA} <em>{p.rulesB}</em></h2>
+      <div class="ap-sub"></div>
+      <div class="pr-rules">
+        {p.rules.map((r, i) => (
+          <div class="ap-tile"><RuleIcon n={ruleIcons[i] ?? 0} /><b>{r.t}</b><span>{r.s}</span></div>
+        ))}
+      </div>
     </div>
   </section>
   <CTA lang={lang} />
