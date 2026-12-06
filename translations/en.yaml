@@ -294,6 +294,33 @@ prices:
       s: "50% deposit within 3 working days of our confirmation. The rest by bank transfer up to 3 working days before arrival, or on site by 17:00."
     - t: "Cancellation"
       s: "Up to 30 days before arrival the deposit is refunded in full. Later, and for stays shorter than the minimum, the deposit is not refunded."
+  # Full booking & cancellation terms (section under the rule cards).
+  # k = bold start of the point (may be empty ""), s = rest of the text, sub = sub-points
+  terms:
+    a: "Booking"
+    b: "and cancellation terms"
+    cols:
+      - t: "Booking and payment"
+        items:
+          - k: "Deposit."
+            s: "Your booking is confirmed with a deposit of 50% of the total amount – or 100% for stays shorter than the minimum – paid by bank transfer within 3 working days of our confirmation. We send you the bank details with the confirmation."
+          - k: "The remaining 50%"
+            s: "is paid:"
+            sub:
+              - "A) by bank transfer, no later than 3 working days before the day of arrival; or"
+              - "B) in cash or by card on the day of arrival, by 17:00 (cash desk hours). If you arrive later, please pay the rest by bank transfer within the deadline in A."
+      - t: "Cancellation and changes"
+        items:
+          - k: "Up to 30 days"
+            s: "before the arrival date you can cancel your booking, and the deposit is refunded in full by bank transfer within 5 working days."
+          - k: "Less than 30 days"
+            s: "before arrival the deposit is not refunded."
+          - k: "Changes"
+            s: "to a booking are possible up to 30 days before arrival, if there are free places for the new dates."
+          - k: "Stays shorter than the minimum:"
+            s: "the deposit is not refunded and the booking cannot be changed."
+          - k: ""
+            s: "By paying the deposit you accept these booking and cancellation terms."
 
 # =====================================================================
 #  CONTACT PAGE

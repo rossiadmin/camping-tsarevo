@@ -294,6 +294,33 @@ prices:
       s: "Avans de 50% în 3 zile lucrătoare de la confirmarea noastră. Restul prin transfer bancar până la 3 zile lucrătoare înainte de sosire sau la fața locului până la ora 17:00."
     - t: "Anulare"
       s: "Până la 30 de zile înainte de sosire avansul se returnează integral. După aceea, precum și pentru sejururi mai scurte decât minimul, avansul nu se returnează."
+  # Full booking & cancellation terms (section under the rule cards).
+  # k = bold start of the point (may be empty ""), s = rest of the text, sub = sub-points
+  terms:
+    a: "Condiții de rezervare"
+    b: "și anulare"
+    cols:
+      - t: "Rezervare și plată"
+        items:
+          - k: "Avans."
+            s: "Rezervarea se confirmă cu un avans de 50% din suma totală – sau 100% pentru sejururi mai scurte decât minimul – plătit prin transfer bancar în 3 zile lucrătoare de la confirmarea noastră. Datele bancare vi le trimitem odată cu confirmarea."
+          - k: "Restul de 50%"
+            s: "se plătește:"
+            sub:
+              - "A) prin transfer bancar, cel târziu cu 3 zile lucrătoare înainte de ziua sosirii; sau"
+              - "B) numerar sau cu cardul în ziua sosirii, până la ora 17:00 (programul casei). Dacă sosiți mai târziu, vă rugăm să plătiți restul prin transfer bancar în termenul de la punctul A."
+      - t: "Anulare și modificare"
+        items:
+          - k: "Cu până la 30 de zile"
+            s: "înainte de data sosirii rezervarea poate fi anulată, iar avansul se returnează integral prin transfer bancar în 5 zile lucrătoare."
+          - k: "Cu mai puțin de 30 de zile"
+            s: "înainte de sosire avansul nu se returnează."
+          - k: "Modificarea"
+            s: "rezervării este posibilă cu până la 30 de zile înainte de sosire, dacă există locuri libere pentru noile date."
+          - k: "Sejururi mai scurte decât minimul:"
+            s: "avansul nu se returnează, iar rezervarea nu poate fi modificată."
+          - k: ""
+            s: "Prin plata avansului acceptați aceste condiții de rezervare și anulare."
 
 # =====================================================================
 #  CONTACT PAGE

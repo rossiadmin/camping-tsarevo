@@ -295,6 +295,33 @@ prices:
       s: "Acompte de 50 % sous 3 jours ouvrés après notre confirmation. Le solde par virement jusqu'à 3 jours ouvrés avant l'arrivée, ou sur place avant 17h00."
     - t: "Annulation"
       s: "Jusqu'à 30 jours avant l'arrivée, l'acompte est remboursé intégralement. Après, et pour les séjours plus courts que le minimum, il n'est pas remboursé."
+  # Full booking & cancellation terms (section under the rule cards).
+  # k = bold start of the point (may be empty ""), s = rest of the text, sub = sub-points
+  terms:
+    a: "Conditions de réservation"
+    b: "et d'annulation"
+    cols:
+      - t: "Réservation et paiement"
+        items:
+          - k: "Acompte."
+            s: "La réservation est confirmée par un acompte de 50 % du montant total – ou 100 % pour les séjours plus courts que le minimum – payé par virement sous 3 jours ouvrés après notre confirmation. Nous vous envoyons les coordonnées bancaires avec la confirmation."
+          - k: "Les 50 % restants"
+            s: "sont payés :"
+            sub:
+              - "A) par virement, au plus tard 3 jours ouvrés avant le jour d'arrivée ; ou"
+              - "B) en espèces ou par carte le jour d'arrivée, avant 17h00 (horaires de la caisse). Si vous arrivez plus tard, merci de régler le solde par virement dans le délai du point A."
+      - t: "Annulation et modification"
+        items:
+          - k: "Jusqu'à 30 jours"
+            s: "avant la date d'arrivée, la réservation peut être annulée et l'acompte est remboursé intégralement par virement sous 5 jours ouvrés."
+          - k: "Moins de 30 jours"
+            s: "avant l'arrivée, l'acompte n'est pas remboursé."
+          - k: "Modification"
+            s: "de la réservation possible jusqu'à 30 jours avant l'arrivée, s'il reste des places pour les nouvelles dates."
+          - k: "Séjours plus courts que le minimum :"
+            s: "l'acompte n'est pas remboursé et la réservation ne peut pas être modifiée."
+          - k: ""
+            s: "En payant l'acompte, vous acceptez ces conditions de réservation et d'annulation."
 
 # =====================================================================
 #  CONTACT PAGE

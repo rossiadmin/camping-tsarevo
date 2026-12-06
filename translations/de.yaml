@@ -294,6 +294,33 @@ prices:
       s: "50 % Anzahlung innerhalb von 3 Werktagen nach unserer Bestätigung. Der Rest per Überweisung bis 3 Werktage vor der Anreise oder vor Ort bis 17:00 Uhr."
     - t: "Stornierung"
       s: "Bis 30 Tage vor der Anreise wird die Anzahlung voll erstattet. Danach, und bei Aufenthalten unter dem Mindestaufenthalt, wird sie nicht erstattet."
+  # Full booking & cancellation terms (section under the rule cards).
+  # k = bold start of the point (may be empty ""), s = rest of the text, sub = sub-points
+  terms:
+    a: "Buchungs-"
+    b: "und Stornobedingungen"
+    cols:
+      - t: "Buchung und Zahlung"
+        items:
+          - k: "Anzahlung."
+            s: "Die Buchung wird mit einer Anzahlung von 50 % des Gesamtbetrags bestätigt – bzw. 100 % bei Aufenthalten unter dem Mindestaufenthalt –, zahlbar per Überweisung innerhalb von 3 Werktagen nach unserer Bestätigung. Die Bankverbindung senden wir Ihnen mit der Bestätigung."
+          - k: "Die restlichen 50 %"
+            s: "werden bezahlt:"
+            sub:
+              - "A) per Überweisung, spätestens 3 Werktage vor dem Anreisetag; oder"
+              - "B) bar oder mit Karte am Anreisetag bis 17:00 Uhr (Öffnungszeit der Kasse). Wenn Sie später anreisen, überweisen Sie bitte den Rest innerhalb der Frist unter A."
+      - t: "Stornierung und Änderung"
+        items:
+          - k: "Bis 30 Tage"
+            s: "vor dem Anreisetag kann die Buchung storniert werden; die Anzahlung wird innerhalb von 5 Werktagen per Überweisung voll erstattet."
+          - k: "Weniger als 30 Tage"
+            s: "vor der Anreise wird die Anzahlung nicht erstattet."
+          - k: "Änderungen"
+            s: "der Buchung sind bis 30 Tage vor der Anreise möglich, wenn für die neuen Daten Plätze frei sind."
+          - k: "Aufenthalte unter dem Mindestaufenthalt:"
+            s: "Die Anzahlung wird nicht erstattet und die Buchung kann nicht geändert werden."
+          - k: ""
+            s: "Mit der Zahlung der Anzahlung akzeptieren Sie diese Buchungs- und Stornobedingungen."
 
 # =====================================================================
 #  CONTACT PAGE

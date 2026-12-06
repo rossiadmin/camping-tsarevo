@@ -57,5 +57,27 @@ const y = (s: string) => s.replaceAll('{year}', String(season));
       </div>
     </div>
   </section>
+
+  <section class="ap-sec" style="padding-top:0">
+    <div class="ap-w">
+      <h2 class="ap-h2">{p.terms.a} <em>{p.terms.b}</em></h2>
+      <div class="ap-sub"></div>
+      <div class="pr-terms">
+        {p.terms.cols.map((col, ci) => (
+          <div class="ap-tile">
+            <b>{col.t}</b>
+            <ol start={1 + p.terms.cols.slice(0, ci).reduce((n, c) => n + c.items.length, 0)}>
+              {col.items.map((it) => (
+                <li>
+                  {it.k && <strong>{it.k}</strong>} {it.s}
+                  {it.sub && <ul>{it.sub.map((x) => <li>{x}</li>)}</ul>}
+                </li>
+              ))}
+            </ol>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
   <CTA lang={lang} />
 </Base>
