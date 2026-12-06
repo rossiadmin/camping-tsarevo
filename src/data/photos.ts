@@ -49,6 +49,30 @@ const real: Record<string, string[]> = {
     '/images/campers/26670c2d-fa33-4a12-9f34-4f4012b0823c.JPG',
     '/images/campers/IMG_5872.JPG',
   ],
+  // VIP апартамент (resources/Hotel/VIP): хол, кухня с изглед, кухня, спалня
+  vip: [
+    '/images/hotel/VIP/IMG_4335.JPG',
+    '/images/hotel/VIP/IMG_3829.JPG',
+    '/images/hotel/VIP/IMG_3828.JPG',
+    '/images/hotel/VIP/IMG_4336.JPG',
+  ],
+  // Апартаменти с една спалня (resources/Hotel/apartments):
+  // тераса към морето, хол с кухня, хол, спалня, веранда на партера, баня
+  apt: [
+    '/images/hotel/apartments/PHOTO-2024-07-11-16-55-35(1).jpg',
+    '/images/hotel/apartments/35a5e33e-0ee7-40d4-8589-4f6d607a6a8f.JPG',
+    '/images/hotel/apartments/36a2b01f-822d-4777-a98b-f3c9dddf3767.JPG',
+    '/images/hotel/apartments/IMG_4336.JPG',
+    '/images/hotel/apartments/e3dd8f03-86f4-4a3d-833f-5e8377b6c6e4.JPG',
+    '/images/hotel/apartments/PHOTO-2024-07-11-16-55-38.jpg',
+  ],
+  // Двойни стаи (resources/Hotel/rooms): стая с TV, легла, гардероб/хладилник, баня
+  room: [
+    '/images/hotel/rooms/65d0366b-d9a4-45c8-8e7a-6cad08010bca.JPG',
+    '/images/hotel/rooms/3b337efa-77ea-4c71-b914-2ad7e7cc6b19.JPG',
+    '/images/hotel/rooms/8e4fcdad-267b-4934-bad5-764a793dea11.JPG',
+    '/images/hotel/rooms/8074115e-ba15-48ca-8d84-eb8e745fcc98.JPG',
+  ],
 };
 
 // Снимки за страницата „Басейн“: първата е голямата снимка горе, всички 4 са в галерията.

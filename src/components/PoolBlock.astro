@@ -19,7 +19,7 @@ const id = (n: number) => `pool-${n}`;
     </ul>
     <div class="pool-gal">
       {poolPhotos.map((src, i) => (
-        <a href={`#${id(i + 1)}`} style={`background-image:url(${src})`} aria-label={`${p.photoAlt[i]} – ${ui.photo} ${i + 1} ${ui.of} ${total}`}></a>
+        <a href={`#${id(i + 1)}`} style={`background-image:url("${src}")`} aria-label={`${p.photoAlt[i]} – ${ui.photo} ${i + 1} ${ui.of} ${total}`}></a>
       ))}
     </div>
   </div>

@@ -44,7 +44,7 @@ Owner: Bulgarian campsite "Къмпинг Царево" (campingtsarevo.com), Bl
 - Prices are placeholders ("XX €") on the Prices page and cards.
 - Camper/caravan counts: 26 + 25 here vs 46 on the old site – confirm.
 - Where Type 2 bungalows are located.
-- Real photos for accommodation galleries are listed by hand in src/data/photos.ts `real` map (owner declined automatic folder loading – keep explicit lists). Done: b1, b2, b3, caravan, camper, pool. Still placeholders: vip, apt, room (no hotel-part photos yet). Home card for bungalows reuses the aerial photo.
+- Real photos for accommodation galleries are listed by hand in src/data/photos.ts `real` map (owner declined automatic folder loading – keep explicit lists). Done: b1, b2, b3, caravan, camper, pool, vip, apt, room (hotel photos in public/images/hotel/{VIP,apartments,rooms} from resources/Hotel; galleries always show 6 slots, so 4 photos repeat the first 2). Photo URLs in CSS are quoted (url("...")) because some file names contain "(1)". Home card for bungalows reuses the aerial photo.
 - EN/DE/FR/RO translations are drafts – need native review.
 - Map on contact page, SEO/OG image, sitemap (add @astrojs/sitemap if wanted).
 - Not yet verified with a real `npm run build` by the assistant (could not install Astro in its sandbox) – run it and fix any errors first.

@@ -16,7 +16,7 @@ const h = d.home;
   <section class="home-hero">
     <div class="hero-cx">
       {heroSlides.map((sl, i) => (
-        <div class="hero-slide" role="img" aria-label={h.heroAlt[i]} style={`background-image:url(${sl.src});background-position:${sl.pos}`}></div>
+        <div class="hero-slide" role="img" aria-label={h.heroAlt[i]} style={`background-image:url("${sl.src}");background-position:${sl.pos}`}></div>
       ))}
     </div>
     <div class="ap-w">
@@ -64,7 +64,7 @@ const h = d.home;
       <div class="ap-linkcards">
         {h.cards.map((c, i) => (
           <a class="ap-lc" href={pagePath(lang, c.key)}>
-            <div class="ap-lc-pic" style={`background-image:url(${cardImages[i]})`}></div>
+            <div class="ap-lc-pic" style={`background-image:url("${cardImages[i]}")`}></div>
             <div class="ap-lc-txt">
               <h3>{c.t}</h3>
               <p>{c.p}</p>

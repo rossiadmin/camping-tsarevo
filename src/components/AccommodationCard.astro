@@ -24,7 +24,7 @@ const factsClass = item.facts.length === 2 ? 'f2' : item.facts.length === 3 ? 'f
         <a
           class={`ap-slide ap-s${i + 1}`}
           href={`#${id(i + 1)}`}
-          style={`background-image:url(${src})`}
+          style={`background-image:url("${src}")`}
           aria-label={`${item.label} – ${ui.photo} ${i + 1} ${ui.of} ${total}`}
         ></a>
       ))}
@@ -35,7 +35,7 @@ const factsClass = item.facts.length === 2 ? 'f2' : item.facts.length === 3 ? 'f
         <a
           class={`ap-th ap-s${i + 1}`}
           href={`#${id(i + 1)}`}
-          style={`background-image:url(${src})`}
+          style={`background-image:url("${src}")`}
           aria-label={`${ui.photo} ${i + 1}`}
         ></a>
       ))}
