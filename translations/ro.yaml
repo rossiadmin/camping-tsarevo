@@ -28,6 +28,9 @@ description: Camping Tsarevo se află chiar pe malul mării, între Tsarevo și 
 # --- Words used on every page (buttons, menu, footer, photo viewer) ---
 ui:
   call: Sunați-ne ↗
+  # headings inside the "call" menu: phone numbers to call, then Viber/WhatsApp chat
+  callHead: Apel
+  chatHead: Chat
   menu: Meniu
   skip: Treci la conținut
   phone: Telefon
@@ -72,9 +75,21 @@ cta:
 # =====================================================================
 home:
   title: Camping Tsarevo – prima linie la mare
-  h1a: Aici începe
-  h1b: vara voastră.
-  text: Marea este la doar un pas. Bungalouri, apartamente și locuri pentru rulote în aerul proaspăt al litoralului sudic al Mării Negre.
+  # Big text on the photo carousel: one per photo, SAME ORDER as heroAlt below.
+  # a = first line(s), b = italic yellow line, text = smaller text under it.
+  heroTexts:
+    - a: "Aici începe"
+      b: "vara voastră."
+      text: "Marea este la doar un pas. Bungalouri, apartamente și locuri pentru rulote în aerul proaspăt al litoralului sudic al Mării Negre."
+    - a: "Mare. Liniște."
+      b: "Natură."
+      text: "Situat între mare și munte, la doar un minut de mers pe jos de plajă, campingul nostru vă oferă o vacanță adevărată, departe de zgomotul orașului și de agitația de zi cu zi."
+    - a: "Un loc pentru"
+      b: "răcoare de vară"
+      text: "Bucurați-vă de ore liniștite lângă piscină, cu o zonă separată pentru cei mai mici oaspeți. Șezlongurile și umbrelele sunt la dispoziția tuturor oaspeților noștri."
+    - a: "Zile la mare. Seri liniștite."
+      b: "Odihnă adevărată."
+      text: "Un loc în care odihna înseamnă lucrurile simple – mare, soare, aer curat și timp pentru cei dragi."
   btnStay: Vedeți cazarea ↗
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
@@ -82,12 +97,16 @@ home:
     - Soarele deasupra mării, văzut din camping
     - Piscina cu șezlonguri la apus
     - Campingul și plaja văzute de sus
-  # The 3 white boxes with icons under the big photo
+  # The 4 white boxes with icons under the big photo: bungalows, caravans/campers/tents, hotel part (two numbers: b/s and b2/s2), pool
   stats:
-    - b: 13 decare
-      s: chiar lângă plajă
     - b: 25
       s: bungalouri
+    - b: 26
+      s: locuri pentru rulote, autorulote și corturi
+    - b: 4
+      s: apartamente
+      b2: 2
+      s2: camere duble
     - b: 6×12 m
       s: piscină cu apă sărată
   introA: Un camping chiar pe mal,

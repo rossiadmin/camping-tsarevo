@@ -13,7 +13,7 @@
   --tint: #dff3ef;
   --line: #bfe3dc;
   --em: #1f8478;          /* тъмна аква за курсивните акценти в заглавията */
-  --sun: #f5e30b;         /* слънчево жълто */
+  --sun: #ffe14d;         /* летен лъч – sunny yellow (owner chose option C on 2026-12-13; tried: sunflower #ffd400, light gold #f8cd3a, lemon #f5e30b) */
   --aqua: #6ac7bb;
   --d: "Manrope Variable", "Manrope", "Arial Black", sans-serif;
   --s: "Lora", Georgia, serif;
@@ -61,10 +61,25 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
 .ap-call[open] .ap-call-chev { transform: translateY(2px) rotate(-135deg); }
 .ap-call-menu { position: absolute; z-index: 30; top: calc(100% + 8px); left: 0; min-width: 100%; margin: 0; padding: 6px; list-style: none; background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 14px 40px rgba(14, 80, 99, .18); }
 .ap-call-up .ap-call-menu { top: auto; bottom: calc(100% + 8px); }
+/* an open menu always floats on top: photo areas and cards stop clipping it while it is open,
+   and it sits above the sticky header (z-index 50) */
+.ap-call[open] .ap-call-menu { z-index: 60; }
+.home-hero:has(.ap-call[open]), .ap-card:has(.ap-call[open]) { overflow: visible; }
+.home-hero .ap-w:has(.ap-call[open]) { z-index: 5; }
 .site-header .ap-call-menu { left: auto; right: 0; }
 .ap-call-menu a { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-radius: 10px; color: var(--dark); font: 700 16px var(--d); white-space: nowrap; }
 .ap-call-menu a:hover, .ap-call-menu a:focus-visible { background: var(--bg); color: var(--em); }
 .ap-call-menu svg { flex: none; color: var(--em); }
+.ap-call-menu ul { margin: 0; padding: 0; list-style: none; }
+.ap-call-h { margin: 0; padding: 8px 14px 2px; font: 700 11px var(--b); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.ap-call-h2 { margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--line); }
+.ap-chat { display: flex; align-items: center; gap: 8px; padding: 6px 8px 6px 14px; color: var(--dark); font: 600 15px var(--d); white-space: nowrap; }
+.ap-chat span { flex: 1; }
+.ap-call-menu a.ap-chat-ic { flex: none; width: 34px; height: 34px; padding: 0; border-radius: 50%; justify-content: center; gap: 0; }
+.ap-call-menu a.ap-viber, .ap-call-menu a.ap-viber:hover { background: #7360f2; }
+.ap-call-menu a.ap-whatsapp, .ap-call-menu a.ap-whatsapp:hover { background: #25d366; }
+.ap-call-menu a.ap-chat-ic:hover { filter: brightness(1.1); }
+.ap-call-menu a.ap-chat-ic svg { color: #fff; }
 
 /* ---------- горна лента и хедър ---------- */
 .topbar { position: relative; z-index: 60; background: var(--sun); color: var(--dark); font-size: 15px; }
@@ -139,16 +154,34 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
 .hero-dots i:nth-child(1) { animation-delay: -.5s; } .hero-dots i:nth-child(2) { animation-delay: 5.5s; }
 .hero-dots i:nth-child(3) { animation-delay: 11.5s; } .hero-dots i:nth-child(4) { animation-delay: 17.5s; }
 @keyframes hxdot { 0% { background: rgba(255, 255, 255, .4); } 3%, 25% { background: var(--sun); } 29%, 100% { background: rgba(255, 255, 255, .4); } }
+/* текст за всяка снимка: четирите текста са един върху друг и се сменят заедно със снимките */
+.hero-txts { display: grid; }
+.hero-txt { grid-area: 1 / 1; align-self: end; opacity: 0; animation: hxtxt 24s infinite backwards; }
+.hero-txt:nth-child(1) { animation-delay: -.5s; } .hero-txt:nth-child(2) { animation-delay: 5.5s; }
+.hero-txt:nth-child(3) { animation-delay: 11.5s; } .hero-txt:nth-child(4) { animation-delay: 17.5s; }
+@keyframes hxtxt {
+  0%, 1.5% { opacity: 0; transform: translateY(14px); }
+  4.5%, 23.5% { opacity: 1; transform: none; }
+  25.5%, 100% { opacity: 0; transform: translateY(-8px); }
+}
+.home-hero .hero-h { font-family: var(--d); line-height: 1.05; letter-spacing: -.02em; font-size: clamp(44px, 6vw, 86px); font-weight: 800; color: #fff; margin: 0; max-width: none; }
+.home-hero .hero-h em { display: block; color: var(--sun); margin-top: .04em; }
 @media (prefers-reduced-motion: reduce) {
-  .hero-slide, .hero-dots i { animation: none; }
-  .hero-slide:first-child { opacity: 1; }
+  .hero-slide, .hero-dots i, .hero-txt { animation: none; }
+  .hero-slide:first-child, .hero-txt:first-child { opacity: 1; }
+  .hero-txt:not(:first-child) { visibility: hidden; }
 }
 .btn-row { display: flex; gap: 14px; flex-wrap: wrap; }
-.ap-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: -56px; position: relative; z-index: 2; }
-.ap-stat { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 24px 28px; box-shadow: 0 14px 40px rgba(16, 16, 16, .08); display: flex; align-items: center; gap: 18px; }
+.ap-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: -56px; position: relative; z-index: 2; }
+.ap-stat { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 22px 20px; box-shadow: 0 14px 40px rgba(16, 16, 16, .08); display: flex; align-items: center; gap: 18px; }
 .ap-stat-ic { flex: none; width: 64px; height: 64px; }
-.ap-stat b { display: block; font: 800 40px/1 var(--d); }
+.ap-stat b { display: block; font: 800 36px/1 var(--d); }
+@media (max-width: 1100px) { .ap-stats { grid-template-columns: repeat(2, 1fr); } }
 .ap-stat span { color: var(--muted); font-size: 15px; }
+/* карта с две числа (хотелска част): „4 апартамента“ над „2 двойни стаи“ */
+.ap-stat2 { display: grid; gap: 6px; }
+.ap-stat2 > div { display: flex; align-items: baseline; gap: 8px; }
+.ap-stat2 b { display: inline; font-size: 30px; }
 .ap-intro { display: grid; grid-template-columns: 1.1fr .9fr; gap: 70px; align-items: center; }
 .ap-intro p + p { margin-top: 16px; }
 .ap-intro .ap-text { color: var(--muted); max-width: 560px; margin-top: 22px; }
@@ -189,7 +222,16 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
 .ap-lbx { display: none; position: fixed; inset: 0; z-index: 999; background: rgba(10, 10, 10, .94); align-items: center; justify-content: center; padding: 60px 70px; }
 .ap-lbx:target { display: flex; }
 .ap-lbx-bg { position: absolute; inset: 0; cursor: zoom-out; }
-.ap-lbx img { position: relative; max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 10px; }
+.ap-lbx img, .ap-lbx video { position: relative; max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 10px; }
+/* видео в галерията: тръгва само (без звук); миниатюрата е снимка с ▶ */
+.ap-vid::after { content: ""; position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%;
+  background: rgba(14, 80, 99, .78) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%23ffe14d'/%3E%3C/svg%3E") center / 60% no-repeat;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, .35); }
+.ap-slide video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.ap-slide.ap-vid::after { content: none; }
+@media (prefers-reduced-motion: reduce) { .ap-slide video { display: none; } .ap-slide.ap-vid::after { content: ""; } }
+.ap-th.ap-vid { position: relative; }
+.ap-th.ap-vid::after { width: 24px; height: 24px; margin: -12px 0 0 -12px; }
 .ap-lbx a.ap-lbx-b { position: absolute; z-index: 2; width: 48px; height: 48px; border-radius: 50%; background: rgba(255, 255, 255, .16); color: #fff; font: 400 30px/48px Arial, sans-serif; text-align: center; }
 .ap-lbx a.ap-lbx-b:hover { background: rgba(255, 255, 255, .34); }
 .ap-lbx a.ap-lbx-b:focus-visible { outline-color: var(--sun); }
@@ -280,7 +322,7 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
   .ap-stage { flex: none; height: 260px; min-height: 0; }
   .ap-grid, .ap-linkcards { grid-template-columns: repeat(2, 1fr); }
   .ap-contact, .site-footer .cols { grid-template-columns: 1fr; }
-  .ap-stats { grid-template-columns: 1fr; margin-top: -40px; }
+  .ap-stats { grid-template-columns: repeat(2, 1fr); margin-top: -40px; }
   .home-hero .ap-w { grid-template-columns: 1fr; }
   .hero-logo { max-width: 200px; justify-self: start; order: -1; }
   .home-hero::before { background: linear-gradient(180deg, rgba(14, 80, 99, .6), rgba(14, 80, 99, .88)); }
@@ -293,6 +335,9 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
   .ap-thumbs { gap: 4px; padding: 10px 8px; }
   .ap-th { height: 44px; }
   .home-hero { min-height: 560px; }
+  .ap-stats { grid-template-columns: 1fr; }
+  .home-hero h1, .home-hero .hero-h { font-size: 38px; }
+  .home-hero .hero-txt p:not(.hero-h) { font-size: 17px; margin: 16px 0 24px; }
 }
 
 /* мобилна таблица: всеки ред става карта, без хоризонтално плъзгане */

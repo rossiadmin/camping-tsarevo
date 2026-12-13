@@ -19,10 +19,10 @@ const real: Record<string, string[]> = {
   ],
   // Бунгало Тип 1 – втори и трети ред (resources/Bungalows/Type1): отвън, хол, кухня, спалня, спалня, баня
   b2: [
-    '/images/bungalows/Type1/de472e52-831a-4e9e-aabf-5eb20b84492d.JPG',
+    '/images/bungalows/Type1/IMG_0402.jpg',
     '/images/bungalows/Type1/IMG_4343.JPG',
     '/images/bungalows/Type1/IMG_5868.JPG',
-    '/images/bungalows/Type1/IMG_4346.JPG',
+    '/images/bungalows/Type1/IMG_0574.mp4', // видео (без звук); снимката за миниатюрата е IMG_0574.jpg
     '/images/bungalows/Type1/503c8afc-79d7-4ba9-85c8-88d7e05f1ec5.JPG',
     '/images/bungalows/Type1/IMG_1054.JPG',
   ],
@@ -42,6 +42,7 @@ const real: Record<string, string[]> = {
     '/images/caravans/26670c2d-fa33-4a12-9f34-4f4012b0823c.JPG',
     '/images/caravans/IMG_6241.JPG',
     '/images/caravans/IMG_5872.JPG',
+    '/images/campers/IMG_0029.jpg', // каравани под навесите по залез (от resources/Campers/Campers)
   ],
   // Кемпери (resources/Campers/Campers): на място, от въздуха, места с дръвчета
   camper: [
@@ -63,7 +64,7 @@ const real: Record<string, string[]> = {
     '/images/hotel/apartments/35a5e33e-0ee7-40d4-8589-4f6d607a6a8f.JPG',
     '/images/hotel/apartments/36a2b01f-822d-4777-a98b-f3c9dddf3767.JPG',
     '/images/hotel/apartments/IMG_4336.JPG',
-    '/images/hotel/apartments/e3dd8f03-86f4-4a3d-833f-5e8377b6c6e4.JPG',
+    '/images/hotel/apartments/IMG_0518.jpg', // сградата на рецепцията по залез
     '/images/hotel/apartments/PHOTO-2024-07-11-16-55-38.jpg',
   ],
   // Двойни стаи (resources/Hotel/rooms): стая с TV, легла, гардероб/хладилник, баня
@@ -104,7 +105,7 @@ export const heroSlides = [
 // Снимки за четирите карти на началната страница: бунгала, апартаменти, каравани, басейн
 export const cardImages = [
   '/images/bungalows/Type1FrontLine/3f626f6c-70fc-4a84-a73d-16c2a49b7a22_cropped.jpg', // бунгала
-  '/images/hero/4-sunset.jpg',
-  '/images/caravans/IMG_5870.JPG',
+  '/images/hotel/apartments/IMG_0518_cropped.jpg', // хотелска част: сградата на рецепцията
+  '/images/campers/IMG_0029.jpg', // каравани и кемпери: навесите и морето по залез
   '/images/hero/2-pool.jpg',
 ].map(asset);

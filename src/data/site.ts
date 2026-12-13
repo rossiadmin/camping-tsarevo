@@ -2,10 +2,11 @@
 export const site = {
   phone: '+359 882 654 945',
   phoneHref: 'tel:+359882654945',
-  // Всички телефони, в този ред (първият е основният – ползва се и за бутоните „Обадете се“)
+  // Всички телефони, в този ред (първият е основният – ползва се и за бутоните „Обадете се“).
+  // viber/whatsapp = връзки за чат с този номер (менюто на бутона „Обадете се“, раздел „Чат“)
   phones: [
-    { label: '+359 882 654 945', href: 'tel:+359882654945' },
-    { label: '+359 896 362 243', href: 'tel:+359896362243' },
+    { label: '+359 882 654 945', href: 'tel:+359882654945', viber: 'viber://chat?number=%2B359882654945', whatsapp: 'https://wa.me/359882654945' },
+    { label: '+359 896 362 243', href: 'tel:+359896362243', viber: 'viber://chat?number=%2B359896362243', whatsapp: 'https://wa.me/359896362243' },
   ],
   email: 'reservations@campingtsarevo.com',
   emailHref: 'mailto:reservations@campingtsarevo.com',

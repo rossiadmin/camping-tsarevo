@@ -28,6 +28,9 @@ description: Camping Tsarevo is right on the sea, between Tsarevo and Arapya. Bu
 # --- Words used on every page (buttons, menu, footer, photo viewer) ---
 ui:
   call: Call us ↗
+  # headings inside the "call" menu: phone numbers to call, then Viber/WhatsApp chat
+  callHead: Call
+  chatHead: Chat
   menu: Menu
   skip: Skip to content
   phone: Phone
@@ -72,9 +75,21 @@ cta:
 # =====================================================================
 home:
   title: Camping Tsarevo – first line by the sea
-  h1a: Your summer
-  h1b: starts here.
-  text: The sea is only a step away. Bungalows, apartments and caravan pitches in the fresh air of the southern Black Sea coast.
+  # Big text on the photo carousel: one per photo, SAME ORDER as heroAlt below.
+  # a = first line(s), b = italic yellow line, text = smaller text under it.
+  heroTexts:
+    - a: "Your summer"
+      b: "starts here."
+      text: "The sea is only a step away. Bungalows, apartments and caravan pitches in the fresh air of the southern Black Sea coast."
+    - a: "Sea. Calm."
+      b: "Nature."
+      text: "Set between the sea and the mountains, just a one-minute walk from the beach, our campsite is a place for a real holiday, far from the noise of the city and the rush of everyday life."
+    - a: "A place to"
+      b: "cool off in summer"
+      text: "Enjoy calm hours by the pool, with a separate section for our youngest guests. Sun loungers and umbrellas are available to all our guests."
+    - a: "Sea days. Quiet evenings."
+      b: "A real holiday."
+      text: "A place where rest is about the simple things – the sea, the sun, fresh air and time for the people we love."
   btnStay: Explore accommodation ↗
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
@@ -82,12 +97,16 @@ home:
     - The sun over the sea, seen from the campsite
     - The pool and sun loungers at sunset
     - The campsite and the beach from above
-  # The 3 white boxes with icons under the big photo
+  # The 4 white boxes with icons under the big photo: bungalows, caravans/campers/tents, hotel part (two numbers: b/s and b2/s2), pool
   stats:
-    - b: 13 daa
-      s: right by the beach
     - b: 25
       s: bungalows
+    - b: 26
+      s: pitches for caravans, campers and tents
+    - b: 4
+      s: apartments
+      b2: 2
+      s2: double rooms
     - b: 6×12 m
       s: salt-water pool
   introA: A campsite right on the shore,

@@ -28,6 +28,9 @@ description: Camping Tsarevo liegt direkt am Meer, zwischen Tsarevo und Arapya. 
 # --- Words used on every page (buttons, menu, footer, photo viewer) ---
 ui:
   call: Rufen Sie an ↗
+  # headings inside the "call" menu: phone numbers to call, then Viber/WhatsApp chat
+  callHead: Anrufen
+  chatHead: Chat
   menu: Menü
   skip: Zum Inhalt springen
   phone: Telefon
@@ -72,9 +75,21 @@ cta:
 # =====================================================================
 home:
   title: Camping Tsarevo – erste Reihe am Meer
-  h1a: Hier beginnt
-  h1b: Ihr Sommer.
-  text: Das Meer ist nur einen Schritt entfernt. Bungalows, Apartments und Stellplätze für Wohnwagen in der frischen Luft der südlichen Schwarzmeerküste.
+  # Big text on the photo carousel: one per photo, SAME ORDER as heroAlt below.
+  # a = first line(s), b = italic yellow line, text = smaller text under it.
+  heroTexts:
+    - a: "Hier beginnt"
+      b: "Ihr Sommer."
+      text: "Das Meer ist nur einen Schritt entfernt. Bungalows, Apartments und Stellplätze für Wohnwagen in der frischen Luft der südlichen Schwarzmeerküste."
+    - a: "Meer. Ruhe."
+      b: "Natur."
+      text: "Zwischen Meer und Bergen gelegen, nur eine Gehminute vom Strand entfernt, bietet unser Campingplatz einen echten Urlaub fern vom Lärm der Stadt und der Hektik des Alltags."
+    - a: "Ein Ort für"
+      b: "sommerliche Abkühlung"
+      text: "Genießen Sie ruhige Stunden am Pool, mit einem eigenen Bereich für unsere kleinsten Gäste. Liegen und Sonnenschirme stehen allen unseren Gästen zur Verfügung."
+    - a: "Tage am Meer. Ruhige Abende."
+      b: "Echte Erholung."
+      text: "Ein Ort, an dem Erholung aus den einfachen Dingen besteht – Meer, Sonne, frische Luft und Zeit für die Menschen, die wir lieben."
   btnStay: Unterkünfte ansehen ↗
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
@@ -82,12 +97,16 @@ home:
     - Die Sonne über dem Meer, vom Campingplatz aus gesehen
     - Der Pool mit Sonnenliegen bei Sonnenuntergang
     - Der Campingplatz und der Strand aus der Luft
-  # The 3 white boxes with icons under the big photo
+  # The 4 white boxes with icons under the big photo: bungalows, caravans/campers/tents, hotel part (two numbers: b/s and b2/s2), pool
   stats:
-    - b: 13 Dekar
-      s: direkt am Strand
     - b: 25
       s: Bungalows
+    - b: 26
+      s: Stellplätze für Wohnwagen, Wohnmobile und Zelte
+    - b: 4
+      s: Apartments
+      b2: 2
+      s2: Doppelzimmer
     - b: 6×12 m
       s: Salzwasser-Pool
   introA: Ein Campingplatz direkt am Ufer,

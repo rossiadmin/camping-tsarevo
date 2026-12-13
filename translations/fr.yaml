@@ -29,6 +29,9 @@ description: Le Camping Tsarevo est situé au bord de la mer, entre Tsarevo et A
 # --- Words used on every page (buttons, menu, footer, photo viewer) ---
 ui:
   call: Appelez-nous ↗
+  # headings inside the "call" menu: phone numbers to call, then Viber/WhatsApp chat
+  callHead: Appeler
+  chatHead: Discuter
   menu: Menu
   skip: Aller au contenu
   phone: Téléphone
@@ -73,9 +76,21 @@ cta:
 # =====================================================================
 home:
   title: Camping Tsarevo – première ligne face à la mer
-  h1a: C’est ici que votre
-  h1b: été commence.
-  text: La mer est à deux pas. Bungalows, appartements et emplacements pour caravanes dans l’air frais du littoral sud de la mer Noire.
+  # Big text on the photo carousel: one per photo, SAME ORDER as heroAlt below.
+  # a = first line(s), b = italic yellow line, text = smaller text under it.
+  heroTexts:
+    - a: "C’est ici que votre"
+      b: "été commence."
+      text: "La mer est à deux pas. Bungalows, appartements et emplacements pour caravanes dans l’air frais du littoral sud de la mer Noire."
+    - a: "La mer. Le calme."
+      b: "La nature."
+      text: "Situé entre la mer et la montagne, à une minute à pied de la plage, notre camping vous offre de vraies vacances, loin du bruit de la ville et de l’agitation du quotidien."
+    - a: "Un lieu pour"
+      b: "se rafraîchir l’été"
+      text: "Profitez d’heures paisibles au bord de la piscine, avec un espace réservé à nos plus jeunes hôtes. Transats et parasols sont à la disposition de tous nos hôtes."
+    - a: "Des journées à la mer. Des soirées paisibles."
+      b: "Un vrai repos."
+      text: "Un lieu où le repos tient aux choses simples – la mer, le soleil, l’air frais et du temps pour ceux qu’on aime."
   btnStay: Découvrir les hébergements ↗
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
@@ -83,12 +98,16 @@ home:
     - Le soleil sur la mer, vu depuis le camping
     - La piscine et les transats au coucher du soleil
     - Le camping et la plage vus du ciel
-  # The 3 white boxes with icons under the big photo
+  # The 4 white boxes with icons under the big photo: bungalows, caravans/campers/tents, hotel part (two numbers: b/s and b2/s2), pool
   stats:
-    - b: 13 daa
-      s: en bord de plage
     - b: 25
       s: bungalows
+    - b: 26
+      s: emplacements pour caravanes, camping-cars et tentes
+    - b: 4
+      s: appartements
+      b2: 2
+      s2: chambres doubles
     - b: 6×12 m
       s: piscine à l’eau salée
   introA: Un camping au bord de l’eau,

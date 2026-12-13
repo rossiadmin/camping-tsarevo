@@ -21,8 +21,17 @@ const h = d.home;
     </div>
     <div class="ap-w">
       <div class="hero-copy">
-        <h1>{h.h1a} <em>{h.h1b}</em></h1>
-        <p>{h.text}</p>
+        {/* one text per carousel photo, fading in step with the photos (CSS only); the first is the page's h1 */}
+        <div class="hero-txts">
+          {h.heroTexts.map((t, i) => (
+            <div class="hero-txt">
+              {i === 0
+                ? <h1>{t.a} <em>{t.b}</em></h1>
+                : <p class="hero-h">{t.a} <em>{t.b}</em></p>}
+              <p>{t.text}</p>
+            </div>
+          ))}
+        </div>
         <div class="btn-row">
           <a class="ap-btn ap-sea" href={pagePath(lang, 'bungalows')}>{h.btnStay}</a>
           <CallButton lang={lang} variant="ap-ghost" />
@@ -35,7 +44,15 @@ const h = d.home;
 
   <div class="ap-w">
     <div class="ap-stats">
-      {h.stats.map((s, i) => <div class="ap-stat"><StatIcon n={i} /><div><b>{s.b}</b><span>{s.s}</span></div></div>)}
+      {/* icons: bungalow, caravan + tent, hotel building, pool; the hotel card has two numbers (b/s and b2/s2) */}
+      {h.stats.map((s, i) => (
+        <div class="ap-stat">
+          <StatIcon n={[1, 7, 6, 2][i] ?? i} />
+          {s.b2
+            ? <div class="ap-stat2"><div><b>{s.b}</b><span>{s.s}</span></div><div><b>{s.b2}</b><span>{s.s2}</span></div></div>
+            : <div><b>{s.b}</b><span>{s.s}</span></div>}
+        </div>
+      ))}
     </div>
   </div>
 

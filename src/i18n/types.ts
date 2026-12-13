@@ -21,7 +21,7 @@ export interface Dict {
   place: string;
   description: string;
   ui: {
-    call: string; menu: string; skip: string; phone: string; email: string; address: string;
+    call: string; callHead: string; chatHead: string; menu: string; skip: string; phone: string; email: string; address: string;
     location: string; photo: string; of: string; close: string; prev: string; next: string;
     from: string; perNight: string; language: string; pages: string; contacts: string;
     rights: string; footerText: string; writeUs: string; notFoundTitle: string;
@@ -33,9 +33,9 @@ export interface Dict {
   };
   cta: { a: string; b: string; text: string };
   home: {
-    title: string; h1a: string; h1b: string; text: string; btnStay: string;
+    title: string; heroTexts: { a: string; b: string; text: string }[]; btnStay: string;
     heroAlt: string[];
-    stats: Fact[];
+    stats: (Fact & { b2?: string; s2?: string })[];
     introA: string; introB: string; p1: string; p2: string;
     boxTitle: string; box: string[];
     cardsA: string; cardsB: string;
