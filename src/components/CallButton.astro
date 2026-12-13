@@ -1,6 +1,7 @@
 ---
 // Бутон „Обадете се“ с падащо меню: „Обаждане“ (двата телефона) и „Чат“ (Viber и WhatsApp за всеки номер).
-// Без JavaScript: <details>/<summary>. Повторно натискане затваря менюто.
+// <details>/<summary>: повторно натискане затваря менюто. Малкият скрипт долу избира посоката (нагоре/надолу)
+// според мястото на бутона на екрана; без JavaScript важи пропът `up`.
 import { site } from '../data/site';
 import { getDict, type Lang } from '../i18n';
 
@@ -46,3 +47,20 @@ const label = d.ui.call.replace(/\s*↗\s*$/, '');
     </ul>
   </div>
 </details>
+<script>
+  // When a call menu opens, it opens downwards if there is room below the button on the screen,
+  // otherwise upwards (the only script on the site; without it the menus keep their fixed direction).
+  document.addEventListener('toggle', (e) => {
+    const d = e.target;
+    if (!(d instanceof HTMLDetailsElement) || !d.open || !d.classList.contains('ap-call')) return;
+    if (d.closest('.site-header')) return; // the header menu always opens downwards
+    const menu = d.querySelector<HTMLElement>('.ap-call-menu');
+    const btn = d.querySelector('summary')?.getBoundingClientRect();
+    if (!menu || !btn) return;
+    const headerBottom = document.querySelector('.site-top')?.getBoundingClientRect().bottom ?? 0;
+    const below = window.innerHeight - btn.bottom;
+    const above = btn.top - headerBottom;
+    const need = menu.offsetHeight + 16;
+    d.classList.toggle('ap-call-up', below < need && above > below);
+  }, true);
+</script>

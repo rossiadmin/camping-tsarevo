@@ -70,6 +70,7 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
 .ap-call-menu a { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-radius: 10px; color: var(--dark); font: 700 16px var(--d); white-space: nowrap; }
 .ap-call-menu a:hover, .ap-call-menu a:focus-visible { background: var(--bg); color: var(--em); }
 .ap-call-menu svg { flex: none; color: var(--em); }
+.ap-call-menu { text-align: left; }
 .ap-call-menu ul { margin: 0; padding: 0; list-style: none; }
 .ap-call-menu .ap-call-h { max-width: none; margin: 0; padding: 10px 14px 4px; font: 800 13px var(--d); letter-spacing: .06em; text-transform: uppercase; color: var(--em); }
 .ap-call-menu .ap-call-h2 { margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--line); }
