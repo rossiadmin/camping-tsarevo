@@ -123,6 +123,11 @@ home:
     - Curent, apă și canalizare pentru rulote
   cardsA: Alegeți cum să
   cardsB: vă petreceți vara
+  # Guest reviews section (the quotes themselves are in src/data/reviews.ts and stay in the guest's own language)
+  reviewsA: Ce spun
+  reviewsB: oaspeții noștri
+  # {n} is replaced by the number of Google reviews
+  reviewsCount: "{n} recenzii pe Google"
   # The 4 photo cards. "key" is technical – do not change it.
   cards:
     - key: bungalows
@@ -156,15 +161,13 @@ bungalows:
       - label: Amplasare
         values: ["Prima linie / Rândul 2 și 3", "În incinta campingului"]
       - label: Dormitoare
-        values: ["2 separate", "2, cu aere condiționate separate"]
+        values: ["2", "2, cu aere condiționate separate"]
       - label: Oaspeți
         values: ["4–6", "până la 4"]
       - label: Living și bucătărie
-        values: ["Da, cu canapea extensibilă", "Bucătărie utilată"]
+        values: ["Bucătărie interioară cu canapea extensibilă", "Bucătărie exterioară cu zonă de living"]
       - label: Baie și boiler
         values: ["Da", "Da"]
-      - label: Verandă
-        values: ["Masă și 4 scaune", "Din lemn, cu canapea și masă"]
       - label: Piscină și parcare
         values: ["Da", "Da"]
         yes: true   # do not change (shows green ticks)
@@ -377,9 +380,9 @@ items:
       - Două dormitoare separate
       - Living mare cu bucătărie și canapea extensibilă
       - Aer condiționat
-      - Bucătărie complet utilată, cu veselă
+      - Bucătărie complet utilată, cu toate vasele necesare
       - Baie cu boiler
-      - Verandă cu masă și patru scaune
+      - Verandă cu masă și scaune
       - Acces la piscină și parcare
 
   b2:   # Bungalow Type 1 – second and third row
@@ -398,16 +401,16 @@ items:
       - Două dormitoare separate
       - Living mare cu bucătărie și canapea extensibilă
       - Aer condiționat
-      - Bucătărie complet utilată, cu veselă
+      - Bucătărie complet utilată, cu toate vasele necesare
       - Baie cu boiler
-      - Verandă cu masă și patru scaune
+      - Verandă cu masă și scaune
       - Acces la piscină și parcare
 
   b3:   # Bungalow Type 2
     badge: TIP 2
     label: Bungalou Tip 2
     title: Tip 2
-    desc: Un bungalou confortabil pentru un grup mai mic, cu verandă din lemn.
+    desc: Un bungalou confortabil, cu o bucătărie de vară spațioasă în aer liber.
     facts:
       - b: până la 4
         s: oaspeți
@@ -416,10 +419,10 @@ items:
       - b: 1
         s: baie
     features:
-      - Două dormitoare cu aere condiționate separate (două paturi single sau unul dublu)
-      - Baie cu boiler
-      - Bucătărie utilată
-      - Verandă din lemn cu canapea și masă mică
+      - Două dormitoare cu aere condiționate separate
+      - Baie proprie
+      - Bucătărie complet utilată, cu toate vasele necesare
+      - Verandă cu deck din lemn, bucătărie și zonă de living
       - Acces la piscină și parcare
 
   vip:   # VIP apartment

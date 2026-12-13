@@ -4,6 +4,7 @@ import CTA from '../components/CTA.astro';
 import StatIcon from '../components/StatIcon.astro';
 import CallButton from '../components/CallButton.astro';
 import { heroSlides, cardImages } from '../data/photos';
+import { reviews, googleRating } from '../data/reviews';
 import { asset } from '../data/base';
 import { getDict, pagePath, type Lang } from '../i18n';
 
@@ -88,6 +89,27 @@ const h = d.home;
               <span>→</span>
             </div>
           </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* guest reviews from Google (owner chose option A: quote cards) */}
+  <section class="ap-sec rv-sec" style="padding-top:0">
+    <div class="ap-w">
+      <h2 class="ap-h2">{h.reviewsA} <em>{h.reviewsB}</em></h2>
+      <a class="rv-g" href={googleRating.url} target="_blank" rel="noopener">
+        <b>{googleRating.score.toLocaleString(lang === 'en' ? 'en' : lang, { minimumFractionDigits: 1 })}</b>
+        <span class="rv-st" aria-hidden="true">★★★★★</span>
+        {h.reviewsCount.replace('{n}', String(googleRating.count))} →
+      </a>
+      <div class="rv-cards">
+        {reviews.map((r) => (
+          <figure class="rv-c">
+            <span class="rv-st" aria-label="5/5">★★★★★</span>
+            <blockquote lang={r.lang}>{r.text}</blockquote>
+            <figcaption>{r.name}</figcaption>
+          </figure>
         ))}
       </div>
     </div>

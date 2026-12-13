@@ -397,3 +397,16 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
 /* ---------- превключвател на езика ---------- */
 .ap-h2 + .ap-sub:empty { margin: 0 0 24px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* отзиви на гости (начална страница, вариант A) */
+.rv-g { display: inline-flex; align-items: center; gap: 8px; margin: 10px 0 26px; color: var(--muted); font: 500 15px var(--b); }
+.rv-g b { color: var(--dark); font: 800 18px var(--d); }
+.rv-g:hover { color: var(--em); }
+.rv-st { color: #f6b318; letter-spacing: 2px; font-size: 15px; }
+.rv-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.rv-c { position: relative; margin: 0; display: flex; flex-direction: column; gap: 12px; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 26px 24px 22px; }
+.rv-c::before { content: "\201C"; position: absolute; top: 6px; right: 20px; font: italic 64px/1 var(--s); color: var(--aqua); opacity: .55; }
+.rv-c blockquote { margin: 0; color: var(--dark); font-size: 16px; line-height: 1.6; }
+.rv-c figcaption { margin-top: auto; padding-top: 6px; color: var(--muted); font: 700 14px var(--d); }
+@media (max-width: 1000px) { .rv-cards { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .rv-cards { grid-template-columns: 1fr; gap: 14px; } }

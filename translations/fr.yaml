@@ -124,6 +124,11 @@ home:
     - Électricité, eau et évacuation pour les caravanes
   cardsA: Choisissez comment
   cardsB: passer votre été
+  # Guest reviews section (the quotes themselves are in src/data/reviews.ts and stay in the guest's own language)
+  reviewsA: Ce que disent
+  reviewsB: nos clients
+  # {n} is replaced by the number of Google reviews
+  reviewsCount: "{n} avis sur Google"
   # The 4 photo cards. "key" is technical – do not change it.
   cards:
     - key: bungalows
@@ -157,15 +162,13 @@ bungalows:
       - label: Emplacement
         values: ["Première ligne / 2e et 3e rangées", "Dans l’enceinte du camping"]
       - label: Chambres
-        values: ["2 séparées", "2, climatisations séparées"]
+        values: ["2", "2, climatisations séparées"]
       - label: Personnes
         values: ["4–6", "jusqu’à 4"]
       - label: Séjour et cuisine
-        values: ["Oui, avec canapé-lit", "Cuisine équipée"]
+        values: ["Cuisine intérieure avec canapé-lit", "Cuisine extérieure avec coin salon"]
       - label: Salle de bain et chauffe-eau
         values: ["Oui", "Oui"]
-      - label: Véranda
-        values: ["Table et 4 chaises", "En bois, avec canapé et table"]
       - label: Piscine et parking
         values: ["Oui", "Oui"]
         yes: true   # do not change (shows green ticks)
@@ -378,9 +381,9 @@ items:
       - Deux chambres séparées
       - Grand séjour avec cuisine et canapé-lit convertible
       - Climatisation
-      - Cuisine entièrement équipée avec vaisselle
+      - Cuisine entièrement équipée avec toute la vaisselle nécessaire
       - Salle de bain avec chauffe-eau
-      - Véranda avec table et quatre chaises
+      - Véranda avec table et chaises
       - Accès à la piscine et au parking
 
   b2:   # Bungalow Type 1 – second and third row
@@ -399,16 +402,16 @@ items:
       - Deux chambres séparées
       - Grand séjour avec cuisine et canapé-lit convertible
       - Climatisation
-      - Cuisine entièrement équipée avec vaisselle
+      - Cuisine entièrement équipée avec toute la vaisselle nécessaire
       - Salle de bain avec chauffe-eau
-      - Véranda avec table et quatre chaises
+      - Véranda avec table et chaises
       - Accès à la piscine et au parking
 
   b3:   # Bungalow Type 2
     badge: TYPE 2
     label: Bungalow Type 2
     title: Type 2
-    desc: Un bungalow cosy pour un groupe plus restreint, avec véranda en bois.
+    desc: Un bungalow cosy avec une grande cuisine d’été en plein air.
     facts:
       - b: jusqu’à 4
         s: personnes
@@ -417,10 +420,10 @@ items:
       - b: 1
         s: salle de bain
     features:
-      - Deux chambres avec climatisations séparées (deux lits simples ou un lit double)
-      - Salle de bain avec chauffe-eau
-      - Cuisine équipée
-      - Véranda en bois avec canapé et petite table
+      - Deux chambres avec climatisations séparées
+      - Salle de bain privative
+      - Cuisine entièrement équipée avec toute la vaisselle nécessaire
+      - Véranda en bois avec cuisine et coin salon
       - Accès à la piscine et au parking
 
   vip:   # VIP apartment

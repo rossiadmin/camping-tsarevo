@@ -123,6 +123,11 @@ home:
     - Strom, Wasser und Abwasser für Wohnwagen
   cardsA: Wählen Sie, wie Sie
   cardsB: Ihren Sommer verbringen
+  # Guest reviews section (the quotes themselves are in src/data/reviews.ts and stay in the guest's own language)
+  reviewsA: Was unsere
+  reviewsB: Gäste sagen
+  # {n} is replaced by the number of Google reviews
+  reviewsCount: "{n} Bewertungen bei Google"
   # The 4 photo cards. "key" is technical – do not change it.
   cards:
     - key: bungalows
@@ -156,15 +161,13 @@ bungalows:
       - label: Lage
         values: ["Erste Reihe / Zweite & dritte Reihe", "Auf dem Campingplatz"]
       - label: Schlafzimmer
-        values: ["2 getrennte", "2, mit getrennten Klimaanlagen"]
+        values: ["2", "2, mit getrennten Klimaanlagen"]
       - label: Gäste
         values: ["4–6", "bis zu 4"]
       - label: Wohnzimmer & Küche
-        values: ["Ja, mit Schlafsofa", "Ausgestattete Küche"]
+        values: ["Innenküche mit Schlafsofa", "Außenküche mit Sitzbereich"]
       - label: Bad & Boiler
         values: ["Ja", "Ja"]
-      - label: Veranda
-        values: ["Tisch und 4 Stühle", "Aus Holz, mit Sofa und Tisch"]
       - label: Pool & Parkplatz
         values: ["Ja", "Ja"]
         yes: true   # do not change (shows green ticks)
@@ -377,9 +380,9 @@ items:
       - Zwei getrennte Schlafzimmer
       - Großes Wohnzimmer mit Küche und ausziehbarem Schlafsofa
       - Klimaanlage
-      - Voll ausgestattete Küche mit Geschirr
+      - Voll ausgestattete Küche mit allem nötigen Geschirr
       - Bad mit Boiler
-      - Veranda mit Tisch und vier Stühlen
+      - Veranda mit Tisch und Stühlen
       - Zugang zu Pool und Parkplatz
 
   b2:   # Bungalow Type 1 – second and third row
@@ -398,16 +401,16 @@ items:
       - Zwei getrennte Schlafzimmer
       - Großes Wohnzimmer mit Küche und ausziehbarem Schlafsofa
       - Klimaanlage
-      - Voll ausgestattete Küche mit Geschirr
+      - Voll ausgestattete Küche mit allem nötigen Geschirr
       - Bad mit Boiler
-      - Veranda mit Tisch und vier Stühlen
+      - Veranda mit Tisch und Stühlen
       - Zugang zu Pool und Parkplatz
 
   b3:   # Bungalow Type 2
     badge: TYP 2
     label: Bungalow Typ 2
     title: Typ 2
-    desc: Ein gemütlicher Bungalow für kleinere Gruppen, mit Holzveranda.
+    desc: Ein gemütlicher Bungalow mit großzügiger Sommerküche im Freien.
     facts:
       - b: bis 4
         s: Gäste
@@ -416,10 +419,10 @@ items:
       - b: 1
         s: Bad
     features:
-      - Zwei Schlafzimmer mit getrennten Klimaanlagen (zwei Einzelbetten oder ein Doppelbett)
-      - Bad mit Boiler
-      - Ausgestattete Küche
-      - Holzveranda mit Sofa und kleinem Tisch
+      - Zwei Schlafzimmer mit getrennten Klimaanlagen
+      - Eigenes Bad
+      - Voll ausgestattete Küche mit allem nötigen Geschirr
+      - Veranda mit Holzdeck, Küche und Sitzbereich
       - Zugang zu Pool und Parkplatz
 
   vip:   # VIP apartment

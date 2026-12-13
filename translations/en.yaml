@@ -123,6 +123,11 @@ home:
     - Power, water and drain for caravans
   cardsA: Choose how to
   cardsB: spend your summer
+  # Guest reviews section (the quotes themselves are in src/data/reviews.ts and stay in the guest's own language)
+  reviewsA: What our
+  reviewsB: guests say
+  # {n} is replaced by the number of Google reviews
+  reviewsCount: "{n} reviews on Google"
   # The 4 photo cards. "key" is technical – do not change it.
   cards:
     - key: bungalows
@@ -156,15 +161,13 @@ bungalows:
       - label: Location
         values: ["First line / Second & third row", "Within the campsite"]
       - label: Bedrooms
-        values: ["2 separate", "2, separate air conditioners"]
+        values: ["2", "2, separate air conditioners"]
       - label: Guests
         values: ["4–6", "up to 4"]
       - label: Living room & kitchen
-        values: ["Yes, with sofa bed", "Equipped kitchen"]
+        values: ["Indoor kitchen with sofa bed", "Outdoor kitchen with lounge area"]
       - label: Bathroom & boiler
         values: ["Yes", "Yes"]
-      - label: Veranda
-        values: ["Table and 4 chairs", "Wooden, with sofa and table"]
       - label: Pool & parking
         values: ["Yes", "Yes"]
         yes: true   # do not change (shows green ticks)
@@ -377,9 +380,9 @@ items:
       - Two separate bedrooms
       - Large living room with kitchen and a retractable sofa bed
       - Air conditioning
-      - Fully equipped kitchen with dishes
+      - Fully equipped kitchen with all the dishes you need
       - Bathroom with boiler
-      - Veranda with a table and four chairs
+      - Veranda with a table and chairs
       - Access to the pool and parking
 
   b2:   # Bungalow Type 1 – second and third row
@@ -398,16 +401,16 @@ items:
       - Two separate bedrooms
       - Large living room with kitchen and a retractable sofa bed
       - Air conditioning
-      - Fully equipped kitchen with dishes
+      - Fully equipped kitchen with all the dishes you need
       - Bathroom with boiler
-      - Veranda with a table and four chairs
+      - Veranda with a table and chairs
       - Access to the pool and parking
 
   b3:   # Bungalow Type 2
     badge: TYPE 2
     label: Bungalow Type 2
     title: Type 2
-    desc: A cosy bungalow for a smaller group, with a wooden-deck veranda.
+    desc: A cosy bungalow with a spacious outdoor summer kitchen.
     facts:
       - b: up to 4
         s: guests
@@ -416,10 +419,10 @@ items:
       - b: 1
         s: bathroom
     features:
-      - Two bedrooms with separate air conditioners (two single beds or one double)
-      - Bathroom with boiler
-      - Equipped kitchen
-      - Wooden-deck veranda with a sofa and a small table
+      - Two bedrooms with separate air conditioners
+      - Private bathroom
+      - Fully equipped kitchen with all the dishes you need
+      - Wooden-deck veranda with kitchen and lounge area
       - Access to the pool and parking
 
   vip:   # VIP apartment
