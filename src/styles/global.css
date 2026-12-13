@@ -71,8 +71,8 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
 .ap-call-menu a:hover, .ap-call-menu a:focus-visible { background: var(--bg); color: var(--em); }
 .ap-call-menu svg { flex: none; color: var(--em); }
 .ap-call-menu ul { margin: 0; padding: 0; list-style: none; }
-.ap-call-h { margin: 0; padding: 8px 14px 2px; font: 700 11px var(--b); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-.ap-call-h2 { margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--line); }
+.ap-call-menu .ap-call-h { max-width: none; margin: 0; padding: 10px 14px 4px; font: 800 13px var(--d); letter-spacing: .06em; text-transform: uppercase; color: var(--em); }
+.ap-call-menu .ap-call-h2 { margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--line); }
 .ap-chat { display: flex; align-items: center; gap: 8px; padding: 6px 8px 6px 14px; color: var(--dark); font: 600 15px var(--d); white-space: nowrap; }
 .ap-chat span { flex: 1; }
 .ap-call-menu a.ap-chat-ic { flex: none; width: 34px; height: 34px; padding: 0; border-radius: 50%; justify-content: center; gap: 0; }
