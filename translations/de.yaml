@@ -44,6 +44,8 @@ ui:
   next: Nächstes Foto
   from: Ab
   perNight: pro Nacht
+  # small link text next to the price on accommodation cards (opens the Prices page)
+  allPrices: Alle Preise
   language: Sprache
   pages: Seiten
   contacts: Kontakt
@@ -239,6 +241,8 @@ pool:
   h1b: mit Meerblick
   poolA: Erfrischen Sie sich
   poolB: nach dem Strand
+  # Text under the heading above (poolA + poolB), before the feature tags
+  poolText: "Tauchen Sie ein in die Sommerstimmung am Pool, in erster Reihe direkt über dem Strand. Kristallklares Wasser, tägliche Pflege und ein eigener Kinderbereich für die Kleinsten."
   sub: Der Pool liegt in erster Reihe und steht allen Gästen des Campingplatzes zur Verfügung.
   facts:
     - b: 6×12 m
@@ -249,8 +253,8 @@ pool:
       s: Salzelektrolyse
   list:
     - Kinderbereich
-    - Sonnenliegen und Sonnenschirme – kostenlos nutzbar
-    - Tische und Stühle für Kaffee und Getränke
+    - Liegen und Schirme – kostenlos
+    - Tische und Stühle für Kaffee
     - Meerblick
 
 # =====================================================================

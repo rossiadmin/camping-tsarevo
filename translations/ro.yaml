@@ -44,6 +44,8 @@ ui:
   next: Fotografia următoare
   from: De la
   perNight: pe noapte
+  # small link text next to the price on accommodation cards (opens the Prices page)
+  allPrices: Toate prețurile
   language: Limba
   pages: Pagini
   contacts: Contact
@@ -239,6 +241,8 @@ pool:
   h1b: cu vedere la mare
   poolA: Răcoriți-vă
   poolB: după plajă
+  # Text under the heading above (poolA + poolB), before the feature tags
+  poolText: "Bucurați-vă de atmosfera de vară lângă piscină, aflată pe prima linie, deasupra plajei. Apă cristalină, îngrijire zilnică și o zonă specială pentru cei mici."
   sub: Piscina se află pe prima linie și este la dispoziția tuturor oaspeților campingului.
   facts:
     - b: 6×12 m
@@ -250,7 +254,7 @@ pool:
   list:
     - Zonă pentru copii
     - Șezlonguri și umbrele – gratuite
-    - Mese și scaune pentru cafea și băuturi
+    - Mese și scaune pentru cafea
     - Vedere la mare
 
 # =====================================================================

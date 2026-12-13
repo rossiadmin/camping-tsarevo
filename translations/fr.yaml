@@ -45,6 +45,8 @@ ui:
   next: Photo suivante
   from: À partir de
   perNight: par nuit
+  # small link text next to the price on accommodation cards (opens the Prices page)
+  allPrices: Tous les prix
   language: Langue
   pages: Pages
   contacts: Contact
@@ -240,6 +242,8 @@ pool:
   h1b: avec vue sur la mer
   poolA: Rafraîchissez-vous
   poolB: après la plage
+  # Text under the heading above (poolA + poolB), before the feature tags
+  poolText: "Plongez dans l’ambiance de l’été au bord de la piscine, en première ligne au-dessus de la plage. Une eau cristalline, un entretien quotidien et un espace spécial pour les plus petits."
   sub: La piscine est en première ligne et accessible à tous les clients du camping.
   facts:
     - b: 6×12 m
@@ -250,8 +254,8 @@ pool:
       s: électrolyse au sel
   list:
     - Espace pour les enfants
-    - Transats et parasols – utilisation gratuite
-    - Tables et chaises pour le café et les boissons
+    - Transats et parasols gratuits
+    - Tables et chaises pour le café
     - Vue sur la mer
 
 # =====================================================================

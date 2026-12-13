@@ -23,7 +23,7 @@ export interface Dict {
   ui: {
     call: string; callHead: string; chatHead: string; menu: string; skip: string; phone: string; email: string; address: string;
     location: string; photo: string; of: string; close: string; prev: string; next: string;
-    from: string; perNight: string; language: string; pages: string; contacts: string;
+    from: string; perNight: string; allPrices: string; language: string; pages: string; contacts: string;
     rights: string; footerText: string; writeUs: string; notFoundTitle: string;
     notFoundText: string; backHome: string;
   };
@@ -55,7 +55,7 @@ export interface Dict {
   };
   pool: {
     title: string; photoAlt: string[]; description: string; h1a: string; h1b: string;
-    poolA: string; poolB: string; sub: string; facts: Fact[]; list: string[];
+    poolA: string; poolB: string; poolText: string; sub: string; facts: Fact[]; list: string[];
   };
   prices: {
     title: string; description: string; h1a: string; h1b: string; text: string;

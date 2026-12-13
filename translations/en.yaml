@@ -44,6 +44,8 @@ ui:
   next: Next photo
   from: From
   perNight: per night
+  # small link text next to the price on accommodation cards (opens the Prices page)
+  allPrices: All prices
   language: Language
   pages: Pages
   contacts: Contact
@@ -239,6 +241,8 @@ pool:
   h1b: with a sea view
   poolA: Cool off
   poolB: after the beach
+  # Text under the heading above (poolA + poolB), before the feature tags
+  poolText: "Soak up the summer mood by the pool, set on the first line above the beach. Crystal-clear water, daily care and a special children’s section for the little ones."
   sub: The pool is on the first line and is available to all guests of the campsite.
   facts:
     - b: 6×12 m
@@ -249,8 +253,8 @@ pool:
       s: salt hydrolysis
   list:
     - Children’s section
-    - Sun loungers and umbrellas – free to use
-    - Tables and chairs for coffee and drinks
+    - Free sun loungers and umbrellas
+    - Tables and chairs for coffee
     - Sea view
 
 # =====================================================================

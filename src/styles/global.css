@@ -252,8 +252,12 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
 .ap-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-size: 16px; }
 .ap-list li::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); margin-right: 12px; }
 .ap-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 18px; }
-.ap-price { font: 800 26px var(--d); }
-.ap-price small { display: block; font: 500 13px var(--b); color: var(--muted); }
+/* цената в картите е бутон към страница „Цени“ */
+.ap-price { display: inline-flex; align-items: center; gap: 14px; padding: 8px 14px 8px 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); color: var(--dark); font: 800 26px var(--d); line-height: 1.1; transition: border-color .2s, background .2s; }
+.ap-price small { display: block; margin-top: 2px; font: 500 13px var(--b); color: var(--muted); }
+.ap-price svg { flex: none; color: var(--em); transition: transform .2s; }
+.ap-price:hover, .ap-price:focus-visible { border-color: var(--em); background: #fff; }
+.ap-price:hover svg { transform: translateX(3px); }
 .ap-btns { display: flex; gap: 10px; flex-wrap: wrap; }
 
 /* ---------- таблица за сравнение ---------- */
@@ -278,14 +282,18 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
 .pool-hero .ap-w { grid-template-columns: minmax(0, 820px); }
 .pool-bg { position: absolute; inset: 0; background: center / cover no-repeat; }
 .pool-info { padding-top: 80px; }
-.pool-list { grid-template-columns: 1fr 1fr; gap: 10px 32px; max-width: 760px; margin: 22px 0 36px; }
+/* удобствата на басейна: един ред заоблени етикети с икони (owner chose option B on 2026-12-13) */
+.pool-text { max-width: 880px; text-wrap: pretty; margin: 18px 0 0; font-size: 18px; color: var(--muted); }
+.pool-tags { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 36px; padding: 0; list-style: none; }
+.pool-tags li { display: flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 10px 18px; color: var(--dark); font: 700 15px var(--d); }
+.pool-tags svg { flex: none; color: var(--em); }
 .pool-gal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
 .pool-gal a { position: relative; display: block; height: 230px; border-radius: 18px; background: var(--aqua) center / cover no-repeat; overflow: hidden; cursor: zoom-in; transition: filter .2s; }
 .pool-gal a:hover { filter: brightness(1.07); }
 .pool-gal a::after { content: "⤢"; position: absolute; top: 10px; right: 10px; width: 34px; height: 34px; border-radius: 50%; background: rgba(14, 80, 99, .72); color: #fff; font: 400 18px/34px Arial, sans-serif; text-align: center; opacity: 0; transition: opacity .2s; }
 .pool-gal a:hover::after, .pool-gal a:focus-visible::after { opacity: 1; }
 @media (max-width: 1000px) { .pool-gal { grid-template-columns: repeat(2, 1fr); } .pool-gal a { height: 200px; } }
-@media (max-width: 600px) { .pool-list { grid-template-columns: 1fr; } .pool-gal a { height: 150px; } .pool-hero { min-height: 480px; } }
+@media (max-width: 600px) { .pool-tags li { font-size: 14px; padding: 9px 14px; } .pool-gal a { height: 150px; } .pool-hero { min-height: 480px; } }
 
 /* ---------- призив към действие ---------- */
 .ap-cta { background: var(--dark); color: #fff; text-align: center; }
