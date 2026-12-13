@@ -148,24 +148,24 @@ bungalows:
   text: "Vingt-cinq bungalows répartis en trois emplacements : en première ligne, et en deuxième et troisième rangées. Chacun dispose de la climatisation, d’une salle de bain et d’une cuisine équipée."
   compareA: Comparez les
   compareB: types de bungalows
-  # Comparison table: 3 columns; each row = label + 3 values
+  # Comparison table: 2 columns (Type 1, Type 2); each row = label + 2 values
   compare:
-    cols: ["Type 1 – première ligne", "Type 1 – 2e et 3e rangées", "Type 2"]
+    cols: ["Type 1", "Type 2"]
     rows:
       - label: Emplacement
-        values: ["Première ligne", "2e et 3e rangées", "Dans l’enceinte du camping"]
+        values: ["Première ligne / 2e et 3e rangées", "Dans l’enceinte du camping"]
       - label: Chambres
-        values: ["2 séparées", "2 séparées", "2, climatisations séparées"]
+        values: ["2 séparées", "2, climatisations séparées"]
       - label: Personnes
-        values: ["4–6", "4–6", "jusqu’à 4"]
+        values: ["4–6", "jusqu’à 4"]
       - label: Séjour et cuisine
-        values: ["Oui, avec canapé-lit", "Oui, avec canapé-lit", "Cuisine équipée"]
+        values: ["Oui, avec canapé-lit", "Cuisine équipée"]
       - label: Salle de bain et chauffe-eau
-        values: ["Oui", "Oui", "Oui"]
+        values: ["Oui", "Oui"]
       - label: Véranda
-        values: ["Table et 4 chaises", "Table et 4 chaises", "En bois, avec canapé et table"]
+        values: ["Table et 4 chaises", "En bois, avec canapé et table"]
       - label: Piscine et parking
-        values: ["Oui", "Oui", "Oui"]
+        values: ["Oui", "Oui"]
         yes: true   # do not change (shows green ticks)
 
 # =====================================================================

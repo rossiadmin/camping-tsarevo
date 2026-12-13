@@ -147,24 +147,24 @@ bungalows:
   text: Douăzeci și cinci de bungalouri în trei amplasamente – pe prima linie și în rândurile al doilea și al treilea. Fiecare are aer condiționat, baie și bucătărie utilată.
   compareA: Comparați
   compareB: tipurile de bungalouri
-  # Comparison table: 3 columns; each row = label + 3 values
+  # Comparison table: 2 columns (Type 1, Type 2); each row = label + 2 values
   compare:
-    cols: ["Tip 1 – prima linie", "Tip 1 – rândul 2 și 3", "Tip 2"]
+    cols: ["Tip 1", "Tip 2"]
     rows:
       - label: Amplasare
-        values: ["Prima linie", "Rândul 2 și 3", "În incinta campingului"]
+        values: ["Prima linie / Rândul 2 și 3", "În incinta campingului"]
       - label: Dormitoare
-        values: ["2 separate", "2 separate", "2, cu aere condiționate separate"]
+        values: ["2 separate", "2, cu aere condiționate separate"]
       - label: Oaspeți
-        values: ["4–6", "4–6", "până la 4"]
+        values: ["4–6", "până la 4"]
       - label: Living și bucătărie
-        values: ["Da, cu canapea extensibilă", "Da, cu canapea extensibilă", "Bucătărie utilată"]
+        values: ["Da, cu canapea extensibilă", "Bucătărie utilată"]
       - label: Baie și boiler
-        values: ["Da", "Da", "Da"]
+        values: ["Da", "Da"]
       - label: Verandă
-        values: ["Masă și 4 scaune", "Masă și 4 scaune", "Din lemn, cu canapea și masă"]
+        values: ["Masă și 4 scaune", "Din lemn, cu canapea și masă"]
       - label: Piscină și parcare
-        values: ["Da", "Da", "Da"]
+        values: ["Da", "Da"]
         yes: true   # do not change (shows green ticks)
 
 # =====================================================================

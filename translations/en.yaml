@@ -147,24 +147,24 @@ bungalows:
   text: Twenty-five bungalows in three locations – on the first line and in the second and third rows. Each has air conditioning, a bathroom and an equipped kitchen.
   compareA: Compare the
   compareB: bungalow types
-  # Comparison table: 3 columns; each row = label + 3 values
+  # Comparison table: 2 columns (Type 1, Type 2); each row = label + 2 values
   compare:
-    cols: ["Type 1 – first line", "Type 1 – second & third row", "Type 2"]
+    cols: ["Type 1", "Type 2"]
     rows:
       - label: Location
-        values: ["First line", "Second & third row", "Within the campsite"]
+        values: ["First line / Second & third row", "Within the campsite"]
       - label: Bedrooms
-        values: ["2 separate", "2 separate", "2, separate air conditioners"]
+        values: ["2 separate", "2, separate air conditioners"]
       - label: Guests
-        values: ["4–6", "4–6", "up to 4"]
+        values: ["4–6", "up to 4"]
       - label: Living room & kitchen
-        values: ["Yes, with sofa bed", "Yes, with sofa bed", "Equipped kitchen"]
+        values: ["Yes, with sofa bed", "Equipped kitchen"]
       - label: Bathroom & boiler
-        values: ["Yes", "Yes", "Yes"]
+        values: ["Yes", "Yes"]
       - label: Veranda
-        values: ["Table and 4 chairs", "Table and 4 chairs", "Wooden, with sofa and table"]
+        values: ["Table and 4 chairs", "Wooden, with sofa and table"]
       - label: Pool & parking
-        values: ["Yes", "Yes", "Yes"]
+        values: ["Yes", "Yes"]
         yes: true   # do not change (shows green ticks)
 
 # =====================================================================

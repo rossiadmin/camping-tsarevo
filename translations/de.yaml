@@ -147,24 +147,24 @@ bungalows:
   text: Fünfundzwanzig Bungalows in drei Lagen – in erster Reihe sowie in zweiter und dritter Reihe. Jeder hat Klimaanlage, Bad und eine ausgestattete Küche.
   compareA: Vergleichen Sie die
   compareB: Bungalow-Typen
-  # Comparison table: 3 columns; each row = label + 3 values
+  # Comparison table: 2 columns (Type 1, Type 2); each row = label + 2 values
   compare:
-    cols: ["Typ 1 – erste Reihe", "Typ 1 – zweite & dritte Reihe", "Typ 2"]
+    cols: ["Typ 1", "Typ 2"]
     rows:
       - label: Lage
-        values: ["Erste Reihe", "Zweite & dritte Reihe", "Auf dem Campingplatz"]
+        values: ["Erste Reihe / Zweite & dritte Reihe", "Auf dem Campingplatz"]
       - label: Schlafzimmer
-        values: ["2 getrennte", "2 getrennte", "2, mit getrennten Klimaanlagen"]
+        values: ["2 getrennte", "2, mit getrennten Klimaanlagen"]
       - label: Gäste
-        values: ["4–6", "4–6", "bis zu 4"]
+        values: ["4–6", "bis zu 4"]
       - label: Wohnzimmer & Küche
-        values: ["Ja, mit Schlafsofa", "Ja, mit Schlafsofa", "Ausgestattete Küche"]
+        values: ["Ja, mit Schlafsofa", "Ausgestattete Küche"]
       - label: Bad & Boiler
-        values: ["Ja", "Ja", "Ja"]
+        values: ["Ja", "Ja"]
       - label: Veranda
-        values: ["Tisch und 4 Stühle", "Tisch und 4 Stühle", "Aus Holz, mit Sofa und Tisch"]
+        values: ["Tisch und 4 Stühle", "Aus Holz, mit Sofa und Tisch"]
       - label: Pool & Parkplatz
-        values: ["Ja", "Ja", "Ja"]
+        values: ["Ja", "Ja"]
         yes: true   # do not change (shows green ticks)
 
 # =====================================================================
