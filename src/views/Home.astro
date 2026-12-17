@@ -46,13 +46,15 @@ const h = d.home;
   <div class="ap-w">
     <div class="ap-stats">
       {/* icons: bungalow, caravan + tent, hotel building, pool; the hotel card has two numbers (b/s and b2/s2) */}
+      {/* each card is a button to its page, in the same order as the cards */}
       {h.stats.map((s, i) => (
-        <div class="ap-stat">
+        <a class="ap-stat" href={pagePath(lang, (['bungalows', 'campers', 'apartments', 'pool'] as const)[i] ?? 'bungalows')}>
           <StatIcon n={[1, 7, 6, 2][i] ?? i} />
           {s.b2
             ? <div class="ap-stat2"><div><b>{s.b}</b><span>{s.s}</span></div><div><b>{s.b2}</b><span>{s.s2}</span></div></div>
             : <div><b>{s.b}</b><span>{s.s}</span></div>}
-        </div>
+          <svg class="ap-stat-go" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        </a>
       ))}
     </div>
   </div>
