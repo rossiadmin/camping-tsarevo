@@ -27,7 +27,7 @@ description: Camping Tsarevo is right on the sea, between Tsarevo and Arapya. Bu
 
 # --- Words used on every page (buttons, menu, footer, photo viewer) ---
 ui:
-  call: Call us ↗
+  call: Call us
   # headings inside the "call" menu: phone numbers to call, then Viber/WhatsApp chat
   callHead: Call
   chatHead: Chat
@@ -92,7 +92,7 @@ home:
     - a: "Sea days. Quiet evenings."
       b: "A real holiday."
       text: "A place where rest is about the simple things – the sea, the sun, fresh air and time for the people we love."
-  btnStay: Explore accommodation ↗
+  btnStay: Explore accommodation
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
     - The campsite from above, right by the sea

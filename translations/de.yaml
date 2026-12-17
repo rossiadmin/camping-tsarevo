@@ -27,7 +27,7 @@ description: Camping Tsarevo liegt direkt am Meer, zwischen Tsarevo und Arapya. 
 
 # --- Words used on every page (buttons, menu, footer, photo viewer) ---
 ui:
-  call: Rufen Sie an ↗
+  call: Rufen Sie an
   # headings inside the "call" menu: phone numbers to call, then Viber/WhatsApp chat
   callHead: Anrufen
   chatHead: Chat
@@ -92,7 +92,7 @@ home:
     - a: "Tage am Meer. Ruhige Abende."
       b: "Echte Erholung."
       text: "Ein Ort, an dem Erholung aus den einfachen Dingen besteht – Meer, Sonne, frische Luft und Zeit für die Menschen, die wir lieben."
-  btnStay: Unterkünfte ansehen ↗
+  btnStay: Unterkünfte ansehen
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
     - Der Campingplatz aus der Luft, direkt am Meer

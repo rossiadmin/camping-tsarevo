@@ -27,7 +27,7 @@ description: Camping Tsarevo se află chiar pe malul mării, între Tsarevo și 
 
 # --- Words used on every page (buttons, menu, footer, photo viewer) ---
 ui:
-  call: Sunați-ne ↗
+  call: Sunați-ne
   # headings inside the "call" menu: phone numbers to call, then Viber/WhatsApp chat
   callHead: Apel
   chatHead: Chat
@@ -92,7 +92,7 @@ home:
     - a: "Zile la mare. Seri liniștite."
       b: "Odihnă adevărată."
       text: "Un loc în care odihna înseamnă lucrurile simple – mare, soare, aer curat și timp pentru cei dragi."
-  btnStay: Vedeți cazarea ↗
+  btnStay: Vedeți cazarea
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
     - Campingul văzut de sus, chiar lângă mare

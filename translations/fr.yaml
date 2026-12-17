@@ -28,7 +28,7 @@ description: Le Camping Tsarevo est situé au bord de la mer, entre Tsarevo et A
 
 # --- Words used on every page (buttons, menu, footer, photo viewer) ---
 ui:
-  call: Appelez-nous ↗
+  call: Appelez-nous
   # headings inside the "call" menu: phone numbers to call, then Viber/WhatsApp chat
   callHead: Appeler
   chatHead: Discuter
@@ -93,7 +93,7 @@ home:
     - a: "Des journées à la mer. Des soirées paisibles."
       b: "Un vrai repos."
       text: "Un lieu où le repos tient aux choses simples – la mer, le soleil, l’air frais et du temps pour ceux qu’on aime."
-  btnStay: Découvrir les hébergements ↗
+  btnStay: Découvrir les hébergements
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
     - Le camping vu du ciel, au bord de la mer

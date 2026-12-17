@@ -60,7 +60,6 @@ const factsClass = item.facts.length === 2 ? 'f2' : item.facts.length === 3 ? 'f
         {/* the price is a button to the Prices page */}
         <a class="ap-price" href={pagePath(lang, 'prices')}>
           <span>{ui.from} {euro(fromPrice[code])}<small>{ui.perNight} · {ui.allPrices}</small></span>
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
         </a>
         <div class="ap-btns">
           <CallButton lang={lang} up />

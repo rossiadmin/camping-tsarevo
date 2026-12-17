@@ -53,7 +53,6 @@ const h = d.home;
           {s.b2
             ? <div class="ap-stat2"><div><b>{s.b}</b><span>{s.s}</span></div><div><b>{s.b2}</b><span>{s.s2}</span></div></div>
             : <div><b>{s.b}</b><span>{s.s}</span></div>}
-          <svg class="ap-stat-go" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
         </a>
       ))}
     </div>
@@ -88,7 +87,6 @@ const h = d.home;
             <div class="ap-lc-txt">
               <h3>{c.t}</h3>
               <p>{c.p}</p>
-              <span>→</span>
             </div>
           </a>
         ))}
@@ -103,7 +101,7 @@ const h = d.home;
       <a class="rv-g" href={googleRating.url} target="_blank" rel="noopener">
         <b>{googleRating.score.toLocaleString(lang === 'en' ? 'en' : lang, { minimumFractionDigits: 1 })}</b>
         <span class="rv-st" aria-hidden="true">★★★★★</span>
-        {h.reviewsCount.replace('{n}', String(googleRating.count))} →
+        {h.reviewsCount.replace('{n}', String(googleRating.count))}
       </a>
       <div class="rv-cards">
         {reviews.map((r) => (

@@ -28,7 +28,7 @@ description: Къмпинг Царево е на първа линия до мо
 
 # --- Words used on every page (buttons, menu, footer, photo viewer) ---
 ui:
-  call: Обадете се ↗
+  call: Обадете се
   # headings inside the "call" menu: phone numbers to call, then Viber/WhatsApp chat
   callHead: Обаждане
   chatHead: Чат
@@ -93,7 +93,7 @@ home:
     - a: "Морски дни. Тихи вечери."
       b: "Истинска почивка."
       text: "Място, където почивката е свързана с простите неща – море, слънце, свеж въздух и време за любимите ни хора."
-  btnStay: Разгледайте настаняването ↗
+  btnStay: Разгледайте настаняването
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
     - Къмпингът от въздуха, на брега на морето
