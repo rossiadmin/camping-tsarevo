@@ -22,14 +22,23 @@ const real: Record<string, string[]> = {
     '/images/bungalows/Type1FrontLine/IMG_8308.JPG',
     '/images/bungalows/Type1FrontLine/IMG_1152.jpg', // смалена от 4284×5712 на 1200×1600
   ],
-  // Бунгало Тип 1 – втори и трети ред (resources/Bungalows/Type1): отвън, хол, кухня, спалня, спалня, баня
+  // Бунгало Тип 1 – втори и трети ред: всички 14 от resources/Bungalows/Type1 (2026-12-24; няма fssort.ini,
+  // редът е мой: отвън, видео на верандата, хол и кухня, спални, баня)
   b2: [
-    '/images/bungalows/Type1/IMG_0402.jpg',
-    '/images/bungalows/Type1/IMG_4343.JPG',
-    '/images/bungalows/Type1/IMG_5868.JPG',
-    '/images/bungalows/Type1/IMG_0574.mp4', // видео (без звук); снимката за миниатюрата е IMG_0574.jpg
-    '/images/bungalows/Type1/503c8afc-79d7-4ba9-85c8-88d7e05f1ec5.JPG',
-    '/images/bungalows/Type1/IMG_1054.JPG',
+    '/images/bungalows/Type1/IMG_0402.jpg', // отвън
+    '/images/bungalows/Type1/IMG_5863.JPG', // бунгалото с верандата
+    '/images/bungalows/Type1/IMG_4324.JPG', // бунгалата към морето
+    '/images/bungalows/Type1/IMG_5857.JPG', // алеята между бунгалата към морето (смалена на 1200×1600)
+    '/images/bungalows/Type1/IMG_0574.mp4', // видео на верандата (без звук); миниатюрата е IMG_0574.jpg
+    '/images/bungalows/Type1/IMG_4343.JPG', // хол
+    '/images/bungalows/Type1/5b9c6c28-dace-4789-8664-5f4a5f5e28ef.JPG', // хол с кухня и диван
+    '/images/bungalows/Type1/01e84b89-ff11-4a05-a9b8-bf360c7f14b9.JPG', // диванът
+    '/images/bungalows/Type1/IMG_5868.JPG', // кухня
+    '/images/bungalows/Type1/503c8afc-79d7-4ba9-85c8-88d7e05f1ec5.JPG', // спалня
+    '/images/bungalows/Type1/7ff773da-40eb-4e41-9f9e-2125d09f085a.JPG', // спалня
+    '/images/bungalows/Type1/IMG_4346.JPG', // спалня с единично легло
+    '/images/bungalows/Type1/IMG_1054.JPG', // баня
+    '/images/bungalows/Type1/IMG_1152.jpg', // баня (смалена на 1200×1600)
   ],
   // Бунгало Тип 2: отвън, веранда, кухня, спалня (двойна), спалня (единични), баня
   b3: [
