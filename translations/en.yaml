@@ -240,9 +240,14 @@ pool:
   # Descriptions of the 4 pool photos, in the order they are shown
   photoAlt:
     - The pool with sun loungers and umbrellas at sunset, overlooking the sea
-    - The pool and the first-line bungalows
+    - The pool and the sea, seen from the veranda
+    - The pool with sun loungers and umbrellas on the first line by the sea
+    - The crystal-clear water of the pool
+    - The children’s section of the pool
+    - The pool and the reception building
+    - The lit pool in the evening
+    - The pool in the evening under the full moon
     - Sunset over the sea, seen from the pool
-    - A beanbag with the campsite logo by the pool at sunset
   description: A 6×12 m salt-water pool on the first line, with a sea view.
   h1a: A pool
   h1b: with a sea view

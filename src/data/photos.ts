@@ -90,13 +90,19 @@ const real: Record<string, string[]> = {
   ],
 };
 
-// Снимки за страницата „Басейн“: първата е голямата снимка горе, всички 4 са в галерията.
+// Снимки за страницата „Басейн“: всички 9 от resources/Pool (2026-12-24; няма fssort.ini, редът е мой).
+// Първата е голямата снимка горе (трябва да е хоризонтална); всички са в галерията.
 // Текстовете за достъпност са в pool.photoAlt, в същия ред.
 export const poolPhotos = [
-  '/images/pool/3b28688a-a716-4bca-a7c1-e903c447dad4.JPG', // басейнът по залез (хоризонтална)
-  '/images/bungalows/Type1FrontLine/3f626f6c-70fc-4a84-a73d-16c2a49b7a22_cropped.jpg', // басейнът и бунгалата
+  '/images/pool/3b28688a-a716-4bca-a7c1-e903c447dad4.JPG', // басейнът по залез (хоризонтална – голямата снимка горе)
+  '/images/pool/IMG_6151.JPG', // басейнът и морето от верандата (смалена на 1200×1600)
+  '/images/pool/f1655f7c-b5a0-470a-8832-2a8101079fd3.JPG', // басейнът с шезлонги и морето (смалена на 1200×1600)
+  '/images/pool/IMG_6179.JPG', // басейнът отблизо
+  '/images/pool/IMG_6181.JPG', // детската част
+  '/images/pool/IMG_6177.JPG', // басейнът и сградата на рецепцията
+  '/images/pool/IMG_6154.JPG', // басейнът вечер
+  '/images/pool/IMG_6155.JPG', // басейнът вечер, с пълна луна
   '/images/pool/IMG_0169.JPG', // залез над морето
-  '/images/hero/4-sunset.jpg', // пуф с логото по залез
 ].map(asset);
 
 const order = ['b1', 'b2', 'b3', 'vip', 'apt', 'room', 'caravan', 'camper'];
