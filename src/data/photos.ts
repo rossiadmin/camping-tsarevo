@@ -64,12 +64,17 @@ const real: Record<string, string[]> = {
     '/images/campers/26670c2d-fa33-4a12-9f34-4f4012b0823c.JPG',
     '/images/campers/IMG_5872.JPG',
   ],
-  // VIP апартамент (resources/Hotel/VIP): хол, кухня с изглед, кухня, спалня
+  // VIP апартамент: всички 8 от resources/Hotel/VIP (2026-12-24; няма fssort.ini, редът е мой):
+  // тераса, видео, трапезария и хол, кухня, спални
   vip: [
-    '/images/hotel/VIP/IMG_4335.JPG',
-    '/images/hotel/VIP/IMG_3829.JPG',
-    '/images/hotel/VIP/IMG_3828.JPG',
-    '/images/hotel/VIP/IMG_4336.JPG',
+    '/images/hotel/VIP/IMG_1356.jpg', // голямата тераса над морето (смалена от 4184×5579)
+    '/images/hotel/VIP/685C46BE-8865-49CD-BBB3-C7407FEDA3D1.mp4', // видео-разходка: хол, кухня и терасата с морето (без звук, 368×640); миниатюрата е същото име .jpg
+    '/images/hotel/VIP/att.-1TPtDpWS_BFqTB176hBrBL0NX-jlGaWPDUiMb6A01c.JPG', // трапезария с прозорци към терасата
+    '/images/hotel/VIP/IMG_4335.JPG', // хол с диван
+    '/images/hotel/VIP/IMG_3828.JPG', // кухня
+    '/images/hotel/VIP/IMG_3829.JPG', // кухня с изглед
+    '/images/hotel/VIP/IMG_3925.JPG', // спалня
+    '/images/hotel/VIP/IMG_4336.JPG', // спалня
   ],
   // Апартаменти с една спалня: всички 14 от resources/Hotel/apartments (2026-12-24; няма fssort.ini, редът е мой):
   // тераси и сградата, видео, хол и кухня, спални, баня. Снимките над 1600 px са смалени.
