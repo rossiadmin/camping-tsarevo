@@ -334,9 +334,10 @@ a.ap-stat:hover, a.ap-stat:focus-visible { border-color: var(--em); transform: t
   .hero-logo { max-width: 200px; justify-self: start; order: -1; }
   /* телефон и таблет (owner chose option B on 2026-12-24): снимката в истинските си цветове, само лека неутрална сянка долу зад текста */
   .home-hero { align-items: flex-end; min-height: 640px; }
-  .home-hero::before { background: linear-gradient(180deg, rgba(0, 0, 0, 0) 18%, rgba(0, 0, 0, .42) 40%, rgba(0, 0, 0, .6) 62%, rgba(0, 0, 0, .7) 100%); }
+  .home-hero::before { background: linear-gradient(180deg, rgba(0, 0, 0, 0) 12%, rgba(0, 0, 0, .5) 32%, rgba(0, 0, 0, .72) 55%, rgba(0, 0, 0, .82) 100%); }
   .home-hero .ap-w { padding-top: 140px; }
-  .home-hero .hero-txt { text-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
+  .home-hero .hero-txt { text-shadow: 0 1px 2px rgba(0, 0, 0, .9), 0 2px 14px rgba(0, 0, 0, .75); }
+  .home-hero .hero-txt p:not(.hero-h) { font-weight: 500; }
   .hero-logo { position: absolute; top: 14px; right: 16px; width: 150px; max-width: none; order: 0; }
   .hero-dots { top: 20px; bottom: auto; left: 20px; transform: none; }
   .hero-dots i { width: 26px; height: 4px; }
