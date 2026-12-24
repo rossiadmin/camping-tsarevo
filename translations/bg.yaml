@@ -28,10 +28,9 @@ description: Къмпинг Царево е на първа линия до мо
 
 # --- Words used on every page (buttons, menu, footer, photo viewer) ---
 ui:
-  call: Обадете се
-  # headings inside the "call" menu: phone numbers to call, then Viber/WhatsApp chat
+  call: Свържете се с нас
+  # label on the "call" tile in the contact menu (under each phone number; Viber and WhatsApp keep their names)
   callHead: Обаждане
-  chatHead: Чат
   menu: Меню
   skip: Към съдържанието
   phone: Телефон
@@ -360,9 +359,8 @@ contact:
   h1a: Свържете се
   h1b: с нас
   text: Обадете се или ни пишете – с радост ще ви помогнем да изберете настаняване и дати.
-  # Map section under the contact tiles: heading (a + italic b), name of the map for screen readers, link text
-  mapA: Как да
-  mapB: ни намерите
+  # "Where we are" card: second address line, name of the map for screen readers, map button text
+  street: Попски плаж, 8260 Царево
   mapTitle: Карта на Къмпинг Царево
   mapOpen: Отворете в Google Maps
 

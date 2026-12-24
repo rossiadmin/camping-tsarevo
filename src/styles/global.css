@@ -67,20 +67,22 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
 .home-hero:has(.ap-call[open]), .ap-card:has(.ap-call[open]) { overflow: visible; }
 .home-hero .ap-w:has(.ap-call[open]) { z-index: 5; }
 .site-header .ap-call-menu { left: auto; right: 0; }
-.ap-call-menu a { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-radius: 10px; color: var(--dark); font: 700 16px var(--d); white-space: nowrap; }
-.ap-call-menu a:hover, .ap-call-menu a:focus-visible { background: var(--bg); color: var(--em); }
-.ap-call-menu svg { flex: none; color: var(--em); }
-.ap-call-menu { text-align: left; }
-.ap-call-menu ul { margin: 0; padding: 0; list-style: none; }
-.ap-call-menu .ap-call-h { max-width: none; margin: 0; padding: 10px 14px 4px; font: 800 13px var(--d); letter-spacing: .06em; text-transform: uppercase; color: var(--em); }
-.ap-call-menu .ap-call-h2 { margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--line); }
-.ap-chat { display: flex; align-items: center; gap: 8px; padding: 6px 8px 6px 14px; color: var(--dark); font: 600 15px var(--d); white-space: nowrap; }
-.ap-chat span { flex: 1; }
-.ap-call-menu a.ap-chat-ic { flex: none; width: 34px; height: 34px; padding: 0; border-radius: 50%; justify-content: center; gap: 0; }
-.ap-call-menu a.ap-viber, .ap-call-menu a.ap-viber:hover { background: #7360f2; }
-.ap-call-menu a.ap-whatsapp, .ap-call-menu a.ap-whatsapp:hover { background: #25d366; }
-.ap-call-menu a.ap-chat-ic:hover { filter: brightness(1.1); }
-.ap-call-menu a.ap-chat-ic svg { color: #fff; }
+/* меню „Свържете се с нас“ (вариант C): номер + три квадратни плочки */
+.ap-call-menu { text-align: left; padding: 8px; }
+.ap-cm { padding: 8px 6px 10px; }
+.ap-cm + .ap-cm { border-top: 1px solid var(--line); }
+.ap-call .ap-call-menu a.ap-cm-num { display: inline-block; margin: 0 0 10px 4px; color: var(--dark); font: 800 17px var(--d); white-space: nowrap; }
+.ap-call-menu a.ap-cm-num:hover, .ap-call-menu a.ap-cm-num:focus-visible { color: var(--em); text-decoration: underline; }
+.ap-cm-tiles { display: grid; grid-template-columns: repeat(3, 86px); gap: 8px; }
+.ap-call .ap-call-menu a.ap-cm-tile { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 13px 4px 10px; border-radius: 14px; color: #fff; font: 700 12.5px var(--d); white-space: nowrap; transition: filter .2s, transform .2s; }
+.ap-call-menu a.ap-cm-tile:hover, .ap-call-menu a.ap-cm-tile:focus-visible { filter: brightness(1.12); transform: translateY(-1px); color: #fff; }
+.ap-call-menu a.ap-cm-tel { background: var(--dark); }
+.ap-call-menu a.ap-viber { background: #7360f2; }
+.ap-call-menu a.ap-whatsapp { background: #25d366; }
+.ap-call-menu a.ap-cm-tile svg { color: #fff; }
+.ap-call .ap-call-menu a.ap-cm-tile span { color: #fff; font-size: inherit; }
+.ap-call .ap-call-menu a:hover { text-decoration: none; }
+.ap-call .ap-call-menu a.ap-cm-num:hover { text-decoration: underline; }
 
 /* ---------- горна лента и хедър ---------- */
 .topbar { position: relative; z-index: 60; background: var(--sun); color: var(--dark); font-size: 15px; }
@@ -291,6 +293,7 @@ a.ap-stat:hover, a.ap-stat:focus-visible { border-color: var(--em); transform: t
 .ap-tile b { display: block; font: 700 18px var(--d); margin-bottom: 4px; }
 .ap-tile span { color: var(--muted); font-size: 15px; }
 .ap-ico { width: 44px; height: 44px; border-radius: 12px; background: var(--aqua); margin-bottom: 14px; }
+.ct-where .ap-ico, .ct-two .ap-ico { display: flex; align-items: center; justify-content: center; background: #e3f4f0; color: var(--em); }
 
 /* ---------- басейн: снимка на цял екран + карти + галерия ---------- */
 .pool-hero { min-height: 600px; }
@@ -432,9 +435,12 @@ a.ap-stat:hover, a.ap-stat:focus-visible { border-color: var(--em); transform: t
 @media (max-width: 1000px) { .rv-cards { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .rv-cards { grid-template-columns: 1fr; gap: 14px; } }
 
-/* карта на страница „Контакти“ */
-.ct-map-h { margin-top: 70px; }
-.ct-map { margin-top: 24px; border-radius: 22px; overflow: hidden; border: 1px solid var(--line); background: #e6efed; box-shadow: 0 14px 40px rgba(16, 16, 16, .06); }
-.ct-map iframe { display: block; width: 100%; height: 440px; border: 0; }
-.ct-map-open { margin-top: 18px; }
-@media (max-width: 600px) { .ct-map-h { margin-top: 50px; } .ct-map iframe { height: 320px; } }
+/* страница „Контакти“ (вариант B): широка карта „Къде сме“ с картата горе, телефон и имейл отдолу */
+.ct-where { display: grid; grid-template-columns: 1fr 1.7fr; gap: 28px; align-items: stretch; }
+.ct-where-txt span { display: block; line-height: 1.55; }
+.ct-map-open { margin-top: 20px; }
+.ct-map { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #e6efed; min-height: 340px; }
+.ct-map iframe { display: block; width: 100%; height: 100%; min-height: 340px; border: 0; }
+.ct-two { grid-template-columns: 1fr 1fr; margin-top: 18px; }
+.ct-btn { margin-top: 18px; }
+@media (max-width: 1000px) { .ct-where { grid-template-columns: 1fr; gap: 20px; } .ct-map, .ct-map iframe { min-height: 300px; } .ct-two { grid-template-columns: 1fr; } }
