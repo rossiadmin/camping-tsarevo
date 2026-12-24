@@ -20,16 +20,23 @@ const isVideo = (src: string) => src.endsWith('.mp4');
 const still = (src: string) => (isVideo(src) ? src.replace(/\.mp4$/, '.jpg') : src);
 const total = photos.length;
 const id = (n: number) => `lb-${code}-${n}`;
+// galleries are made for 6 photos (timing in global.css); with another number each photo still gets 4 s:
+// own keyframes for this number and a delay per photo, set through CSS variables
+const n6 = total === 6;
+const a = 12 / total, p = 100 / total;
+const kf = n6 ? '' : `@keyframes apfade${total}{0%{opacity:0;pointer-events:none}${a}%{opacity:1;pointer-events:auto}${p - a / 3}%{opacity:1;pointer-events:auto}${p + (2 * a) / 3}%{opacity:0;pointer-events:none}100%{opacity:0;pointer-events:none}}@keyframes apon${total}{0%{border-color:transparent}${a}%{border-color:var(--accent)}${p + a / 6}%{border-color:var(--accent)}${p + (2 * a) / 3}%,100%{border-color:transparent}}`;
+const tvars = (i: number) => (n6 ? '' : `;--apdl:${-0.5 + 4 * i}s`);
 const factsClass = item.facts.length === 2 ? 'f2' : item.facts.length === 3 ? 'f3' : '';
 ---
 <article class="ap-card ap-room" id={code}>
-  <div class="ap-gal">
+  {kf && <style is:inline set:html={kf}></style>}
+  <div class:list={['ap-gal', { 'ap-gal-n': !n6 }]} style={n6 ? undefined : `--apn:${total};--apdur:${4 * total}s;--apfade:apfade${total};--apon:apon${total}`}>
     <div class="ap-stage">
       {photos.map((src, i) => (
         <a
           class={`ap-slide ap-s${i + 1}${isVideo(src) ? ' ap-vid' : ''}`}
           href={`#${id(i + 1)}`}
-          style={`background-image:url("${still(src)}")`}
+          style={`background-image:url("${still(src)}")${tvars(i)}`}
           aria-label={`${item.label} – ${ui.photo} ${i + 1} ${ui.of} ${total}`}
         >{isVideo(src) && <video src={src} poster={still(src)} autoplay muted loop playsinline aria-hidden="true"></video>}</a>
       ))}
@@ -40,7 +47,7 @@ const factsClass = item.facts.length === 2 ? 'f2' : item.facts.length === 3 ? 'f
         <a
           class={`ap-th ap-s${i + 1}${isVideo(src) ? ' ap-vid' : ''}`}
           href={`#${id(i + 1)}`}
-          style={`background-image:url("${still(src)}")`}
+          style={`background-image:url("${still(src)}")${tvars(i)}`}
           aria-label={`${ui.photo} ${i + 1}`}
         ></a>
       ))}

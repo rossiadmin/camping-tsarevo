@@ -1,14 +1,14 @@
 import { asset } from './base';
 
 // Снимки. Сложете файловете в public/images/ и ги изброете тук
-// (най-много 6 на настаняване; ако са по-малко, се повтарят).
+// (поне 6 на настаняване – ако са по-малко, се повтарят; може и повече, галерията ги показва всички).
 // Пътищата се пишат от public/ нататък ('/images/...'); asset() ги прави
 // верни и за прегледа в GitHub Pages.
 const placeholders = [1, 2, 3, 4, 5, 6].map((n) => asset(`/images/placeholder/${n}.svg`));
 
 const real: Record<string, string[]> = {
-  // Бунгало Тип 1 – първа линия (resources/Bungalows/Type1FrontLine, редът е от fssort.ini):
-  // басейн и бунгала, отвън, веранда, хол, кухня, спалня
+  // Бунгало Тип 1 – първа линия: всички 11 от resources/Bungalows/Type1FrontLine (2026-12-24), редът е от fssort.ini:
+  // басейн и бунгала, отвън, веранда, хол, кухня, спалня, хол с диван, спалня, видео-разходка, гледка към басейна и морето, баня
   b1: [
     '/images/bungalows/Type1FrontLine/3f626f6c-70fc-4a84-a73d-16c2a49b7a22_cropped.jpg',
     '/images/bungalows/Type1FrontLine/de472e52-831a-4e9e-aabf-5eb20b84492d.JPG',
@@ -16,6 +16,11 @@ const real: Record<string, string[]> = {
     '/images/bungalows/Type1FrontLine/IMG_4343.JPG',
     '/images/bungalows/Type1FrontLine/IMG_5868.JPG',
     '/images/bungalows/Type1FrontLine/503c8afc-79d7-4ba9-85c8-88d7e05f1ec5.JPG',
+    '/images/bungalows/Type1FrontLine/01e84b89-ff11-4a05-a9b8-bf360c7f14b9.JPG',
+    '/images/bungalows/Type1FrontLine/7ff773da-40eb-4e41-9f9e-2125d09f085a.JPG',
+    '/images/bungalows/Type1FrontLine/f0e764f00eae4cbe86854c08bbd925a6.mp4', // видео-разходка (от .MOV, без звук); миниатюрата е същото име .jpg
+    '/images/bungalows/Type1FrontLine/IMG_8308.JPG',
+    '/images/bungalows/Type1FrontLine/IMG_1152.jpg', // смалена от 4284×5712 на 1200×1600
   ],
   // Бунгало Тип 1 – втори и трети ред (resources/Bungalows/Type1): отвън, хол, кухня, спалня, спалня, баня
   b2: [
@@ -91,7 +96,7 @@ export function photosFor(code: string): string[] {
   const own = (real[code] ?? []).map(asset);
   const shift = Math.max(0, order.indexOf(code)) % placeholders.length;
   const base = own.length ? own : [...placeholders.slice(shift), ...placeholders.slice(0, shift)];
-  return Array.from({ length: 6 }, (_, i) => base[i % base.length]);
+  return Array.from({ length: Math.max(6, base.length) }, (_, i) => base[i % base.length]);
 }
 
 // Снимки за карусела на началната страница (сменят се на всеки 6 секунди).

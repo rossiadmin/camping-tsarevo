@@ -235,6 +235,12 @@ a.ap-stat:hover, a.ap-stat:focus-visible { border-color: var(--em); transform: t
 .ap-s1 { animation-delay: -.5s; } .ap-s2 { animation-delay: 3.5s; } .ap-s3 { animation-delay: 7.5s; }
 .ap-s4 { animation-delay: 11.5s; } .ap-s5 { animation-delay: 15.5s; } .ap-s6 { animation-delay: 19.5s; }
 .ap-gal:hover .ap-slide, .ap-gal:hover .ap-th { animation-play-state: paused; }
+/* gallery with more (or fewer) than 6 photos: 4 s each, timing from AccommodationCard; thumbnails wrap to a second row */
+@media (prefers-reduced-motion: no-preference) {
+  .ap-gal-n .ap-slide { animation: var(--apfade) var(--apdur) infinite backwards; animation-delay: var(--apdl); }
+  .ap-gal-n .ap-th { animation: var(--apon) var(--apdur) infinite backwards; animation-delay: var(--apdl); }
+}
+.ap-gal-n .ap-thumbs { row-gap: 6px; }
 @keyframes apfade { 0% { opacity: 0; pointer-events: none; } 2% { opacity: 1; pointer-events: auto; } 16% { opacity: 1; pointer-events: auto; } 18% { opacity: 0; pointer-events: none; } 100% { opacity: 0; pointer-events: none; } }
 @keyframes apon { 0% { border-color: transparent; } 2% { border-color: var(--accent); } 17% { border-color: var(--accent); } 18%, 100% { border-color: transparent; } }
 @media (prefers-reduced-motion: reduce) {
