@@ -1,6 +1,5 @@
 ---
 import { site } from '../data/site';
-import Social from './Social.astro';
 import CallButton from './CallButton.astro';
 import LangSwitch from './LangSwitch.astro';
 import { asset } from '../data/base';
@@ -27,7 +26,6 @@ const labels: Record<string, string> = {
     <div class="topbar-r">
       {site.phones.map((t) => <a href={t.href}>{t.label}</a>)}
       <a class="topbar-mail" href={site.emailHref}>{site.email}</a>
-      <Social extra="topbar-soc" />
       <LangSwitch lang={lang} page={page} />
     </div>
   </div>

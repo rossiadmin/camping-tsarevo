@@ -465,13 +465,8 @@ a.ap-stat:hover, a.ap-stat:focus-visible { border-color: var(--em); transform: t
 .soc-icons .soc-ic { width: 42px; height: 42px; background: rgba(255, 255, 255, .12); color: #fff; transition: background .2s, color .2s; }
 .soc-icons a:hover .soc-ic, .soc-icons a:focus-visible .soc-ic { background: var(--sun); color: var(--dark); }
 .foot-follow { margin-top: 22px !important; }
-.topbar .topbar-soc { gap: 6px; padding-left: 18px; border-left: 1px solid rgba(14, 80, 99, .25); }
-.topbar .topbar-soc .soc-ic { width: 28px; height: 28px; background: var(--dark); color: var(--sun); }
-.topbar .topbar-soc .soc-ic svg { width: 16px; height: 16px; }
-.topbar .topbar-soc a:hover { text-decoration: none; }
-.topbar .topbar-soc a:hover .soc-ic { background: var(--em); color: #fff; }
 /* not desktop (below 1180 px, where the menu becomes ☰): the yellow bar shows only the two phones and the language switch (owner, 2026-12-24) */
-@media (max-width: 1180px) { .topbar .topbar-soc, .topbar-place, .topbar-mail { display: none; } .topbar .ap-w { justify-content: center; } }
+@media (max-width: 1180px) { .topbar-place, .topbar-mail { display: none; } .topbar .ap-w { justify-content: center; } }
 .soc-buttons { flex-direction: column; align-items: stretch; gap: 8px; margin-top: 16px; }
 .ap-contact .ap-tile .soc-buttons a { display: flex; gap: 12px; padding: 10px 16px 10px 10px; border-radius: 14px; color: #fff; font: 700 16px var(--d); transition: filter .2s, transform .2s; }
 .ap-contact .ap-tile .soc-buttons a:hover { text-decoration: none; filter: brightness(1.1); transform: translateY(-1px); }
