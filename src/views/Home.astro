@@ -40,7 +40,10 @@ const h = d.home;
       </div>
       <img class="hero-logo" src={asset('/logo-transparent.png')} alt={d.siteName} width="380" height="359" />
     </div>
-    <div class="hero-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    {/* the bars show which photo is on; with JavaScript they are buttons, and photos can also be swiped */}
+    <div class="hero-dots">
+      {heroSlides.map((_, i) => <button type="button" class="hero-dot" aria-label={h.slideLabel.replace('{n}', String(i + 1))}><i></i></button>)}
+    </div>
   </section>
 
   <div class="ap-w">
@@ -116,4 +119,51 @@ const h = d.home;
   </section>
 
   <CTA lang={lang} />
+  <script>
+    // Home slideshow by hand (owner's wish 2026-12-24): swipe or drag the photo, tap a bar, or use the ← → keys.
+    // It still changes by itself every 12 s; after a change by hand the 12 s start again.
+    // Without JavaScript the CSS-only slideshow runs as before.
+    const hero = document.querySelector<HTMLElement>('.home-hero');
+    if (hero) {
+      const slides = [...hero.querySelectorAll<HTMLElement>('.hero-slide')];
+      const texts = [...hero.querySelectorAll<HTMLElement>('.hero-txt')];
+      const dots = [...hero.querySelectorAll<HTMLButtonElement>('.hero-dot')];
+      const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let cur = 0;
+      let timer = 0;
+      const show = (n: number) => {
+        cur = (n + slides.length) % slides.length;
+        [slides, texts, dots].forEach((list) => list.forEach((el, i) => el.classList.toggle('on', i === cur)));
+        dots.forEach((d, i) => d.setAttribute('aria-current', String(i === cur)));
+        clearTimeout(timer);
+        if (!still) timer = window.setTimeout(() => show(cur + 1), 12000);
+      };
+      hero.classList.add('cx-js');
+      show(0);
+      dots.forEach((d, i) => d.addEventListener('click', () => show(i)));
+      // swipe / drag anywhere on the photo; a tap without moving changes the photo too (left third = back, rest = forward)
+      let x0: number | null = null;
+      hero.addEventListener('pointerdown', (e) => {
+        if ((e.target as Element).closest('a, button, summary, details')) { x0 = null; return; }
+        x0 = e.clientX;
+        hero.setPointerCapture(e.pointerId);
+      });
+      hero.addEventListener('pointerup', (e) => {
+        if (x0 === null) return;
+        const dx = e.clientX - x0;
+        x0 = null;
+        if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1));
+        else if (Math.abs(dx) < 8) {
+          const r = hero.getBoundingClientRect();
+          show(cur + (e.clientX - r.left < r.width / 3 ? -1 : 1));
+        }
+      });
+      hero.addEventListener('pointercancel', () => { x0 = null; });
+      hero.addEventListener('dragstart', (e) => e.preventDefault());
+      hero.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') show(cur + 1);
+        if (e.key === 'ArrowLeft') show(cur - 1);
+      });
+    }
+  </script>
 </Base>

@@ -93,6 +93,8 @@ home:
       b: "Odihnă adevărată."
       text: "Un loc în care odihna înseamnă lucrurile simple – mare, soare, aer curat și timp pentru cei dragi."
   btnStay: Vedeți cazarea
+  # Name of each small bar under the home photos (for screen readers); {n} = photo number
+  slideLabel: "Fotografia {n}"
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
     - Campingul văzut de sus, chiar lângă mare

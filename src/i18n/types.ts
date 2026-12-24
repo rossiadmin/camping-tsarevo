@@ -33,7 +33,7 @@ export interface Dict {
   };
   cta: { a: string; b: string; text: string };
   home: {
-    title: string; heroTexts: { a: string; b: string; text: string }[]; btnStay: string;
+    title: string; heroTexts: { a: string; b: string; text: string }[]; btnStay: string; slideLabel: string;
     heroAlt: string[];
     stats: (Fact & { b2?: string; s2?: string })[];
     introA: string; introB: string; p1: string; p2: string;

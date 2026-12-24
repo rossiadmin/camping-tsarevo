@@ -94,6 +94,8 @@ home:
       b: "Un vrai repos."
       text: "Un lieu où le repos tient aux choses simples – la mer, le soleil, l’air frais et du temps pour ceux qu’on aime."
   btnStay: Découvrir les hébergements
+  # Name of each small bar under the home photos (for screen readers); {n} = photo number
+  slideLabel: "Photo {n}"
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
     - Le camping vu du ciel, au bord de la mer

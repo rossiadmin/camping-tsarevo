@@ -94,6 +94,8 @@ home:
       b: "Истинска почивка."
       text: "Място, където почивката е свързана с простите неща – море, слънце, свеж въздух и време за любимите ни хора."
   btnStay: Разгледайте настаняването
+  # Name of each small bar under the home photos (for screen readers); {n} = photo number
+  slideLabel: "Снимка {n}"
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
     - Къмпингът от въздуха, на брега на морето

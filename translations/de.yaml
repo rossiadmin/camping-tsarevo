@@ -93,6 +93,8 @@ home:
       b: "Echte Erholung."
       text: "Ein Ort, an dem Erholung aus den einfachen Dingen besteht – Meer, Sonne, frische Luft und Zeit für die Menschen, die wir lieben."
   btnStay: Unterkünfte ansehen
+  # Name of each small bar under the home photos (for screen readers); {n} = photo number
+  slideLabel: "Foto {n}"
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
     - Der Campingplatz aus der Luft, direkt am Meer

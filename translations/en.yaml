@@ -93,6 +93,8 @@ home:
       b: "A real holiday."
       text: "A place where rest is about the simple things – the sea, the sun, fresh air and time for the people we love."
   btnStay: Explore accommodation
+  # Name of each small bar under the home photos (for screen readers); {n} = photo number
+  slideLabel: "Photo {n}"
   # Descriptions of the 4 carousel photos (for blind visitors and Google)
   heroAlt:
     - The campsite from above, right by the sea

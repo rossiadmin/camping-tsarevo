@@ -146,20 +146,34 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
 
 /* автоматичен карусел (само CSS): 4 снимки по 6 секунди */
 .hero-cx { position: absolute; inset: 0; }
-.hero-slide { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; animation: hxfade 24s infinite backwards; }
-.hero-slide:nth-child(1) { animation-delay: -.5s; } .hero-slide:nth-child(2) { animation-delay: 5.5s; }
-.hero-slide:nth-child(3) { animation-delay: 11.5s; } .hero-slide:nth-child(4) { animation-delay: 17.5s; }
+.hero-slide { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; animation: hxfade 48s infinite backwards; }
+.hero-slide:nth-child(1) { animation-delay: -1s; } .hero-slide:nth-child(2) { animation-delay: 11s; }
+.hero-slide:nth-child(3) { animation-delay: 23s; } .hero-slide:nth-child(4) { animation-delay: 35s; }
 @keyframes hxfade { 0% { opacity: 0; } 3% { opacity: 1; } 25% { opacity: 1; } 29% { opacity: 0; } 100% { opacity: 0; } }
 .hero-dots { position: absolute; z-index: 3; left: 50%; bottom: 96px; transform: translateX(-50%); display: flex; gap: 8px; }
-.hero-dots i { width: 34px; height: 5px; border-radius: 3px; background: rgba(255, 255, 255, .4); animation: hxdot 24s infinite backwards; }
-.hero-dots i:nth-child(1) { animation-delay: -.5s; } .hero-dots i:nth-child(2) { animation-delay: 5.5s; }
-.hero-dots i:nth-child(3) { animation-delay: 11.5s; } .hero-dots i:nth-child(4) { animation-delay: 17.5s; }
+.hero-dot { padding: 10px 0; margin: -10px 0; border: 0; background: none; cursor: pointer; display: flex; }
+.hero-dots i { display: block; width: 34px; height: 5px; border-radius: 3px; background: rgba(255, 255, 255, .4); animation: hxdot 48s infinite backwards; }
+.hero-dot:nth-child(1) i { animation-delay: -1s; } .hero-dot:nth-child(2) i { animation-delay: 11s; }
+.hero-dot:nth-child(3) i { animation-delay: 23s; } .hero-dot:nth-child(4) i { animation-delay: 35s; }
+.hero-dot:hover i { background: rgba(255, 255, 255, .8); }
+.hero-dot:focus-visible { outline: 2px solid var(--sun); outline-offset: 2px; border-radius: 4px; }
+/* слайдшоу на ръка (с JavaScript): плъзгане, бутони-чертички, клавиши ← → */
+.home-hero.cx-js { touch-action: pan-y; -webkit-user-select: none; user-select: none; cursor: grab; }
+.home-hero.cx-js:active { cursor: grabbing; }
+.home-hero.cx-js a, .home-hero.cx-js button, .home-hero.cx-js summary { cursor: pointer; }
+.home-hero.cx-js .hero-slide, .home-hero.cx-js .hero-txt, .home-hero.cx-js .hero-dots i { animation: none; }
+.home-hero.cx-js .hero-slide { opacity: 0; transition: opacity .8s ease; }
+.home-hero.cx-js .hero-slide.on { opacity: 1; }
+.home-hero.cx-js .hero-txt { opacity: 0; transform: translateY(14px); visibility: hidden; transition: opacity .4s, transform .4s, visibility 0s .4s; }
+.home-hero.cx-js .hero-txt.on { opacity: 1; transform: none; visibility: visible; transition: opacity .6s .2s, transform .6s .2s, visibility 0s; }
+.home-hero.cx-js .hero-dots i { background: rgba(255, 255, 255, .4); }
+.home-hero.cx-js .hero-dot.on i { background: var(--sun); }
 @keyframes hxdot { 0% { background: rgba(255, 255, 255, .4); } 3%, 25% { background: var(--sun); } 29%, 100% { background: rgba(255, 255, 255, .4); } }
 /* текст за всяка снимка: четирите текста са един върху друг и се сменят заедно със снимките */
 .hero-txts { display: grid; }
-.hero-txt { grid-area: 1 / 1; align-self: end; opacity: 0; animation: hxtxt 24s infinite backwards; }
-.hero-txt:nth-child(1) { animation-delay: -.5s; } .hero-txt:nth-child(2) { animation-delay: 5.5s; }
-.hero-txt:nth-child(3) { animation-delay: 11.5s; } .hero-txt:nth-child(4) { animation-delay: 17.5s; }
+.hero-txt { grid-area: 1 / 1; align-self: end; opacity: 0; animation: hxtxt 48s infinite backwards; }
+.hero-txt:nth-child(1) { animation-delay: -1s; } .hero-txt:nth-child(2) { animation-delay: 11s; }
+.hero-txt:nth-child(3) { animation-delay: 23s; } .hero-txt:nth-child(4) { animation-delay: 35s; }
 @keyframes hxtxt {
   0%, 1.5% { opacity: 0; transform: translateY(14px); }
   4.5%, 23.5% { opacity: 1; transform: none; }
