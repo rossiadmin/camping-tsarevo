@@ -57,6 +57,14 @@ const real: Record<string, string[]> = {
     '/images/caravans/IMG_6241.JPG',
     '/images/caravans/IMG_5872.JPG',
     '/images/campers/IMG_0029.jpg', // каравани под навесите по залез (от resources/Campers/Campers)
+    // общите бани и тоалетни (resources/Campers/SharedBathrooms, 2026-12-24; снимките са смалени от ~4300×5700)
+    '/images/shared-bathrooms/IMG_5849.jpg', // санитарната сграда отвън
+    '/images/shared-bathrooms/IMG_5871.JPG', // санитарната сграда отвън
+    '/images/shared-bathrooms/IMG_5841.jpg', // коридорът вътре
+    '/images/shared-bathrooms/IMG_5843.jpg', // баня с душ и тоалетна
+    '/images/shared-bathrooms/IMG_5845.jpg', // душ
+    '/images/shared-bathrooms/IMG_5847.jpg', // мивка
+    '/images/shared-bathrooms/IMG_5848.jpg', // тоалетна
   ],
   // Кемпери (resources/Campers/Campers): на място, от въздуха, места с дръвчета
   camper: [
