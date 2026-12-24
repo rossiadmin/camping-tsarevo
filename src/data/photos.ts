@@ -71,19 +71,28 @@ const real: Record<string, string[]> = {
     '/images/hotel/VIP/IMG_3828.JPG',
     '/images/hotel/VIP/IMG_4336.JPG',
   ],
-  // Апартаменти с една спалня (resources/Hotel/apartments):
-  // тераса към морето, хол с кухня, хол, спалня, веранда на партера, баня
+  // Апартаменти с една спалня: всички 14 от resources/Hotel/apartments (2026-12-24; няма fssort.ini, редът е мой):
+  // тераси и сградата, видео, хол и кухня, спални, баня. Снимките над 1600 px са смалени.
   apt: [
-    '/images/hotel/apartments/PHOTO-2024-07-11-16-55-35(1).jpg',
-    '/images/hotel/apartments/35a5e33e-0ee7-40d4-8589-4f6d607a6a8f.JPG',
-    '/images/hotel/apartments/36a2b01f-822d-4777-a98b-f3c9dddf3767.JPG',
-    '/images/hotel/apartments/IMG_4336.JPG',
+    '/images/hotel/apartments/PHOTO-2024-07-11-16-55-35(1).jpg', // терасата с изглед към морето
+    '/images/hotel/apartments/db6d4a7d-54f3-4013-a161-df6b7503efc5.JPG', // терасата на първия етаж
+    '/images/hotel/apartments/e3dd8f03-86f4-4a3d-833f-5e8377b6c6e4.JPG', // верандата на партерния апартамент
     '/images/hotel/apartments/IMG_0518.jpg', // сградата на рецепцията по залез
-    '/images/hotel/apartments/PHOTO-2024-07-11-16-55-38.jpg',
+    '/images/hotel/apartments/b0be2417-e999-457f-9732-f841d0e0bc65.mp4', // видео-разходка из апартамента (без звук, 464×832); миниатюрата е същото име .jpg
+    '/images/hotel/apartments/fb4424fc-082e-45f5-83fc-1d6b04cfd5c2.JPG', // хол с трапезария
+    '/images/hotel/apartments/35a5e33e-0ee7-40d4-8589-4f6d607a6a8f.JPG', // хол с кухня
+    '/images/hotel/apartments/36a2b01f-822d-4777-a98b-f3c9dddf3767.JPG', // хол
+    '/images/hotel/apartments/IMG_7356.JPG', // кухня и маса
+    '/images/hotel/apartments/IMG_7357.JPG', // хол с диван
+    '/images/hotel/apartments/645b6d6c-38df-4bb0-96bf-3457f0aa6aa3.JPG', // спалня с две легла
+    '/images/hotel/apartments/IMG_4336.JPG', // спалня с двойно легло
+    '/images/hotel/apartments/20540256-c224-4e0c-81e2-b91890955f60.JPG', // баня
+    '/images/hotel/apartments/PHOTO-2024-07-11-16-55-38.jpg', // баня
   ],
   // Двойни стаи (resources/Hotel/rooms): стая с TV, легла, гардероб/хладилник, баня
   room: [
     '/images/hotel/rooms/65d0366b-d9a4-45c8-8e7a-6cad08010bca.JPG',
+    '/images/hotel/rooms/IMG_5953.mp4', // видео-разходка из стаята (от IMG_5953.MOV, без звук, 720×1280); миниатюрата е IMG_5953.jpg
     '/images/hotel/rooms/3b337efa-77ea-4c71-b914-2ad7e7cc6b19.JPG',
     '/images/hotel/rooms/8e4fcdad-267b-4934-bad5-764a793dea11.JPG',
     '/images/hotel/rooms/8074115e-ba15-48ca-8d84-eb8e745fcc98.JPG',
