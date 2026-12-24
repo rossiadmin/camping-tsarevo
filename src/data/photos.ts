@@ -28,7 +28,7 @@ const real: Record<string, string[]> = {
     '/images/bungalows/Type1/IMG_0402.jpg', // отвън
     '/images/bungalows/Type1/IMG_5863.JPG', // бунгалото с верандата
     '/images/bungalows/Type1/IMG_4324.JPG', // бунгалата към морето
-    '/images/bungalows/Type1/IMG_5857.JPG', // алеята между бунгалата към морето (смалена на 1200×1600)
+    '/images/bungalows/Type1/IMG_5864.JPG', // бунгало с морето отзад (2026-12-24, 720×960)
     '/images/bungalows/Type1/IMG_0574.mp4', // видео на верандата (без звук); миниатюрата е IMG_0574.jpg
     '/images/bungalows/Type1/IMG_4343.JPG', // хол
     '/images/bungalows/Type1/5b9c6c28-dace-4789-8664-5f4a5f5e28ef.JPG', // хол с кухня и диван
@@ -37,10 +37,9 @@ const real: Record<string, string[]> = {
     '/images/bungalows/Type1/503c8afc-79d7-4ba9-85c8-88d7e05f1ec5.JPG', // спалня
     '/images/bungalows/Type1/7ff773da-40eb-4e41-9f9e-2125d09f085a.JPG', // спалня
     '/images/bungalows/Type1/IMG_4346.JPG', // спалня с единично легло
-    '/images/bungalows/Type1/IMG_1054.JPG', // баня
     '/images/bungalows/Type1/IMG_1152.jpg', // баня (смалена на 1200×1600)
   ],
-  // Бунгало Тип 2: отвън, веранда, кухня, спалня (двойна), спалня (единични), баня
+  // Бунгало Тип 2: отвън, веранда, кухня, спалня (двойна), спалня (единични), баня, баня
   b3: [
     '/images/bungalows/Type2/69116789-9cd9-4a26-957a-7803e21e38ba.JPG',
     '/images/bungalows/Type2/IMG_6185.JPG',
@@ -48,6 +47,7 @@ const real: Record<string, string[]> = {
     '/images/bungalows/Type2/af74d1ef-2943-403e-a02b-d22429346923.JPG',
     '/images/bungalows/Type2/IMG_6184.JPG',
     '/images/bungalows/Type2/IMG_6126.JPG',
+    '/images/bungalows/Type2/IMG_6126-2.JPG', // втора баня (2026-12-24, от public/images/bungalow2, смалена от 1536×2048; същото име като горната, затова -2)
   ],
   // Каравани (resources/Campers/Caravans): навеси и море, каравани на място, от въздуха, навес, места с дръвчета
   caravan: [
