@@ -360,6 +360,11 @@ contact:
   h1a: Свържете се
   h1b: с нас
   text: Обадете се или ни пишете – с радост ще ви помогнем да изберете настаняване и дати.
+  # Map section under the contact tiles: heading (a + italic b), name of the map for screen readers, link text
+  mapA: Как да
+  mapB: ни намерите
+  mapTitle: Карта на Къмпинг Царево
+  mapOpen: Отворете в Google Maps
 
 # =====================================================================
 #  ACCOMMODATION CARDS (photo gallery + text), used on the pages above

@@ -23,6 +23,15 @@ const p = d.contact;
         <CallButton lang={lang} />
         <a class="ap-btn ap-out" href={site.emailHref}>{d.ui.writeUs}</a>
       </div>
+
+      {/* Google map (owner's link in site.mapLink); loads only when it comes near the screen */}
+      <h2 class="ap-h2 ct-map-h">{p.mapA} <em>{p.mapB}</em></h2>
+      <div class="ct-map">
+        <iframe
+          src={`https://maps.google.com/maps?q=${encodeURIComponent(site.map.name)}&ll=${site.map.lat},${site.map.lng}&z=15&hl=${lang}&output=embed`}
+          title={p.mapTitle} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <a class="ap-btn ap-out ct-map-open" href={site.mapLink} target="_blank" rel="noopener">{p.mapOpen}</a>
     </div>
   </section>
 </Base>

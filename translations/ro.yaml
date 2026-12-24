@@ -359,6 +359,11 @@ contact:
   h1a: Luați legătura
   h1b: cu noi
   text: Sunați-ne sau scrieți-ne – vă ajutăm cu plăcere să alegeți cazarea și datele.
+  # Map section under the contact tiles: heading (a + italic b), name of the map for screen readers, link text
+  mapA: Cum să
+  mapB: ne găsiți
+  mapTitle: Harta Camping Tsarevo
+  mapOpen: Deschideți în Google Maps
 
 # =====================================================================
 #  ACCOMMODATION CARDS (photo gallery + text), used on the pages above

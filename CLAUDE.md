@@ -51,7 +51,7 @@ Owner: Bulgarian campsite "Къмпинг Царево" (campingtsarevo.com), Bl
 - Galleries can hold a video: an `.mp4` entry in photos.ts plays by itself (autoplay, muted, loop) in its gallery slide and in the lightbox; its still frame (same name, `.jpg`) is the thumbnail with a ▶ sign (AccommodationCard `isVideo`; reduced-motion shows only the still). Made with ffmpeg (installed via winget 2026-12-13): silent (-an), 1280 px high, H.264, faststart. First one: b2 slot 4 = IMG_0574 (veranda, portrait) instead of IMG_4346.
 - Real photos for accommodation galleries are listed by hand in src/data/photos.ts `real` map (owner declined automatic folder loading – keep explicit lists). Done: b1, b2, b3, caravan, camper, pool, vip, apt, room (hotel photos in public/images/hotel/{VIP,apartments,rooms} from resources/Hotel; galleries always show 6 slots, so 4 photos repeat the first 2). Photo URLs in CSS are quoted (url("...")) because some file names contain "(1)". Home card for bungalows reuses the aerial photo.
 - EN/DE/FR/RO translations are drafts – need native review.
-- Map on contact page, SEO/OG image, sitemap (add @astrojs/sitemap if wanted).
+- Contact page has a Google map (iframe, place name + site.map coordinates, from the owner's link site.mapLink, 2026-12-24) and an "Отворете в Google Maps" button. Still open: SEO/OG image, sitemap (add @astrojs/sitemap if wanted).
 - Not yet verified with a real `npm run build` by the assistant (could not install Astro in its sandbox) – run it and fix any errors first.
 
 ## Conventions

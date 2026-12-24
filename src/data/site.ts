@@ -11,4 +11,8 @@ export const site = {
   email: 'reservations@campingtsarevo.com',
   emailHref: 'mailto:reservations@campingtsarevo.com',
   url: 'https://campingtsarevo.com',
+  // Карта на страница „Контакти“ (от Google Maps, 2026-12-24): mapLink = връзката на собственика,
+  // map = точката на къмпинга (ширина, дължина) и името на мястото в Google
+  mapLink: 'https://maps.app.goo.gl/jyKjMwYvjR6z5uvb6',
+  map: { lat: 42.1789792, lng: 27.8435376, name: 'Къмпинг Царево/ Camping Tsarevo' },
 };

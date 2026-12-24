@@ -65,6 +65,6 @@ export interface Dict {
     rulesA: string; rulesB: string; rules: { t: string; s: string }[];
     terms: { a: string; b: string; cols: { t: string; items: { k: string; s: string; sub?: string[] }[] }[] };
   };
-  contact: { title: string; description: string; h1a: string; h1b: string; text: string };
+  contact: { title: string; description: string; h1a: string; h1b: string; text: string; mapA: string; mapB: string; mapTitle: string; mapOpen: string };
   items: Record<'b1' | 'b2' | 'b3' | 'vip' | 'apt' | 'room' | 'caravan' | 'camper', Item>;
 }
