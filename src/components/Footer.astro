@@ -1,5 +1,6 @@
 ---
 import { site } from '../data/site';
+import Social from './Social.astro';
 import { asset } from '../data/base';
 import { getDict, pagePath, type Lang } from '../i18n';
 
@@ -15,6 +16,8 @@ const keys = ['bungalows', 'apartments', 'campers', 'pool', 'prices', 'contact']
       <div>
         <div class="brand"><img src={asset('/logo-transparent.png')} alt="" width="50" height="46" /><span>{d.siteName}</span></div>
         <p>{d.ui.footerText}</p>
+        <h4 class="foot-follow">{d.ui.follow}</h4>
+        <Social />
       </div>
       <div>
         <h4>{d.ui.pages}</h4>

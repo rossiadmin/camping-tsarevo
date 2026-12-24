@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import CallButton from '../components/CallButton.astro';
+import Social from '../components/Social.astro';
 import { site } from '../data/site';
 import { getDict, type Lang } from '../i18n';
 
@@ -41,6 +42,12 @@ const p = d.contact;
           <b>{d.ui.email}</b>
           <a href={site.emailHref}>{site.email}</a>
           <div class="ct-btn"><a class="ap-btn ap-out" href={site.emailHref}>{d.ui.writeUs}</a></div>
+        </div>
+        <div class="ap-tile">
+          <div class="ap-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.6-9-9.4A5 5 0 0 1 12 7a5 5 0 0 1 9 3.6C19 15.4 12 20 12 20z" /></svg></div>
+          <b>{d.ui.follow}</b>
+          <span>{d.ui.followText}</span>
+          <Social kind="buttons" />
         </div>
       </div>
     </div>

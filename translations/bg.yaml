@@ -51,6 +51,9 @@ ui:
   contacts: Контакти
   rights: Всички права запазени.
   footerText: Къмпинг на първа линия, между Царево и Арапя.
+  # Facebook / Instagram / TikTok: heading (footer and Contacts page) and the short line under it on the Contacts page
+  follow: Последвайте ни
+  followText: Снимки и новини от къмпинга
   writeUs: Пишете ни
   notFoundTitle: Страницата не е намерена
   notFoundText: Страницата, която търсите, не съществува или е преместена.

@@ -24,7 +24,7 @@ export interface Dict {
     call: string; callHead: string; menu: string; skip: string; phone: string; email: string; address: string;
     location: string; photo: string; of: string; close: string; prev: string; next: string;
     from: string; perNight: string; allPrices: string; language: string; pages: string; contacts: string;
-    rights: string; footerText: string; writeUs: string; notFoundTitle: string;
+    rights: string; footerText: string; follow: string; followText: string; writeUs: string; notFoundTitle: string;
     notFoundText: string; backHome: string;
   };
   nav: {

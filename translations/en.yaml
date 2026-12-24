@@ -50,6 +50,9 @@ ui:
   contacts: Contact
   rights: All rights reserved.
   footerText: A first-line campsite between Tsarevo and Arapya.
+  # Facebook / Instagram / TikTok: heading (footer and Contacts page) and the short line under it on the Contacts page
+  follow: Follow us
+  followText: Photos and news from the campsite
   writeUs: Write to us
   notFoundTitle: Page not found
   notFoundText: The page you are looking for does not exist or has moved.

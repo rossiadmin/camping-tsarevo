@@ -50,6 +50,9 @@ ui:
   contacts: Kontakt
   rights: Alle Rechte vorbehalten.
   footerText: Campingplatz in erster Reihe, zwischen Tsarevo und Arapya.
+  # Facebook / Instagram / TikTok: heading (footer and Contacts page) and the short line under it on the Contacts page
+  follow: Folgen Sie uns
+  followText: Fotos und Neuigkeiten vom Campingplatz
   writeUs: Schreiben Sie uns
   notFoundTitle: Seite nicht gefunden
   notFoundText: Die gesuchte Seite existiert nicht oder wurde verschoben.
