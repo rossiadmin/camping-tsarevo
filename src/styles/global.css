@@ -448,6 +448,9 @@ a.ap-stat:hover, a.ap-stat:focus-visible { border-color: var(--em); transform: t
 /* one row: 3 cards on desktop, 2 on tablets, 1 on phones; moved by the script in Home.astro */
 .rv-cards { position: relative; display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: 18px; }
 .rv-cards::-webkit-scrollbar { display: none; }
+@media (hover: hover) { .rv-cards { cursor: grab; -webkit-user-select: none; user-select: none; } }
+.rv-cards.rv-drag { scroll-snap-type: none; }
+.rv-cards.rv-drag:active { cursor: grabbing; }
 .rv-cards:focus-visible { outline: 3px solid var(--em); outline-offset: 4px; }
 .rv-dots { display: flex; justify-content: center; margin-top: 12px; }
 .rv-dots[hidden], .rv-dots button[hidden] { display: none; }

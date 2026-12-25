@@ -121,7 +121,7 @@ home:
       s: piscine à l’eau salée
   introA: Un camping au bord de l’eau,
   introB: entre Tsarevo et Arapya
-  p1: Le camping s’étend sur 13 décares (1,3 ha) en première ligne face à la plage, avec un accès facile à la route principale. Vous y trouverez 25 bungalows, une partie hôtelière avec appartements et chambres, 26 emplacements pour caravanes et une zone pour camping-cars.
+  p1: Le camping s’étend sur 13 décares (1,3 ha) en première ligne face à la plage, avec un accès facile à la route principale. Vous y trouverez 25 bungalows, une partie hôtelière avec appartements et chambres, 26 emplacements pour caravanes, camping-cars et tentes.
   p2: Après la plage, une piscine avec vue sur la mer vous attend, avec transats et parasols gratuits.
   boxTitle: Tout au même endroit
   box:
@@ -142,7 +142,7 @@ home:
   cards:
     - key: bungalows
       t: Bungalows
-      p: 25 bungalows pour 4 à 6 personnes, en première ligne et en deuxième et troisième rangées.
+      p: 25 bungalows pour 6 personnes maximum, en première ligne et en deuxième et troisième rangées.
     - key: apartments
       t: Partie hôtel
       p: Un appartement VIP, des appartements d’une chambre et des chambres doubles.

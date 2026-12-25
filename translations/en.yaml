@@ -120,7 +120,7 @@ home:
       s: salt-water pool
   introA: A campsite right on the shore,
   introB: between Tsarevo and Arapya
-  p1: The campsite covers 13 decares (1.3 ha) on the first line by the beach, with easy access to the main road. You will find 25 bungalows, a hotel part with apartments and rooms, 26 caravan pitches and a camper area.
+  p1: The campsite covers 13 decares (1.3 ha) on the first line by the beach, with easy access to the main road. You will find 25 bungalows, a hotel part with apartments and rooms, 26 pitches for caravans, campers and tents.
   p2: After the beach, a pool with a sea view awaits, with sun loungers and umbrellas free of charge.
   boxTitle: Everything in one place
   box:
@@ -141,7 +141,7 @@ home:
   cards:
     - key: bungalows
       t: Bungalows
-      p: 25 bungalows for 4–6 guests, on the first line and in the second and third rows.
+      p: 25 bungalows for up to 6 guests, on the first line and in the second and third rows.
     - key: apartments
       t: Hotel rooms
       p: A VIP apartment, one-bedroom apartments and double rooms.

@@ -120,7 +120,7 @@ home:
       s: piscină cu apă sărată
   introA: Un camping chiar pe mal,
   introB: între Tsarevo și Arapya
-  p1: Campingul se întinde pe 13 decare (1,3 ha) pe prima linie la plajă, cu acces ușor la drumul principal. Aici găsiți 25 de bungalouri, o parte hotelieră cu apartamente și camere, 26 de locuri pentru rulote și o zonă pentru autorulote.
+  p1: Campingul se întinde pe 13 decare (1,3 ha) pe prima linie la plajă, cu acces ușor la drumul principal. Aici găsiți 25 de bungalouri, o parte hotelieră cu apartamente și camere, 26 de locuri pentru rulote, autorulote și corturi.
   p2: După plajă vă așteaptă o piscină cu vedere la mare, cu șezlonguri și umbrele gratuite.
   boxTitle: Totul într-un singur loc
   box:
@@ -141,7 +141,7 @@ home:
   cards:
     - key: bungalows
       t: Bungalouri
-      p: 25 de bungalouri pentru 4–6 oaspeți, pe prima linie și în rândurile al doilea și al treilea.
+      p: 25 de bungalouri pentru până la 6 oaspeți, pe prima linie și în rândurile al doilea și al treilea.
     - key: apartments
       t: Zona hotelieră
       p: Un apartament VIP, apartamente cu un dormitor și camere duble.

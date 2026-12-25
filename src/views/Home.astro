@@ -189,6 +189,7 @@ const h = d.home;
       let settle = 0;
       let seen = false;
       let touching = false;
+      let drag: { x: number; left: number; from: number } | null = null;
       const mark = () => bars.forEach((b, i) => {
         b.hidden = i >= stops();
         b.classList.toggle('on', i === at);
@@ -198,7 +199,7 @@ const h = d.home;
         clearTimeout(tick);
         if (calm) return;
         tick = window.setTimeout(() => {
-          const busy = !seen || document.hidden || touching || row.matches(':hover') || rowDots.matches(':hover')
+          const busy = !seen || document.hidden || touching || !!drag || row.matches(':hover') || rowDots.matches(':hover')
             || row.matches(':focus-visible') || !!rowDots.querySelector(':focus-visible');
           if (busy) wait(); else go(at + 1);
         }, 5000);
@@ -213,6 +214,8 @@ const h = d.home;
       row.addEventListener('scroll', () => {
         clearTimeout(settle);
         settle = window.setTimeout(() => {
+          if (drag) return;
+          row.classList.remove('rv-drag');
           at = Math.min(stops() - 1, Math.round(row.scrollLeft / step()));
           mark();
           wait();
@@ -220,6 +223,30 @@ const h = d.home;
       }, { passive: true });
       row.addEventListener('touchstart', () => { touching = true; }, { passive: true });
       ['touchend', 'touchcancel'].forEach((t) => row.addEventListener(t, () => { touching = false; wait(); }));
+      // drag with the mouse (owner's wish 2026-12-25); fingers use the normal scrolling of the row
+      row.addEventListener('pointerdown', (e) => {
+        if (e.pointerType !== 'mouse' || e.button !== 0) return;
+        drag = { x: e.clientX, left: row.scrollLeft, from: Math.min(stops() - 1, Math.round(row.scrollLeft / step())) };
+        row.setPointerCapture(e.pointerId);
+        row.classList.add('rv-drag');
+      });
+      row.addEventListener('pointermove', (e) => {
+        if (drag) row.scrollLeft = drag.left - (e.clientX - drag.x);
+      });
+      const drop = (e: PointerEvent) => {
+        if (!drag) return;
+        const moved = drag.x - e.clientX;
+        const { from } = drag;
+        drag = null;
+        // a short pull (over 40 px) is enough for one card; a long one moves several
+        const by = Math.abs(moved) > 40 ? Math.sign(moved) * Math.max(1, Math.round(Math.abs(moved) / step())) : 0;
+        const to = Math.min(stops() - 1, Math.max(0, from + by));
+        if (Math.abs(row.scrollLeft - to * step()) < 2) row.classList.remove('rv-drag');
+        go(to);
+      };
+      row.addEventListener('pointerup', drop);
+      row.addEventListener('pointercancel', drop);
+      row.addEventListener('dragstart', (e) => e.preventDefault());
       bars.forEach((b, i) => b.addEventListener('click', () => go(i)));
       new IntersectionObserver(([e]) => { seen = e.isIntersecting; }, { threshold: 0.3 }).observe(row);
       addEventListener('resize', mark);

@@ -120,7 +120,7 @@ home:
       s: Salzwasser-Pool
   introA: Ein Campingplatz direkt am Ufer,
   introB: zwischen Tsarevo und Arapya
-  p1: Der Campingplatz erstreckt sich über 13 Dekar (1,3 ha) in erster Reihe am Strand, mit einfacher Anbindung an die Hauptstraße. Sie finden hier 25 Bungalows, einen Hotelteil mit Apartments und Zimmern, 26 Stellplätze für Wohnwagen und einen Bereich für Wohnmobile.
+  p1: Der Campingplatz erstreckt sich über 13 Dekar (1,3 ha) in erster Reihe am Strand, mit einfacher Anbindung an die Hauptstraße. Sie finden hier 25 Bungalows, einen Hotelteil mit Apartments und Zimmern, 26 Stellplätze für Wohnwagen, Wohnmobile und Zelte.
   p2: Nach dem Strand wartet ein Pool mit Meerblick, Sonnenliegen und Sonnenschirme sind kostenlos.
   boxTitle: Alles an einem Ort
   box:
@@ -141,7 +141,7 @@ home:
   cards:
     - key: bungalows
       t: Bungalows
-      p: 25 Bungalows für 4–6 Gäste, in erster Reihe sowie in zweiter und dritter Reihe.
+      p: 25 Bungalows für bis zu 6 Gäste, in erster Reihe sowie in zweiter und dritter Reihe.
     - key: apartments
       t: Hotelteil
       p: Ein VIP-Apartment, Apartments mit einem Schlafzimmer und Doppelzimmer.
