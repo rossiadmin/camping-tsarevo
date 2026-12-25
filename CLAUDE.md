@@ -16,6 +16,8 @@ Owner: Bulgarian campsite "Къмпинг Царево" (campingtsarevo.com), Bl
 
 ## Hosting on Cloudflare (being set up since 2026-12-25)
 - Goal: campingtsarevo.com served by Cloudflare Workers static assets (free), built from GitHub on every push to `main` (build `npm run build`, deploy `npx wrangler deploy`). Settings in `wrangler.jsonc` (dist/, force trailing slash, 404 page). Until the switch the old WordPress site at SuperHosting is live.
+- Test address since 2026-12-25: https://camping-tsarevo.campingtsarevo.workers.dev (GitHub connected, builds on every push).
+- `worker/video.js` runs ONLY for /images/*.mp4 (run_worker_first in wrangler.jsonc): Cloudflare static files ignore Range requests (always 200, whole file) and iPhone/iPad Safari needs 206 partial answers to play videos. Do not remove; new videos must stay under /images/ with a lower-case .mp4.
 - `public/_redirects` = 301s from the old WordPress addresses (Cyrillic, percent-encoded in upper AND lower case, with and without the last slash) to the new pages; tested with `npx wrangler dev`.
 - Privacy and cookie policy (2026-12-25, from the old site): pages `privacy-policy` and `cookie-policy` (Legal.astro, footer links ui.privacy/ui.cookies), texts in `translations/legal.bg.yaml` + `legal.en.yaml` (loaded by src/i18n/legal.ts; de/fr/ro show the English text). The cookie text says the site sets NO cookies and only the Google map on Contacts may, after the visitor clicks "Покажи картата" – update it if analytics, forms or other embeds are ever added.
 - Domain registered at SuperHosting, nameservers at Cloudflare. Email reservations@ = Cloudflare Email Routing → Gmail, sending via SMTP2GO. Never delete the MX/TXT/CNAME records for email when changing DNS.

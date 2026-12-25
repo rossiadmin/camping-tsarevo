@@ -4,8 +4,12 @@
   "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
   "name": "camping-tsarevo",
   "compatibility_date": "2026-12-01",
+  // worker/video.js се изпълнява само за видеата (.mp4), за да тръгват и на iPhone/iPad
+  "main": "./worker/video.js",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/images/*.mp4"],
     "html_handling": "force-trailing-slash",
     "not_found_handling": "404-page"
   }
