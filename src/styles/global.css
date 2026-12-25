@@ -305,6 +305,7 @@ a.ap-stat:hover, a.ap-stat:focus-visible { border-color: var(--em); transform: t
 .ap-tile b { display: block; font: 700 18px var(--d); margin-bottom: 4px; }
 .ap-tile span { color: var(--muted); font-size: 15px; }
 .ap-ico { width: 44px; height: 44px; border-radius: 12px; background: var(--aqua); margin-bottom: 14px; }
+.ap-fac { display: block; width: 60px; height: 60px; margin-bottom: 12px; }
 .ct-where .ap-ico, .ct-two .ap-ico { display: flex; align-items: center; justify-content: center; background: #e3f4f0; color: var(--em); }
 
 /* ---------- басейн: снимка на цял екран + карти + галерия ---------- */

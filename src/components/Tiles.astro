@@ -1,14 +1,33 @@
 ---
+// Facility boxes on the campers page. Coloured icons like the home cards (owner chose option B on 2026-12-25).
+// Icons go by position: same order as campers.tiles in translations/*.yaml.
 interface Props { a: string; b: string; items: { t: string; s: string }[] }
 const { a, b, items } = Astro.props;
+const icons = [
+  // electricity: plug + lightning
+  '<path d="M22 6v12M36 6v12" stroke="#0e5063" stroke-width="4"/><path d="M14 18h30v9a15 15 0 0 1-30 0z" fill="#6ac7bb" stroke="#0e5063" stroke-width="3"/><path d="M29 42v8a7 7 0 0 0 14 0" stroke="#0e5063" stroke-width="3"/><path d="M53 24l-7 12h6l-3 10 9-13h-6z" fill="#ffe14d" stroke="#f6b318" stroke-width="2"/>',
+  // water and drain: tap with a drop
+  '<path d="M6 22h26a14 14 0 0 1 14 14v4H34v-3a3 3 0 0 0-3-3H6z" fill="#6ac7bb" stroke="#0e5063" stroke-width="3"/><path d="M21 22V11" stroke="#0e5063" stroke-width="3"/><path d="M12 10h18" stroke="#f6b318" stroke-width="5"/><path d="M40 45c-5 7-5 12 0 12s5-5 0-12z" fill="#6ac7bb" stroke="#0e5063" stroke-width="2.5"/>',
+  // service buildings: shower
+  '<path d="M10 58V18a11 11 0 0 1 22 0v2" stroke="#0e5063" stroke-width="3.5"/><path d="M17 33a15 13 0 0 1 30 0z" fill="#ffe14d" stroke="#0e5063" stroke-width="3"/><path d="M22 41v5M32 41v5M42 41v5M22 53v4M32 53v4M42 53v4" stroke="#6ac7bb" stroke-width="4"/>',
+  // washing machines
+  '<rect x="11" y="6" width="42" height="52" rx="6" fill="#fff" stroke="#0e5063" stroke-width="3"/><path d="M11 20h42" stroke="#0e5063" stroke-width="2.5"/><circle cx="20" cy="13" r="2.8" fill="#f6b318"/><circle cx="29" cy="13" r="2.8" fill="#f6b318"/><circle cx="32" cy="39" r="13" fill="#e3f4f0" stroke="#0e5063" stroke-width="3"/><path d="M21.500 40c3.500-3 7-3 10.500 0s7 3 10.500 0a10.600 10.600 0 0 1-21 0z" fill="#6ac7bb"/>',
+  // canopy: caravan under a roof
+  '<path d="M4 20l8-11h40l8 11z" fill="#ffe14d" stroke="#0e5063" stroke-width="3"/><path d="M9 20v38M55 20v38" stroke="#0e5063" stroke-width="3"/><path d="M18 50V38a7 7 0 0 1 7-7h14a7 7 0 0 1 7 7v12z" fill="#fff" stroke="#0e5063" stroke-width="3"/><rect x="24" y="37" width="9" height="6" rx="1" fill="#6ac7bb"/><circle cx="32" cy="52" r="4.500" fill="#fff" stroke="#0e5063" stroke-width="3"/>',
+  // pool: ladder in the water
+  '<circle cx="52" cy="12" r="6.500" fill="#ffe14d"/><path d="M4 44c5-4 9-4 14 0s9 4 14 0 9-4 14 0 9 4 14 0v14H4z" fill="#6ac7bb"/><path d="M19 47V15a5 5 0 0 1 10 0M37 47V15a5 5 0 0 1 10 0M19 24h18M19 34h18" stroke="#0e5063" stroke-width="3.500"/>',
+];
 ---
 <section class="ap-sec">
   <div class="ap-w">
     <h2 class="ap-h2">{a} <em>{b}</em></h2>
     <div class="ap-sub"></div>
     <div class="ap-grid">
-      {items.map((i) => (
-        <div class="ap-tile"><div class="ap-ico" aria-hidden="true"></div><b>{i.t}</b><span>{i.s}</span></div>
+      {items.map((i, n) => (
+        <div class="ap-tile">
+          <svg class="ap-fac" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={icons[n] ?? ''}></svg>
+          <b>{i.t}</b><span>{i.s}</span>
+        </div>
       ))}
     </div>
   </div>
