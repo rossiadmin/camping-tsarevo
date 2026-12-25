@@ -509,7 +509,7 @@ items:
     desc: 26 pitches with power, water and drain; seasonal rental under a canopy is available.
     facts:
       - b: 26
-        s: pitches
+        s: pitches in total
       - b: 6×7 m
         s: canopy
     features:
@@ -525,8 +525,6 @@ items:
     title: Camper area
     desc: A camper area with all the amenities and access to the pool.
     facts:
-      - b: 25
-        s: pitches
       - b: 2
         s: service buildings
     features:

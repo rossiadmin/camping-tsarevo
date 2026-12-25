@@ -509,7 +509,7 @@ items:
     desc: 26 Stellplätze mit Strom, Wasser und Abwasser; Saisonmiete unter einer Überdachung möglich.
     facts:
       - b: 26
-        s: Stellplätze
+        s: Stellplätze insgesamt
       - b: 6×7 m
         s: Überdachung
     features:
@@ -525,8 +525,6 @@ items:
     title: Wohnmobilbereich
     desc: Ein Bereich für Wohnmobile mit allen Annehmlichkeiten und Zugang zum Pool.
     facts:
-      - b: 25
-        s: Stellplätze
       - b: 2
         s: Sanitärgebäude
     features:

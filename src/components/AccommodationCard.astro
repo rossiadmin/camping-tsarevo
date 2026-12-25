@@ -26,7 +26,7 @@ const n6 = total === 6;
 const a = 12 / total, p = 100 / total;
 const kf = n6 ? '' : `@keyframes apfade${total}{0%{opacity:0;pointer-events:none}${a}%{opacity:1;pointer-events:auto}${p - a / 3}%{opacity:1;pointer-events:auto}${p + (2 * a) / 3}%{opacity:0;pointer-events:none}100%{opacity:0;pointer-events:none}}@keyframes apon${total}{0%{border-color:transparent}${a}%{border-color:var(--accent)}${p + a / 6}%{border-color:var(--accent)}${p + (2 * a) / 3}%,100%{border-color:transparent}}`;
 const tvars = (i: number) => (n6 ? '' : `;--apdl:${-0.5 + 4 * i}s`);
-const factsClass = item.facts.length === 2 ? 'f2' : item.facts.length === 3 ? 'f3' : '';
+const factsClass = item.facts.length <= 2 ? 'f2' : item.facts.length === 3 ? 'f3' : '';
 ---
 <article class="ap-card ap-room" id={code}>
   {kf && <style is:inline set:html={kf}></style>}

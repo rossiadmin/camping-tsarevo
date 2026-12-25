@@ -510,7 +510,7 @@ items:
     desc: 26 emplacements avec électricité, eau et évacuation ; location saisonnière possible sous abri.
     facts:
       - b: 26
-        s: emplacements
+        s: emplacements au total
       - b: 6×7 m
         s: abri
     features:
@@ -526,8 +526,6 @@ items:
     title: Zone camping-cars
     desc: Une zone pour camping-cars avec tout le confort et l’accès à la piscine.
     facts:
-      - b: 25
-        s: emplacements
       - b: 2
         s: blocs sanitaires
     features:

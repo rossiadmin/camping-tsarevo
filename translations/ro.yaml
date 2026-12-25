@@ -509,7 +509,7 @@ items:
     desc: 26 de locuri cu curent, apă și canalizare; posibilitate de închiriere sezonieră sub copertină.
     facts:
       - b: 26
-        s: locuri
+        s: locuri în total
       - b: 6×7 m
         s: copertină
     features:
@@ -525,8 +525,6 @@ items:
     title: Zona pentru autorulote
     desc: O zonă pentru autorulote, cu toate facilitățile și acces la piscină.
     facts:
-      - b: 25
-        s: locuri
       - b: 2
         s: clădiri sanitare
     features:
