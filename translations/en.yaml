@@ -88,15 +88,15 @@ home:
     - a: "Your summer"
       b: "starts here."
       text: "The sea is only a step away. Bungalows, apartments and caravan pitches in the fresh air of the southern Black Sea coast."
-    - a: "Sea. Calm."
+    - a: "Open space. Calm."
       b: "Nature."
-      text: "Set between the sea and the mountains, just a one-minute walk from the beach, our campsite is a place for a real holiday, far from the noise of the city and the rush of everyday life."
-    - a: "A place to"
-      b: "cool off in summer"
-      text: "Enjoy calm hours by the pool, with a separate section for our youngest guests. Sun loungers and umbrellas are available to all our guests."
+      text: "Between the sea and the mountains, a minute’s walk from the beach – a truly relaxing holiday far from the noise of the city."
+    - a: "Cool summer days"
+      b: "by the pool."
+      text: "Peaceful hours with a sea view and a separate children’s section for our youngest visitors. Sun loungers and umbrellas are free for our guests."
     - a: "Sea days. Quiet evenings."
       b: "A real holiday."
-      text: "A place where rest is about the simple things – the sea, the sun, fresh air and time for the people we love."
+      text: "A holiday of simple things – sea, sun, fresh air and time for the people you love."
   btnStay: Explore accommodation
   # Name of each small bar under the home photos (for screen readers); {n} = photo number
   slideLabel: "Photo {n}"
@@ -135,6 +135,8 @@ home:
   reviewsB: guests say
   # {n} is replaced by the number of Google reviews
   reviewsCount: "{n} reviews on Google"
+  # Read aloud for the small bars under the reviews (not visible); {n} = 1, 2, 3…
+  reviewLabel: "Review {n}"
   # The 4 photo cards. "key" is technical – do not change it.
   cards:
     - key: bungalows

@@ -88,15 +88,15 @@ home:
     - a: "Hier beginnt"
       b: "Ihr Sommer."
       text: "Das Meer ist nur einen Schritt entfernt. Bungalows, Apartments und Stellplätze für Wohnwagen in der frischen Luft der südlichen Schwarzmeerküste."
-    - a: "Meer. Ruhe."
+    - a: "Weite. Ruhe."
       b: "Natur."
-      text: "Zwischen Meer und Bergen gelegen, nur eine Gehminute vom Strand entfernt, bietet unser Campingplatz einen echten Urlaub fern vom Lärm der Stadt und der Hektik des Alltags."
-    - a: "Ein Ort für"
-      b: "sommerliche Abkühlung"
-      text: "Genießen Sie ruhige Stunden am Pool, mit einem eigenen Bereich für unsere kleinsten Gäste. Liegen und Sonnenschirme stehen allen unseren Gästen zur Verfügung."
+      text: "Zwischen Meer und Bergen, eine Gehminute vom Strand entfernt – erholsamer Urlaub fernab vom Lärm der Stadt."
+    - a: "Sommerliche Erfrischung"
+      b: "am Pool."
+      text: "Ruhige Stunden mit Meerblick und einem eigenen Kinderbereich für unsere kleinsten Besucher. Liegen und Sonnenschirme sind für unsere Gäste kostenlos."
     - a: "Tage am Meer. Ruhige Abende."
       b: "Echte Erholung."
-      text: "Ein Ort, an dem Erholung aus den einfachen Dingen besteht – Meer, Sonne, frische Luft und Zeit für die Menschen, die wir lieben."
+      text: "Urlaub mit den einfachen Dingen – Meer, Sonne, frische Luft und Zeit für die Menschen, die man liebt."
   btnStay: Unterkünfte ansehen
   # Name of each small bar under the home photos (for screen readers); {n} = photo number
   slideLabel: "Foto {n}"
@@ -135,6 +135,8 @@ home:
   reviewsB: Gäste sagen
   # {n} is replaced by the number of Google reviews
   reviewsCount: "{n} Bewertungen bei Google"
+  # Read aloud for the small bars under the reviews (not visible); {n} = 1, 2, 3…
+  reviewLabel: "Bewertung {n}"
   # The 4 photo cards. "key" is technical – do not change it.
   cards:
     - key: bungalows

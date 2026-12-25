@@ -89,15 +89,15 @@ home:
     - a: "C’est ici que votre"
       b: "été commence."
       text: "La mer est à deux pas. Bungalows, appartements et emplacements pour caravanes dans l’air frais du littoral sud de la mer Noire."
-    - a: "La mer. Le calme."
+    - a: "L’espace. Le calme."
       b: "La nature."
-      text: "Situé entre la mer et la montagne, à une minute à pied de la plage, notre camping vous offre de vraies vacances, loin du bruit de la ville et de l’agitation du quotidien."
-    - a: "Un lieu pour"
-      b: "se rafraîchir l’été"
-      text: "Profitez d’heures paisibles au bord de la piscine, avec un espace réservé à nos plus jeunes hôtes. Transats et parasols sont à la disposition de tous nos hôtes."
+      text: "Entre mer et montagne, à une minute à pied de la plage – de vraies vacances reposantes, loin du bruit de la ville."
+    - a: "La fraîcheur de l’été"
+      b: "au bord de la piscine."
+      text: "Des heures paisibles avec vue sur la mer et un espace enfants séparé pour nos plus jeunes visiteurs. Transats et parasols sont gratuits pour nos hôtes."
     - a: "Des journées à la mer. Des soirées paisibles."
       b: "Un vrai repos."
-      text: "Un lieu où le repos tient aux choses simples – la mer, le soleil, l’air frais et du temps pour ceux qu’on aime."
+      text: "Des vacances faites de choses simples – la mer, le soleil, l’air frais et du temps pour ceux qu’on aime."
   btnStay: Découvrir les hébergements
   # Name of each small bar under the home photos (for screen readers); {n} = photo number
   slideLabel: "Photo {n}"
@@ -136,6 +136,8 @@ home:
   reviewsB: nos clients
   # {n} is replaced by the number of Google reviews
   reviewsCount: "{n} avis sur Google"
+  # Read aloud for the small bars under the reviews (not visible); {n} = 1, 2, 3…
+  reviewLabel: "Avis {n}"
   # The 4 photo cards. "key" is technical – do not change it.
   cards:
     - key: bungalows

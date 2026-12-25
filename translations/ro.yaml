@@ -88,15 +88,15 @@ home:
     - a: "Aici începe"
       b: "vara voastră."
       text: "Marea este la doar un pas. Bungalouri, apartamente și locuri pentru rulote în aerul proaspăt al litoralului sudic al Mării Negre."
-    - a: "Mare. Liniște."
+    - a: "Spațiu. Liniște."
       b: "Natură."
-      text: "Situat între mare și munte, la doar un minut de mers pe jos de plajă, campingul nostru vă oferă o vacanță adevărată, departe de zgomotul orașului și de agitația de zi cu zi."
-    - a: "Un loc pentru"
-      b: "răcoare de vară"
-      text: "Bucurați-vă de ore liniștite lângă piscină, cu o zonă separată pentru cei mai mici oaspeți. Șezlongurile și umbrelele sunt la dispoziția tuturor oaspeților noștri."
+      text: "Între mare și munte, la un minut de mers pe jos de plajă – o vacanță odihnitoare, departe de zgomotul orașului."
+    - a: "Răcoare de vară"
+      b: "lângă piscină."
+      text: "Ore liniștite cu vedere la mare și o zonă separată pentru copii, pentru cei mai mici vizitatori. Șezlongurile și umbrelele sunt gratuite pentru oaspeții noștri."
     - a: "Zile la mare. Seri liniștite."
       b: "Odihnă adevărată."
-      text: "Un loc în care odihna înseamnă lucrurile simple – mare, soare, aer curat și timp pentru cei dragi."
+      text: "O vacanță cu lucruri simple – mare, soare, aer curat și timp pentru cei dragi."
   btnStay: Vedeți cazarea
   # Name of each small bar under the home photos (for screen readers); {n} = photo number
   slideLabel: "Fotografia {n}"
@@ -135,6 +135,8 @@ home:
   reviewsB: oaspeții noștri
   # {n} is replaced by the number of Google reviews
   reviewsCount: "{n} recenzii pe Google"
+  # Read aloud for the small bars under the reviews (not visible); {n} = 1, 2, 3…
+  reviewLabel: "Recenzia {n}"
   # The 4 photo cards. "key" is technical – do not change it.
   cards:
     - key: bungalows

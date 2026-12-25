@@ -97,7 +97,7 @@ const h = d.home;
     </div>
   </section>
 
-  {/* guest reviews from Google (owner chose option A: quote cards) */}
+  {/* guest reviews from Google (one moving row, owner chose option B on 2026-12-25) */}
   <section class="ap-sec rv-sec" style="padding-top:0">
     <div class="ap-w">
       <h2 class="ap-h2">{h.reviewsA} <em>{h.reviewsB}</em></h2>
@@ -106,7 +106,7 @@ const h = d.home;
         <span class="rv-st" aria-hidden="true">★★★★★</span>
         {h.reviewsCount.replace('{n}', String(googleRating.count))}
       </a>
-      <div class="rv-cards">
+      <div class="rv-cards" tabindex="0" role="group" aria-label={`${h.reviewsA} ${h.reviewsB}`}>
         {reviews.map((r) => (
           <figure class="rv-c">
             <span class="rv-st" aria-label="5/5">★★★★★</span>
@@ -114,6 +114,9 @@ const h = d.home;
             <figcaption>{r.name}</figcaption>
           </figure>
         ))}
+      </div>
+      <div class="rv-dots" hidden>
+        {reviews.map((_, i) => <button type="button" aria-label={h.reviewLabel.replace('{n}', String(i + 1))}><i></i></button>)}
       </div>
     </div>
   </section>
@@ -168,6 +171,61 @@ const h = d.home;
         if (r.bottom < 120 || r.top > innerHeight) return;
         show(cur + (e.key === 'ArrowRight' ? 1 : -1));
       });
+    }
+
+    // Guest reviews in one row (owner chose option B on 2026-12-25): moves by one card every 5 s, swipe or tap a bar.
+    // Waits while the mouse, a finger or the keyboard is on it, and while it is off screen.
+    // Without JavaScript it is a plain row that can be scrolled by hand.
+    const row = document.querySelector<HTMLElement>('.rv-cards');
+    const rowDots = document.querySelector<HTMLElement>('.rv-dots');
+    if (row && rowDots) {
+      const cards = [...row.children] as HTMLElement[];
+      const bars = [...rowDots.querySelectorAll('button')];
+      const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const step = () => cards[1].offsetLeft - cards[0].offsetLeft;
+      const stops = () => Math.max(1, Math.round((row.scrollWidth - row.clientWidth) / step()) + 1);
+      let at = 0;
+      let tick = 0;
+      let settle = 0;
+      let seen = false;
+      let touching = false;
+      const mark = () => bars.forEach((b, i) => {
+        b.hidden = i >= stops();
+        b.classList.toggle('on', i === at);
+        b.setAttribute('aria-current', String(i === at));
+      });
+      const wait = () => {
+        clearTimeout(tick);
+        if (calm) return;
+        tick = window.setTimeout(() => {
+          const busy = !seen || document.hidden || touching || row.matches(':hover') || rowDots.matches(':hover')
+            || row.matches(':focus-visible') || !!rowDots.querySelector(':focus-visible');
+          if (busy) wait(); else go(at + 1);
+        }, 5000);
+      };
+      const go = (n: number) => {
+        at = n % stops();
+        row.scrollTo({ left: at * step(), behavior: calm ? 'auto' : 'smooth' });
+        mark();
+        wait();
+      };
+      // after a swipe: light the bar of the card now on the left and start the 5 s again
+      row.addEventListener('scroll', () => {
+        clearTimeout(settle);
+        settle = window.setTimeout(() => {
+          at = Math.min(stops() - 1, Math.round(row.scrollLeft / step()));
+          mark();
+          wait();
+        }, 150);
+      }, { passive: true });
+      row.addEventListener('touchstart', () => { touching = true; }, { passive: true });
+      ['touchend', 'touchcancel'].forEach((t) => row.addEventListener(t, () => { touching = false; wait(); }));
+      bars.forEach((b, i) => b.addEventListener('click', () => go(i)));
+      new IntersectionObserver(([e]) => { seen = e.isIntersecting; }, { threshold: 0.3 }).observe(row);
+      addEventListener('resize', mark);
+      rowDots.hidden = false;
+      mark();
+      wait();
     }
   </script>
 </Base>

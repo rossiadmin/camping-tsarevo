@@ -38,7 +38,7 @@ export interface Dict {
     stats: (Fact & { b2?: string; s2?: string })[];
     introA: string; introB: string; p1: string; p2: string;
     boxTitle: string; box: string[];
-    cardsA: string; cardsB: string; reviewsA: string; reviewsB: string; reviewsCount: string;
+    cardsA: string; cardsB: string; reviewsA: string; reviewsB: string; reviewsCount: string; reviewLabel: string;
     cards: { key: string; t: string; p: string }[];
   };
   bungalows: {

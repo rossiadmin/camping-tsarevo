@@ -22,7 +22,7 @@ const icons = [
   <div class="ap-w">
     <h2 class="ap-h2">{a} <em>{b}</em></h2>
     <div class="ap-sub"></div>
-    <div class="ap-grid">
+    <div class="ap-grid ap-fac-grid">
       {items.map((i, n) => (
         <div class="ap-tile">
           <svg class="ap-fac" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={icons[n] ?? ''}></svg>
