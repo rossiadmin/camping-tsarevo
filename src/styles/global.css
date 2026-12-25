@@ -122,7 +122,10 @@ em { font-family: var(--s); font-style: italic; font-weight: 500; letter-spacing
 .nav a:hover::after { opacity: .45; }
 .nav a[aria-current="page"] { font-weight: 800; color: #052a35; }
 .nav a[aria-current="page"]::after { opacity: 1; }
-.header-cta { padding: 13px 24px; }
+/* always on one line (owner, 2026-12-25); a little tighter on desktop so the menu fits on one line too */
+.header-cta { padding: 13px 24px; white-space: nowrap; }
+.site-header .ap-call { flex: none; }
+@media (min-width: 1181px) { .site-header .ap-w { gap: 16px; } .nav { gap: 18px; } .header-cta { padding: 12px 18px; font-size: 15px; gap: 8px; } }
 .nav-toggle { position: absolute; opacity: 0; pointer-events: none; }
 .burger { display: none; width: 44px; height: 44px; border-radius: 10px; border: 2px solid var(--dark); cursor: pointer; align-items: center; justify-content: center; flex-direction: column; gap: 5px; }
 .burger span { display: block; width: 20px; height: 2px; background: var(--dark); }
@@ -343,6 +346,9 @@ a.ap-stat:hover, a.ap-stat:focus-visible { border-color: var(--em); transform: t
 .ap-contact { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .ap-contact .ap-tile a { font: 800 22px/1.2 var(--d); word-break: break-word; }
 .ap-contact .ap-tile a:hover { text-decoration: underline; }
+/* e-mail always on one line: 18 px, smaller only when the card is narrow (owner, 2026-12-25) */
+.ct-mail { container-type: inline-size; }
+.ap-contact .ap-tile .ct-mail a { font-size: 16px; font-size: min(18px, 5.5cqw); white-space: nowrap; word-break: normal; }
 .ap-contact .ap-tile a.ap-tel { display: block; }
 .ap-contact .ap-tile a.ap-tel + a.ap-tel { margin-top: 6px; }
 
