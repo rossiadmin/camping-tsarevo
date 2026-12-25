@@ -49,5 +49,20 @@ const preview = import.meta.env.PUBLIC_PREVIEW === '1';
       <slot />
     </main>
     <Footer lang={lang} />
+    <script>
+      // Keyboard in the open photo viewer (all galleries, owner's wish 2026-12-25): ← → change the photo, Esc closes.
+      // The viewer itself is CSS-only (:target); without JavaScript the ‹ › and × buttons still work.
+      document.addEventListener('keydown', (e) => {
+        if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return; // e.g. Alt + ← = browser "back"
+        const open = document.querySelector('.ap-lbx:target');
+        if (!open) return;
+        const cls = { ArrowRight: '.ap-lbx-n', ArrowLeft: '.ap-lbx-p', Escape: '.ap-lbx-x' }[e.key];
+        const link = cls && open.querySelector<HTMLAnchorElement>(cls);
+        if (!link) return;
+        e.preventDefault();
+        // replace = the browser's "back" button leaves the viewer instead of going through every photo
+        location.replace(link.href);
+      });
+    </script>
   </body>
 </html>

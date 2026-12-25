@@ -160,9 +160,13 @@ const h = d.home;
       });
       hero.addEventListener('pointercancel', () => { x0 = null; });
       hero.addEventListener('dragstart', (e) => e.preventDefault());
-      hero.addEventListener('keydown', (e) => {
-        if (e.key === 'ArrowRight') show(cur + 1);
-        if (e.key === 'ArrowLeft') show(cur - 1);
+      // ← → work without clicking first, as long as the slideshow is on screen (owner's wish 2026-12-25)
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return; // e.g. Alt + ← = browser "back"
+        const r = hero.getBoundingClientRect();
+        if (r.bottom < 120 || r.top > innerHeight) return;
+        show(cur + (e.key === 'ArrowRight' ? 1 : -1));
       });
     }
   </script>

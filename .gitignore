@@ -15,3 +15,7 @@ public/mockups/
 
 # Cloudflare local test files
 .wrangler/
+
+# Playwright test tool (local only)
+.mcp.json
+.playwright-mcp/
