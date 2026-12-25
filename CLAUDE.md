@@ -4,18 +4,18 @@ Owner: Bulgarian campsite "Къмпинг Царево" (campingtsarevo.com), Bl
 
 ## Commands (run in this folder)
 - `npm install` once, then `npm run dev` → http://localhost:4321 (or double-click `start.bat` on Windows)
-- `npm run build` → static site in `dist/` (upload the CONTENTS of dist/ to hosting `public_html`)
+- `npm run build` → static site in `dist/` (only for checking; Cloudflare builds the live site itself)
 - `npm run preview` → serve dist/ locally
 - On Windows PowerShell, if scripts are blocked: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
 
 ## GitHub (public repo, set up 2026-12-06)
 - Public repository; `resources/` is in .gitignore and must never be pushed (owner's original logo/vector files). Mockups also ignored.
-- `.github/workflows/deploy.yml` builds on every push to `main` and publishes a PREVIEW on GitHub Pages (`https://<user>.github.io/<repo>/`) with `BASE_PATH`/`SITE_URL` from configure-pages and `PUBLIC_PREVIEW=1` (adds noindex). The real site is still campingtsarevo.com (upload dist/ as before; locally base is "/").
+- `.github/workflows/deploy.yml` builds on every push to `main` and publishes a PREVIEW on GitHub Pages (`https://<user>.github.io/<repo>/`) with `BASE_PATH`/`SITE_URL` from configure-pages and `PUBLIC_PREVIEW=1` (adds noindex). The real site campingtsarevo.com is built separately by Cloudflare from the same push (see below); locally base is "/".
 - Because of the sub-folder, every path to a file in public/ must go through `asset()` from `src/data/base.ts`, and page links through `pagePath()` – never write a bare "/images/..." or "/logo.png" in a component. photos.ts keeps plain '/images/...' lists and maps them through asset() at export.
 - Linux build on GitHub is case-sensitive: file names in photos.ts must match exactly (e.g. .JPG vs .jpg).
 
-## Hosting on Cloudflare (being set up since 2026-12-25)
-- Goal: campingtsarevo.com served by Cloudflare Workers static assets (free), built from GitHub on every push to `main` (build `npm run build`, deploy `npx wrangler deploy`). Settings in `wrangler.jsonc` (dist/, force trailing slash, 404 page). Until the switch the old WordPress site at SuperHosting is live.
+## Hosting on Cloudflare (LIVE since 2026-12-25)
+- campingtsarevo.com is served by Cloudflare Workers static assets (free), built from GitHub on every push to `main` (build `npm run build`, deploy `npx wrangler deploy`). Settings in `wrangler.jsonc` (dist/, force trailing slash, 404 page). EVERY PUSH TO main GOES LIVE on campingtsarevo.com within about 2 minutes – test before pushing. Custom domain set in the dashboard (Worker > Settings > Domains & Routes); www = proxied CNAME + redirect rule "www to main" (301 to the root). DNS record mail = A 185.80.2.226 (old SuperHosting mailbox).
 - Test address since 2026-12-25: https://camping-tsarevo.campingtsarevo.workers.dev (GitHub connected, builds on every push).
 - `worker/video.js` runs ONLY for /images/*.mp4 (run_worker_first in wrangler.jsonc): Cloudflare static files ignore Range requests (always 200, whole file) and iPhone/iPad Safari needs 206 partial answers to play videos. Do not remove; new videos must stay under /images/ with a lower-case .mp4.
 - `public/_redirects` = 301s from the old WordPress addresses (Cyrillic, percent-encoded in upper AND lower case, with and without the last slash) to the new pages; tested with `npx wrangler dev`.
@@ -42,7 +42,7 @@ Owner: Bulgarian campsite "Къмпинг Царево" (campingtsarevo.com), Bl
 - Facebook, Instagram, TikTok (site.social, links from the owner 2026-12-24) via Social.astro in two places (owner removed them from the yellow top bar on 2026-12-24): "Последвайте ни" (ui.follow) + round icons in the footer, and a third Contacts card with coloured Facebook/Instagram/TikTok buttons (ui.followText). Open in a new tab.
 - Two phone numbers, in this order: +359 882 654 945, +359 896 362 243 (`site.phones` in src/data/site.ts). Top bar, footer and Contact tile list both. Every call button is `CallButton.astro`: "Свържете се с нас ▾" (ui.call, renamed 2026-12-24) opening a compact dropdown, design C chosen 2026-12-24: for each number the number itself (tel: link, shown as 0882 …) and below it three big square tiles on one row – dark teal "Обаждане" (ui.callHead), purple Viber, green WhatsApp (links in site.phones: viber://chat?number=…, https://wa.me/…) (owner chose option "A – dropdown"; CSS-only `<details>`, prop `up` opens it upwards inside accommodation cards) – no online booking.
 - Open page in the top menu (owner chose option D, 2026-12-24): bold text darker than the other items (#052a35) + thin (2 px) rounded gold (#f6b318) line under it (faint line on hover); in the phone menu a 3 px gold bar on the left (was 6 px; owner asked for thinner and finer on 2026-12-25, the dark bold text stays).
-- Header button "Свържете се с нас" always on one line (owner, 2026-12-25); on desktop the menu gap is 18 px and the button a little smaller so the menu fits too.
+- Header button "Свържете се с нас" always on one line (owner, 2026-12-25); on desktop the menu sits to the right, next to the button, with the free space after the name "Къмпинг Царево" (owner wants a clear gap there); menu gap 15 px so everything fits on one line. The two buttons on Contacts (contact us / write to us) are the same size, 240 px wide, 16 px letters.
 - iPhone Safari left the shadow of the closed call menu on the page (fixed 2026-12-25): .ap-call-menu has its own layer (translateZ) and .home-hero must not get overflow: hidden back.
 - Below 1180 px (anything but desktop, where the menu becomes ☰) the yellow top bar shows ONLY the two phones and the language switch, centred (owner, 2026-12-24); place text and e-mail only on desktop.
 - The yellow top bar + white menu bar are wrapped in `.site-top` (Header.astro) which is sticky – both always stay visible while scrolling (owner's wish 2026-12-06).
