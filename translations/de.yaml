@@ -49,6 +49,9 @@ ui:
   pages: Seiten
   contacts: Kontakt
   rights: Alle Rechte vorbehalten.
+  # footer links to the privacy and cookie policy (their texts are in legal.bg.yaml and legal.en.yaml)
+  privacy: Datenschutz
+  cookies: Cookies
   footerText: Campingplatz in erster Reihe, zwischen Tsarevo und Arapya.
   # Facebook / Instagram / TikTok: heading (footer and Contacts page) and the short line under it on the Contacts page
   follow: Folgen Sie uns
@@ -370,6 +373,10 @@ contact:
   street: Popski-Strand, 8260 Zarewo, Bulgarien
   mapTitle: Karte von Camping Tsarevo
   mapOpen: In Google Maps öffnen
+  # box over the drawn map: heading, button and note (the Google map loads only after the click)
+  mapHead: Karte
+  mapShow: Karte anzeigen
+  mapNote: Beim Anzeigen wird die Karte von Google geladen. Google erhält dabei Ihre IP-Adresse und kann Cookies verwenden.
 
 # =====================================================================
 #  ACCOMMODATION CARDS (photo gallery + text), used on the pages above

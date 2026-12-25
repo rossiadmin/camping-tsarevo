@@ -25,9 +25,14 @@ const p = d.contact;
           <a class="ap-btn ap-sea ct-map-open" href={site.mapLink} target="_blank" rel="noopener">{p.mapOpen}</a>
         </div>
         <div class="ct-map">
-          <iframe
-            src={`https://maps.google.com/maps?q=${encodeURIComponent(site.map.name)}&ll=${site.map.lat},${site.map.lng}&z=15&hl=${lang}&output=embed`}
-            title={p.mapTitle} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          {/* owner chose option A (2026-12-25): drawn map + button; the Google map (iframe) is added only after the click */}
+          <svg class="ct-draw" viewBox="0 0 700 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="700" height="340" fill="#e4f1e4" /><path d="M430 0C400 60 470 100 440 160S380 240 420 340H700V0Z" fill="#bfe6ea" /><path d="M430 0C400 60 470 100 440 160S380 240 420 340" fill="none" stroke="#f3e3b0" stroke-width="16" /><path d="M250 0C240 90 300 150 270 220S230 300 250 340" fill="none" stroke="#fff" stroke-width="12" /><path d="M270 180C320 185 370 170 425 175" fill="none" stroke="#fff" stroke-width="7" /><path d="M0 120C90 130 180 100 262 110" fill="none" stroke="#fff" stroke-width="6" /><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"><path d="M520 90q12-9 24 0t24 0" /><path d="M590 210q12-9 24 0t24 0" /><path d="M500 280q12-9 24 0t24 0" /></g></svg>
+          <div class="ct-box">
+            <b>{p.mapHead}</b>
+            <button class="ap-btn ap-sea" type="button" data-title={p.mapTitle}
+              data-map={`https://maps.google.com/maps?q=${encodeURIComponent(site.map.name)}&ll=${site.map.lat},${site.map.lng}&z=15&hl=${lang}&output=embed`}>{p.mapShow}</button>
+            <small>{p.mapNote}</small>
+          </div>
         </div>
       </div>
       <div class="ap-contact ct-two">
@@ -53,3 +58,16 @@ const p = d.contact;
     </div>
   </section>
 </Base>
+<script>
+  // Картата на Google се зарежда едва след натискане на бутона (поверителност)
+  document.querySelector<HTMLButtonElement>('.ct-map [data-map]')?.addEventListener('click', (e) => {
+    const b = e.currentTarget as HTMLButtonElement;
+    const f = document.createElement('iframe');
+    f.src = b.dataset.map!;
+    f.title = b.dataset.title!;
+    f.referrerPolicy = 'no-referrer-when-downgrade';
+    f.allowFullscreen = true;
+    b.closest('.ct-map')!.replaceChildren(f);
+    f.focus();
+  });
+</script>

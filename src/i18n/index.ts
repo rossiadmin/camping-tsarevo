@@ -82,7 +82,7 @@ for (const lang of locales) {
 export const getDict = (lang: Lang): Dict => dicts[lang];
 
 // Страници (еднакви адреси на всички езици): '' е началната.
-export const pageKeys = ['', 'bungalows', 'apartments', 'campers', 'pool', 'prices', 'contact'] as const;
+export const pageKeys = ['', 'bungalows', 'apartments', 'campers', 'pool', 'prices', 'contact', 'privacy-policy', 'cookie-policy'] as const;
 export type PageKey = (typeof pageKeys)[number];
 
 // Включва подпапката на прегледа в GitHub Pages, ако има такава (вижте src/data/base.ts).

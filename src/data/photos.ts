@@ -72,7 +72,7 @@ const real: Record<string, string[]> = {
     '/images/campers/26670c2d-fa33-4a12-9f34-4f4012b0823c.JPG',
     '/images/campers/IMG_5872.JPG',
   ],
-  // VIP апартамент: всички 8 от resources/Hotel/VIP (2026-12-24; няма fssort.ini, редът е мой):
+  // VIP апартамент: всички 7 от resources/Hotel/VIP (2026-12-24; няма fssort.ini, редът е мой):
   // тераса, видео, трапезария и хол, кухня, спални
   vip: [
     '/images/hotel/VIP/IMG_1356.jpg', // голямата тераса над морето (смалена от 4184×5579)
@@ -81,7 +81,6 @@ const real: Record<string, string[]> = {
     '/images/hotel/VIP/IMG_4335.JPG', // хол с диван
     '/images/hotel/VIP/IMG_3828.JPG', // кухня
     '/images/hotel/VIP/IMG_3829.JPG', // кухня с изглед
-    '/images/hotel/VIP/IMG_3925.JPG', // спалня
     '/images/hotel/VIP/IMG_4336.JPG', // спалня
   ],
   // Апартаменти с една спалня: всички 14 от resources/Hotel/apartments (2026-12-24; няма fssort.ini, редът е мой):

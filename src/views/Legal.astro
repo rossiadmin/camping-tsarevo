@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import { type Lang } from '../i18n';
+import { getLegal, legalLang, type LegalKey } from '../i18n/legal';
+
+interface Props { lang: Lang; which: LegalKey }
+const { lang, which } = Astro.props;
+const p = getLegal(lang, which);
+const page = which === 'privacy' ? 'privacy-policy' : 'cookie-policy';
+---
+<Base lang={lang} page={page} title={p.title} description={p.description}>
+  <div class="ap-w lg" lang={legalLang(lang)}>
+    <h1>{p.h1a} <em>{p.h1b}</em></h1>
+    {p.intro.map((x) => <p>{x}</p>)}
+    {p.sections.map((s) => (
+      <section>
+        <h2>{s.t}</h2>
+        {s.p.map((x) => <p>{x}</p>)}
+        {s.list.length > 0 && <ul>{s.list.map((x) => <li>{x}</li>)}</ul>}
+      </section>
+    ))}
+  </div>
+</Base>

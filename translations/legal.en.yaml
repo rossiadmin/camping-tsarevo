@@ -1,0 +1,126 @@
+# =====================================================================
+#  Privacy policy and cookie policy – ENGLISH (draft translation of legal.bg.yaml)
+# =====================================================================
+#  Same names and same number of list items as legal.bg.yaml.
+#  The German, French and Romanian pages show this English text too.
+#  {email} and {phone} are replaced with the campsite's contacts.
+
+privacy:
+  title: Privacy policy
+  description: How Camping Tsarevo collects, uses and protects your personal data.
+  h1a: Privacy
+  h1b: policy
+  intro:
+    - Camping Tsarevo is a personal data controller with the Bulgarian Commission for Personal Data Protection and processes the data and personal information provided to it in accordance with the Bulgarian Personal Data Protection Act and the General Data Protection Regulation (EU) 2016/679. This policy applies to Camping Tsarevo and its official website.
+    - As a data controller and as professionals, we respect the privacy of our users. This policy informs you how personal data is collected, processed, stored, used and passed on. Please read it carefully. If you have any questions, you can send them to {email}.
+  sections:
+    - t: Definitions
+      p:
+        - "For the purposes of this policy and in accordance with Regulation (EU) 2016/679:"
+      list:
+        - "Personal data is any information relating to a natural person who is identified or can be identified, directly or indirectly, by an identification number or by one or more specific characteristics. The data may concern facts (for example name, e-mail address, location or date of birth) or an opinion about the actions or behaviour of the data subject."
+        - "A data controller is a natural or legal person, public body, agency or other structure which, alone or jointly with others, determines the purposes and means of processing personal data; where these purposes and means are determined by Union or Member State law, the controller or the specific criteria for its nomination may be laid down in Union or Member State law."
+        - "Processing of personal data is any operation or set of operations which may be performed on personal data by automatic or other means, such as collection, recording, organisation, storage, adaptation or alteration, retrieval, consultation, use, disclosure by transmission, dissemination, provision, updating or combination, blocking, erasure or destruction."
+    - t: Processing of personal data
+      p:
+        - To provide and improve our services, and to administer the resources they need, we store, use and process personal data in compliance with the applicable legal requirements.
+      list: []
+    - t: Bookings – what data we process
+      p:
+        - "The types of personal data that the controller collects and processes differ according to the purposes for which they are collected and the grounds for processing them. To request and confirm a booking, Camping Tsarevo collects and processes the following data:"
+      list:
+        - "For bookings through the website or by e-mail: first and last name, e-mail address and phone number of the contact person."
+        - "For bookings by phone: a call-back phone number and an e-mail address for confirming the booking; first and last name of the contact person."
+        - "This data is kept until the booking has been fulfilled. After that it is destroyed and cannot be processed further."
+    - t: Events – what data we process
+      p:
+        - "To hold corporate or private events at Camping Tsarevo, the following data is processed and stored:"
+      list:
+        - "First and last name of the person organising the event. For corporate events: the contact person named by the legal entity organising the event."
+        - "E-mail address and phone number of the contact person."
+        - "This data is kept for up to 3 (three) calendar years after the event."
+    - t: Principles of processing
+      p:
+        - "When processing personal data, we follow these principles:"
+      list:
+        - "Lawfulness – when collecting, processing and storing your data, we comply with the applicable Bulgarian and European legislation."
+        - "Fairness and transparency – we process the data we collect in accordance with this privacy policy, which is available to every user."
+        - "Purpose limitation and data minimisation – the types of data we collect are kept to the minimum needed for the purposes for which they are processed. These purposes are the ones for which we have a legal obligation, a contractual relationship or your consent."
+        - "Storage limitation – we process and store the data for a period of time that depends on the purposes for which it is needed and on your consent."
+        - "Consent – to use your data for marketing purposes, in order to improve the services we offer you, we must obtain your explicit consent."
+    - t: When you send us an enquiry
+      p:
+        - Please note that when you send an enquiry to Camping Tsarevo (about prices, a booking, details of an existing booking, holding an event and/or other questions about the services of the campsite), you consent to Camping Tsarevo storing and processing the personal data you have provided for the purposes of that enquiry. In this case your data will be erased in accordance with the applicable legislation and this privacy policy.
+      list: []
+    - t: Protection of personal data
+      p:
+        - We use electronic methods of processing personal data in order to provide services accurately and quickly and to assist users. The personal data you provide to Camping Tsarevo is processed in accordance with the applicable data protection legislation, and Camping Tsarevo respects your privacy.
+        - Camping Tsarevo guarantees that the persons it has authorised to process personal data have committed themselves to confidentiality or are under a statutory obligation of confidentiality.
+      list: []
+    - t: Security of personal data
+      p:
+        - Camping Tsarevo applies technical and organisational security measures to protect the personal data you have provided from accidental or unlawful destruction, accidental loss, unauthorised access, alteration or dissemination, as well as from other unlawful forms of processing by unauthorised persons. The security measures we apply are continuously improved and adapted to the latest technologies.
+        - The personal data collected may be provided to partners of Camping Tsarevo who act as data processors on behalf of Camping Tsarevo and have committed themselves to comply with all applicable data protection rules. We observe the condition that the information may be used only within the limits set by the legal basis on which it is collected, or by your personal consent to the processing carried out on behalf of Camping Tsarevo, and that this information must be treated as confidential.
+        - Camping Tsarevo may disclose and provide personal information in accordance with the applicable law if a court or administrative authority orders or requires it, or if providing the personal data is connected with a legal obligation of Camping Tsarevo. The data collected for the purposes of accommodation at Camping Tsarevo is available to the third parties specified in the Bulgarian Tourism Act – the Ministry of Tourism, municipalities, the Ministry of Interior, the National Revenue Agency and the National Statistical Institute.
+      list: []
+    - t: Your rights regarding your data
+      p: []
+      list:
+        - "In accordance with the applicable legislation, you have the right of ownership of and access to the data you have provided for processing. By a written request to {email} you can obtain information about the type of personal data provided and the purpose of its processing, and you can request that we delete all records of your personal information, with no possibility of further processing. When you obtain access to your data, you can ask for it to be corrected if you find errors or discrepancies."
+        - "You have the right to object to the processing of your data. The objection is sent to Camping Tsarevo in the way described in the previous point. Camping Tsarevo undertakes to examine your objection and to inform you of the result of its internal check within 30 calendar days of receiving it."
+        - "You have the right to lodge a complaint with the competent supervisory authority. Under the applicable legislation, the competent supervisory authority in the Republic of Bulgaria is the Commission for Personal Data Protection."
+        - "You have the right to receive the data about you that Camping Tsarevo stores in a structured, commonly used and machine-readable format. You also have the right to transfer this data to another data controller without hindrance from Camping Tsarevo, where the data was provided on the basis of consent, under a contract to which you are a party, or when taking steps at your request to enter into a contract."
+    - t: Changes to the data protection rules
+      p:
+        - The data protection rules of Camping Tsarevo may be changed unilaterally by Camping Tsarevo in order to improve them, to offer new services, because of changes in the way we serve and communicate with our guests, or because of changes in legislation. When these rules are changed, Camping Tsarevo informs you by publishing the changes on our website and gives you a reasonable period to read them, after which they begin to apply to the processing of your personal data without further notice.
+        - If you state within this period that you reject the changes, you will be considered to have withdrawn your consent to the processing of your personal data, and Camping Tsarevo will stop processing it in the future. This may also mean the end of your registrations for our games, services, newsletters and the like, for which you originally gave us your personal data.
+      list: []
+    - t: Contact the Camping Tsarevo team
+      p:
+        - If you have any questions about our measures and rules for the protection of personal data, please send a message to {email}.
+      list: []
+
+cookies:
+  title: Cookie policy
+  description: Which cookies are used on the Camping Tsarevo website and how to manage them.
+  h1a: Cookie
+  h1b: policy
+  intro:
+    - With this policy we would like to explain what cookies and similar technologies are and how they are used on this website. It is a supplement to our privacy policy.
+  sections:
+    - t: Which cookies are used on this website
+      p:
+        - This website does not set any cookies of its own. We do not use statistics, marketing or advertising cookies and we do not track your behaviour.
+        - On the Contacts page you can open a map from Google Maps. It loads only when you press the “Show the map” button. Your browser then connects to Google's servers, which receive your IP address and may set or read their own cookies. Google's privacy policy applies to them (policies.google.com/privacy).
+        - The buttons for Facebook, Instagram, TikTok, Viber and WhatsApp are ordinary links. These services receive data only when you open the link.
+      list: []
+    - t: What are cookies and similar technologies
+      p:
+        - Cookies are small pieces of information similar to text files that can be stored and read on the end device. They serve various purposes, including maintaining the basic functions of the website, security and privacy, providing optional functions, collecting statistics about visitors, and marketing.
+        - Technically, the information can be stored in various ways. The best-known examples are HTTP cookies and cookie-like technologies such as local storage, session storage or IndexedDB. All of them are usually summarised under the term “cookies” and are called so in this policy.
+      list: []
+    - t: What types of cookies exist
+      p: []
+      list:
+        - "Essential cookies are indispensable for the basic functionality of a website, for example for logging in or accessing secure areas."
+        - "Functional cookies store preferences, such as language or appearance."
+        - "Statistics cookies collect data about the use of a website."
+        - "Marketing cookies track user behaviour across different websites in order to show personalised advertising."
+    - t: Who can set cookies
+      p:
+        - First-party cookies are created by the website you visit. Third-party cookies are set by other services on other domains that are embedded in the website – here this can only be the Google map on the Contacts page.
+      list: []
+    - t: What is the legal basis
+      p:
+        - Setting and reading cookies in the European Union and the European Economic Area is regulated by Art. 5 (3) of the ePrivacy Directive. It is permitted if the user has given consent on the basis of comprehensive information, or if the cookies are strictly necessary for a service the user has expressly requested.
+      list: []
+    - t: How to manage cookies in your browser
+      p: []
+      list:
+        - "Remove: you can clear the browsing data in your browser's settings. This removes the cookies of all websites, including saved login details and preferences."
+        - "Control: in your browser's privacy and cookie settings you can set rules for individual websites."
+        - "Block: most modern browsers can block all cookies or only third-party ones. This website works without cookies too."
+    - t: Controller of the website
+      p:
+        - Camping Tsarevo, Bulgaria. E-mail {email}, phone {phone}.
+      list: []

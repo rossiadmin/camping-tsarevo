@@ -50,6 +50,9 @@ ui:
   pages: Страници
   contacts: Контакти
   rights: Всички права запазени.
+  # footer links to the privacy and cookie policy (their texts are in legal.bg.yaml and legal.en.yaml)
+  privacy: Поверителност
+  cookies: Бисквитки
   footerText: Къмпинг на първа линия, между Царево и Арапя.
   # Facebook / Instagram / TikTok: heading (footer and Contacts page) and the short line under it on the Contacts page
   follow: Последвайте ни
@@ -371,6 +374,10 @@ contact:
   street: Попски плаж, 8260 Царево
   mapTitle: Карта на Къмпинг Царево
   mapOpen: Отворете в Google Maps
+  # box over the drawn map: heading, button and note (the Google map loads only after the click)
+  mapHead: Карта
+  mapShow: Покажи картата
+  mapNote: При показване картата се зарежда от Google, който получава Вашия IP адрес и може да използва бисквитки.
 
 # =====================================================================
 #  ACCOMMODATION CARDS (photo gallery + text), used on the pages above

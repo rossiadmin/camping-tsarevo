@@ -10,6 +10,7 @@ import Campers from '../views/Campers.astro';
 import Pool from '../views/Pool.astro';
 import Prices from '../views/Prices.astro';
 import Contact from '../views/Contact.astro';
+import Legal from '../views/Legal.astro';
 
 export function getStaticPaths() {
   return locales.flatMap((lang) =>
@@ -31,6 +32,7 @@ const views = {
   prices: Prices,
   contact: Contact,
 };
-const View = views[page];
+const legal = page === 'privacy-policy' ? 'privacy' : page === 'cookie-policy' ? 'cookies' : null;
+const View = views[page as keyof typeof views];
 ---
-<View lang={lang} />
+{legal ? <Legal lang={lang} which={legal} /> : <View lang={lang} />}

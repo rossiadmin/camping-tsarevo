@@ -12,3 +12,6 @@ resources/
 mockups/
 public/mockups/
 .claude/settings.local.json
+
+# Cloudflare local test files
+.wrangler/

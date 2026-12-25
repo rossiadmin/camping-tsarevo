@@ -49,6 +49,9 @@ ui:
   pages: Pagini
   contacts: Contact
   rights: Toate drepturile rezervate.
+  # footer links to the privacy and cookie policy (their texts are in legal.bg.yaml and legal.en.yaml)
+  privacy: Confidențialitate
+  cookies: Cookie-uri
   footerText: Camping pe prima linie, între Tsarevo și Arapya.
   # Facebook / Instagram / TikTok: heading (footer and Contacts page) and the short line under it on the Contacts page
   follow: Urmăriți-ne
@@ -370,6 +373,10 @@ contact:
   street: Plaja Popski, 8260 Tsarevo, Bulgaria
   mapTitle: Harta Camping Tsarevo
   mapOpen: Deschideți în Google Maps
+  # box over the drawn map: heading, button and note (the Google map loads only after the click)
+  mapHead: Hartă
+  mapShow: Afișează harta
+  mapNote: La afișare, harta se încarcă de la Google, care primește adresa dvs. IP și poate folosi cookie-uri.
 
 # =====================================================================
 #  ACCOMMODATION CARDS (photo gallery + text), used on the pages above

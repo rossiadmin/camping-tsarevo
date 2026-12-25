@@ -1,0 +1,12 @@
+// Настройки за Cloudflare Workers (хостинг на campingtsarevo.com).
+// При всеки push в GitHub Cloudflare изпълнява "npm run build" и публикува папката dist/.
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
+  "name": "camping-tsarevo",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
