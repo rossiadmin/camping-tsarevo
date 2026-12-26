@@ -261,7 +261,9 @@ a.ap-stat:hover, a.ap-stat:focus-visible { border-color: var(--em); transform: t
 /* ---------- карти за настаняване (+ галерия) ---------- */
 .ap-types { display: grid; grid-template-columns: 1fr; gap: 24px; }
 .ap-card { background: #fff; border: 1px solid var(--line); border-radius: 26px; overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; box-shadow: 0 14px 40px rgba(16, 16, 16, .08); }
-.ap-gal { display: flex; flex-direction: column; height: 100%; }
+/* galleries further down load their photos only when the visitor comes near them (--tr = rows of thumbnails,
+   --gh = height of the big photo, --th/--tg/--tp = thumbnail height, gap and padding; they keep the space free) */
+.ap-gal { display: flex; flex-direction: column; height: 100%; --gh: 320px; --th: 56px; --tg: 6px; --tp: 24px; content-visibility: auto; contain-intrinsic-height: auto calc(var(--gh) + var(--tp) + var(--tr, 1) * (var(--th) + var(--tg)) - var(--tg)); }
 .ap-stage { position: relative; flex: 1; min-height: 320px; overflow: hidden; background: #3a3a3a; }
 .ap-slide { position: absolute; inset: 0; background: #3a3a3a center / cover no-repeat; cursor: zoom-in; opacity: 0; pointer-events: none; animation: apfade 24s infinite backwards; }
 .ap-badge { position: absolute; left: 20px; bottom: 20px; z-index: 3; pointer-events: none; background: var(--sun); color: var(--dark); font: 700 13px var(--d); letter-spacing: .08em; padding: 6px 14px; border-radius: 999px; }
@@ -401,6 +403,7 @@ a.ap-stat:hover, a.ap-stat:focus-visible { border-color: var(--em); transform: t
   .ap-card, .ap-intro { grid-template-columns: 1fr; }
   .ap-intro { gap: 40px; }
   .ap-stage { flex: none; height: 260px; min-height: 0; }
+  .ap-gal { --gh: 260px; }
   .ap-grid, .ap-linkcards { grid-template-columns: repeat(2, 1fr); }
   .ap-contact, .site-footer .cols { grid-template-columns: 1fr; }
   .ap-stats { grid-template-columns: repeat(2, 1fr); margin-top: -40px; }
@@ -423,6 +426,7 @@ a.ap-stat:hover, a.ap-stat:focus-visible { border-color: var(--em); transform: t
   .ap-lbx { padding: 60px 8px; }
   .ap-thumbs { gap: 4px; padding: 10px 8px; }
   .ap-th { height: 44px; }
+  .ap-gal { --th: 44px; --tp: 20px; }
   .home-hero { min-height: 600px; }
   .hero-logo { width: 112px; }
   .ap-stats { grid-template-columns: 1fr; }

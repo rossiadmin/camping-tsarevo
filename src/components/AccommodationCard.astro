@@ -30,7 +30,7 @@ const factsClass = item.facts.length <= 2 ? 'f2' : item.facts.length === 3 ? 'f3
 ---
 <article class="ap-card ap-room" id={code}>
   {kf && <style is:inline set:html={kf}></style>}
-  <div class:list={['ap-gal', { 'ap-gal-n': !n6 }]} style={n6 ? undefined : `--apn:${total};--apdur:${4 * total}s;--apfade:apfade${total};--apon:apon${total}`}>
+  <div class:list={['ap-gal', { 'ap-gal-n': !n6 }]} style={n6 ? '--tr:1' : `--tr:${Math.ceil(total / 6)};--apn:${total};--apdur:${4 * total}s;--apfade:apfade${total};--apon:apon${total}`}>
     <div class="ap-stage">
       {photos.map((src, i) => (
         <a

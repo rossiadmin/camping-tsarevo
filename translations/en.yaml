@@ -83,7 +83,7 @@ cta:
 #  FRONT PAGE
 # =====================================================================
 home:
-  title: Camping Tsarevo – first line by the sea
+  title: "Camping Tsarevo – Black Sea bungalows & caravan pitches"
   # Big text on the photo carousel: one per photo, SAME ORDER as heroAlt below.
   # a = first line(s), b = italic yellow line, text = smaller text under it.
   heroTexts:
@@ -158,8 +158,8 @@ home:
 #  BUNGALOWS PAGE
 # =====================================================================
 bungalows:
-  title: Bungalows
-  description: Bungalows for up to 6 guests on the first line by the sea at Camping Tsarevo.
+  title: "Seaside bungalows in Tsarevo"
+  description: "Bungalows for up to 6 guests at Camping Tsarevo, steps from the beach: two bedrooms, kitchen, bathroom, air conditioning and veranda. Photos and prices."
   h1a: Bungalows
   h1b: a step from the sea
   text: Twenty-five bungalows in three locations – on the first line and in the second and third rows. Each has air conditioning, a bathroom and an equipped kitchen.
@@ -187,8 +187,8 @@ bungalows:
 #  HOTEL PART PAGE (apartments and rooms)
 # =====================================================================
 apartments:
-  title: Hotel rooms & apartments
-  description: A VIP apartment, one-bedroom apartments and double rooms in the hotel part of Camping Tsarevo.
+  title: "Seaside apartments & rooms in Tsarevo"
+  description: "A VIP apartment with a sea-view terrace, one-bedroom apartments and double rooms at Camping Tsarevo, next to Popski beach. See photos and prices."
   h1a: Hotel rooms
   h1b: "& apartments"
   text: "The hotel part of the campsite: one three-room VIP apartment, three one-bedroom apartments and two double rooms. All guests have access to the pool and parking."
@@ -217,8 +217,8 @@ apartments:
 #  CARAVANS & CAMPERS PAGE
 # =====================================================================
 campers:
-  title: Caravans & campers
-  description: Caravan and camper pitches with power, water and drain, on the first line by the sea at Camping Tsarevo.
+  title: "Caravan & camper pitches by the Black Sea"
+  description: "26 pitches for caravans, campers and tents right by the sea near Tsarevo, Bulgaria – with power, water, drain, bathrooms, laundry and pool access."
   h1a: Caravans
   h1b: "& campers"
   text: Pitches with power, water and drain, modern service buildings and washing machines. Pool access is included in the price.
@@ -243,7 +243,7 @@ campers:
 #  POOL PAGE
 # =====================================================================
 pool:
-  title: Pool
+  title: "Pool with a sea view"
   # Descriptions of the 4 pool photos, in the order they are shown
   photoAlt:
     - The pool with sun loungers and umbrellas at sunset, overlooking the sea
@@ -255,7 +255,7 @@ pool:
     - The lit pool in the evening
     - The pool in the evening under the full moon
     - Sunset over the sea, seen from the pool
-  description: A 6×12 m salt-water pool on the first line, with a sea view.
+  description: "A 6×12 m salt-water pool with a separate children’s section at Camping Tsarevo, right by the sea. Sun loungers and umbrellas are free for our guests."
   h1a: A pool
   h1b: with a sea view
   poolA: Cool off
@@ -280,9 +280,9 @@ pool:
 #  PRICES PAGE
 # =====================================================================
 prices:
-  title: Prices
+  title: "Prices {year} – bungalows, rooms, pitches"
   # {year} is replaced by the season year from src/data/prices.ts
-  description: "Prices for the {year} season at Camping Tsarevo – bungalows, apartments, rooms and caravan and camper pitches."
+  description: "Prices for the {year} season at Camping Tsarevo on the Bulgarian Black Sea coast: bungalows, apartments, rooms, caravan and camper pitches, booking terms."
   h1a: Prices
   h1b: "& conditions"
   text: "Season {year} · prices are per night for the whole bungalow, apartment or room, in euro."
@@ -368,8 +368,8 @@ prices:
 #  CONTACT PAGE
 # =====================================================================
 contact:
-  title: Contact
-  description: Get in touch with Camping Tsarevo – phone, email and location.
+  title: "Contact & map"
+  description: "Call or write to Camping Tsarevo: phones, Viber, WhatsApp, email and map. We are on Popski beach, between Tsarevo and Arapya, Bulgaria."
   h1a: Get in
   h1b: touch
   text: Call or write to us – we will gladly help you choose accommodation and dates.

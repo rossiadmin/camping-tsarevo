@@ -83,7 +83,7 @@ cta:
 #  FRONT PAGE
 # =====================================================================
 home:
-  title: Camping Tsarevo – prima linie la mare
+  title: "Camping Tsarevo – bungalouri și rulote la mare"
   # Big text on the photo carousel: one per photo, SAME ORDER as heroAlt below.
   # a = first line(s), b = italic yellow line, text = smaller text under it.
   heroTexts:
@@ -158,8 +158,8 @@ home:
 #  BUNGALOWS PAGE
 # =====================================================================
 bungalows:
-  title: Bungalouri
-  description: Bungalouri pentru până la 6 oaspeți, pe prima linie la mare, în Camping Tsarevo.
+  title: "Bungalouri la mare în Tsarevo"
+  description: "Bungalouri pentru până la 6 oaspeți în Camping Tsarevo, la câțiva pași de plajă: două dormitoare, bucătărie, baie, aer condiționat și verandă."
   h1a: Bungalouri
   h1b: la un pas de mare
   text: Douăzeci și cinci de bungalouri în trei amplasamente – pe prima linie și în rândurile al doilea și al treilea. Fiecare are aer condiționat, baie și bucătărie utilată.
@@ -187,8 +187,8 @@ bungalows:
 #  HOTEL PART PAGE (apartments and rooms)
 # =====================================================================
 apartments:
-  title: Zona hotelieră – apartamente și camere
-  description: Un apartament VIP, apartamente cu un dormitor și camere duble în partea hotelieră a Camping Tsarevo.
+  title: "Apartamente și camere la mare"
+  description: "Apartament VIP cu terasă spre mare, apartamente cu un dormitor și camere duble în Camping Tsarevo, lângă plaja Popski. Fotografii și prețuri."
   h1a: Zona hotelieră
   h1b: apartamente și camere
   text: "Partea hotelieră a campingului: un apartament VIP cu trei camere, trei apartamente cu un dormitor și două camere duble. Toți oaspeții au acces la piscină și la parcare."
@@ -217,8 +217,8 @@ apartments:
 #  CARAVANS & CAMPERS PAGE
 # =====================================================================
 campers:
-  title: Rulote și autorulote
-  description: Locuri pentru rulote și autorulote cu curent, apă și canalizare, pe prima linie la mare, în Camping Tsarevo.
+  title: "Locuri pentru rulote la Marea Neagră"
+  description: "26 de locuri pentru rulote, autorulote și corturi chiar la mare, lângă Tsarevo, Bulgaria – cu curent, apă, canalizare, băi și acces la piscină."
   h1a: Rulote
   h1b: și autorulote
   text: Locuri cu curent, apă și canalizare, clădiri sanitare moderne și mașini de spălat. Accesul la piscină este inclus în preț.
@@ -243,7 +243,7 @@ campers:
 #  POOL PAGE
 # =====================================================================
 pool:
-  title: Piscină
+  title: "Piscină cu vedere la mare"
   # Descriptions of the 4 pool photos, in the order they are shown
   photoAlt:
     - Piscina cu șezlonguri și umbrele la apus, cu vedere la mare
@@ -255,7 +255,7 @@ pool:
     - Piscina luminată seara
     - Piscina seara, sub luna plină
     - Apus deasupra mării, văzut de la piscină
-  description: O piscină cu apă sărată de 6×12 m, pe prima linie, cu vedere la mare.
+  description: "Piscină cu apă sărată de 6×12 m, cu zonă separată pentru copii, în Camping Tsarevo, chiar la mare. Șezlongurile și umbrelele sunt gratuite pentru oaspeți."
   h1a: O piscină
   h1b: cu vedere la mare
   poolA: Răcoriți-vă
@@ -280,9 +280,9 @@ pool:
 #  PRICES PAGE
 # =====================================================================
 prices:
-  title: Prețuri
+  title: "Prețuri {year} – bungalouri, camere, rulote"
   # {year} is replaced by the season year from src/data/prices.ts
-  description: "Prețuri pentru sezonul {year} la Camping Tsarevo – bungalouri, apartamente, camere și locuri pentru rulote și autorulote."
+  description: "Prețuri pentru sezonul {year} la Camping Tsarevo, pe litoralul bulgăresc al Mării Negre: bungalouri, apartamente, camere, locuri pentru rulote, condiții."
   h1a: Prețuri
   h1b: și condiții
   text: "Sezonul {year} · prețul este pe noapte pentru tot bungaloul, apartamentul sau camera, în euro."
@@ -368,8 +368,8 @@ prices:
 #  CONTACT PAGE
 # =====================================================================
 contact:
-  title: Contact
-  description: Contactați Camping Tsarevo – telefon, e-mail și locație.
+  title: "Contact și hartă"
+  description: "Sunați sau scrieți la Camping Tsarevo: telefon, Viber, WhatsApp, e-mail și hartă. Suntem pe plaja Popski, între Tsarevo și Arapya, în Bulgaria."
   h1a: Luați legătura
   h1b: cu noi
   text: Sunați-ne sau scrieți-ne – vă ajutăm cu plăcere să alegeți cazarea și datele.

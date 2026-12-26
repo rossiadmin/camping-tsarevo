@@ -7,6 +7,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { getDict, locales, pagePath, defaultLang, type Lang, type PageKey } from '../i18n';
 import { asset } from '../data/base';
+import { schemaFor } from '../data/schema';
 
 interface Props {
   lang: Lang;
@@ -50,6 +51,7 @@ const preview = import.meta.env.PUBLIC_PREVIEW === '1';
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={d.home.heroAlt[0]} />
     <meta name="twitter:card" content="summary_large_image" />
+    {!noindex && <script is:inline type="application/ld+json" set:html={schemaFor(lang, page, title, site)} />}
   </head>
   <body>
     <a class="skip" href="#main">{d.ui.skip}</a>

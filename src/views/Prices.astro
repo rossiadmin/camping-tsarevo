@@ -14,7 +14,7 @@ const { lang } = Astro.props;
 const p = getDict(lang).prices;
 const y = (s: string) => s.replaceAll('{year}', String(season));
 ---
-<Base lang={lang} page="prices" title={p.title} description={y(p.description)}>
+<Base lang={lang} page="prices" title={y(p.title)} description={y(p.description)}>
   <Hero a={p.h1a} b={p.h1b} text={y(p.text)} />
   <section class="ap-sec" style="padding-top:20px">
     <div class="ap-w">

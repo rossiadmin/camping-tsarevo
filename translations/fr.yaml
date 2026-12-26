@@ -84,7 +84,7 @@ cta:
 #  FRONT PAGE
 # =====================================================================
 home:
-  title: Camping Tsarevo – première ligne face à la mer
+  title: "Camping Tsarevo – bungalows et caravanes en bord de mer"
   # Big text on the photo carousel: one per photo, SAME ORDER as heroAlt below.
   # a = first line(s), b = italic yellow line, text = smaller text under it.
   heroTexts:
@@ -159,8 +159,8 @@ home:
 #  BUNGALOWS PAGE
 # =====================================================================
 bungalows:
-  title: Bungalows
-  description: Bungalows pour 6 personnes maximum en première ligne face à la mer au Camping Tsarevo.
+  title: "Bungalows en bord de mer à Tsarevo"
+  description: "Bungalows pour 6 personnes maximum au Camping Tsarevo, à quelques pas de la plage : deux chambres, cuisine, salle de bain, climatisation et véranda."
   h1a: Bungalows
   h1b: à deux pas de la mer
   text: "Vingt-cinq bungalows répartis en trois emplacements : en première ligne, et en deuxième et troisième rangées. Chacun dispose de la climatisation, d’une salle de bain et d’une cuisine équipée."
@@ -188,8 +188,8 @@ bungalows:
 #  HOTEL PART PAGE (apartments and rooms)
 # =====================================================================
 apartments:
-  title: Partie hôtel – appartements et chambres
-  description: Un appartement VIP, des appartements d’une chambre et des chambres doubles dans la partie hôtelière du Camping Tsarevo.
+  title: "Appartements et chambres en bord de mer"
+  description: "Appartement VIP avec terrasse sur la mer, appartements d’une chambre et chambres doubles au Camping Tsarevo, près de la plage Popski. Photos et tarifs."
   h1a: Partie hôtel
   h1b: appartements et chambres
   text: "La partie hôtelière du camping : un appartement VIP de trois pièces, trois appartements d’une chambre et deux chambres doubles. Tous les clients ont accès à la piscine et au parking."
@@ -218,8 +218,8 @@ apartments:
 #  CARAVANS & CAMPERS PAGE
 # =====================================================================
 campers:
-  title: Caravanes et camping-cars
-  description: Emplacements pour caravanes et camping-cars avec électricité, eau et évacuation, en première ligne face à la mer au Camping Tsarevo.
+  title: "Emplacements au bord de la mer Noire"
+  description: "26 emplacements pour caravanes, camping-cars et tentes au bord de la mer près de Tsarevo, en Bulgarie : électricité, eau, sanitaires et accès à la piscine."
   h1a: Caravanes
   h1b: et camping-cars
   text: Emplacements avec électricité, eau et évacuation, sanitaires modernes et machines à laver. L’accès à la piscine est inclus dans le prix.
@@ -244,7 +244,7 @@ campers:
 #  POOL PAGE
 # =====================================================================
 pool:
-  title: Piscine
+  title: "Piscine avec vue sur la mer"
   # Descriptions of the 4 pool photos, in the order they are shown
   photoAlt:
     - La piscine avec transats et parasols au coucher du soleil, face à la mer
@@ -256,7 +256,7 @@ pool:
     - La piscine éclairée le soir
     - La piscine le soir sous la pleine lune
     - Coucher de soleil sur la mer, vu depuis la piscine
-  description: Une piscine à l’eau salée de 6×12 m en première ligne, avec vue sur la mer.
+  description: "Piscine à l’eau salée de 6×12 m avec un espace enfants séparé au Camping Tsarevo, au bord de la mer. Transats et parasols gratuits pour nos clients."
   h1a: Une piscine
   h1b: avec vue sur la mer
   poolA: Rafraîchissez-vous
@@ -281,9 +281,9 @@ pool:
 #  PRICES PAGE
 # =====================================================================
 prices:
-  title: Tarifs
+  title: "Tarifs {year} – bungalows, chambres"
   # {year} is replaced by the season year from src/data/prices.ts
-  description: "Tarifs de la saison {year} au Camping Tsarevo – bungalows, appartements, chambres et emplacements pour caravanes et camping-cars."
+  description: "Tarifs de la saison {year} au Camping Tsarevo, sur la mer Noire en Bulgarie : bungalows, appartements, chambres, emplacements et conditions de réservation."
   h1a: Tarifs
   h1b: et conditions
   text: "Saison {year} · prix par nuit pour tout le bungalow, l'appartement ou la chambre, en euros."
@@ -369,8 +369,8 @@ prices:
 #  CONTACT PAGE
 # =====================================================================
 contact:
-  title: Contact
-  description: Contactez le Camping Tsarevo – téléphone, e-mail et localisation.
+  title: "Contact et plan d’accès"
+  description: "Appelez ou écrivez au Camping Tsarevo : téléphone, Viber, WhatsApp, e-mail et carte. Plage Popski, entre Tsarevo et Arapya, en Bulgarie."
   h1a: Prenez
   h1b: contact avec nous
   text: "Appelez-nous ou écrivez-nous : nous vous aiderons avec plaisir à choisir votre hébergement et vos dates."
