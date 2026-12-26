@@ -21,7 +21,7 @@ export interface Dict {
   place: string;
   description: string;
   ui: {
-    call: string; callHead: string; menu: string; skip: string; phone: string; email: string; address: string;
+    banner: string; call: string; callHead: string; menu: string; skip: string; phone: string; email: string; address: string;
     location: string; photo: string; of: string; close: string; prev: string; next: string;
     from: string; perNight: string; allPrices: string; language: string; pages: string; contacts: string;
     rights: string; privacy: string; cookies: string; footerText: string; follow: string; followText: string; writeUs: string; notFoundTitle: string;
@@ -65,6 +65,6 @@ export interface Dict {
     rulesA: string; rulesB: string; rules: { t: string; s: string }[];
     terms: { a: string; b: string; cols: { t: string; items: { k: string; s: string; sub?: string[] }[] }[] };
   };
-  contact: { title: string; description: string; h1a: string; h1b: string; text: string; street: string; mapTitle: string; mapOpen: string; mapHead: string; mapShow: string; mapNote: string };
+  contact: { title: string; description: string; h1a: string; h1b: string; text: string; street: string; mapTitle: string; mapOpen: string; mapNote: string };
   items: Record<'b1' | 'b2' | 'b3' | 'vip' | 'apt' | 'room' | 'caravan' | 'camper', Item>;
 }

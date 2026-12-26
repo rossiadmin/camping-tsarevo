@@ -1,0 +1,17 @@
+---
+// Red strip at the very top: one slowly moving line about the reservations (text: ui.banner in translations).
+// The line is repeated to fill wide screens and moves by exactly one half, so it never jumps.
+// Base.astro hides it by date (class "bk-off"); it stands still for visitors who turned animations off.
+import { getDict, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const text = getDict(lang).ui.banner;
+const parts = text.split('*');
+const copies = Array.from({ length: 12 });
+---
+<div class="top-banner">
+  <p class="tb-read">{parts.join('')}</p>
+  <div class="tb-run" aria-hidden="true">
+    {copies.map(() => <span>{parts.map((t, i) => (i % 2 ? <b>{t}</b> : t))}</span>)}
+  </div>
+</div>

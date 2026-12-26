@@ -1,0 +1,8 @@
+---
+// The logo. From 1 December to 10 January the head script in Base.astro adds class "xmas" to <html>
+// and the CSS puts a Christmas hat (src/assets/xmas-logo.svg) over it. The logo file never changes.
+import { asset } from '../data/base';
+interface Props { class?: string; alt?: string; width: number; height: number }
+const { class: cls = '', alt = '', width, height } = Astro.props;
+---
+<span class:list={['logo-pic', cls]}><img src={asset('/logo-transparent.png')} alt={alt} width={width} height={height} /></span>

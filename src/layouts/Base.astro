@@ -30,6 +30,8 @@ const preview = import.meta.env.PUBLIC_PREVIEW === '1';
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
+    {/* Christmas hat on the logo from 1 December to 10 January, every year (owner, 2026-12-26); the reservations strip (TopBanner) is hidden from 11 January 2027 */}
+    <script is:inline>(function (t) { var m = t.getMonth(); if (m === 11 || (m === 0 && t.getDate() <= 10)) document.documentElement.classList.add('xmas'); if (t >= new Date(2027, 0, 11)) document.documentElement.classList.add('bk-off'); })(new Date());</script>
     <meta name="description" content={desc} />
     {(noindex || preview) && <meta name="robots" content="noindex" />}
     <link rel="icon" type="image/png" href={asset('/logo-transparent.png')} />

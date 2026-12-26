@@ -91,7 +91,7 @@ cookies:
     - t: Which cookies are used on this website
       p:
         - This website does not set any cookies of its own. We do not use statistics, marketing or advertising cookies and we do not track your behaviour.
-        - On the Contacts page you can open a map from Google Maps. It loads only when you press the “Show the map” button. Your browser then connects to Google's servers, which receive your IP address and may set or read their own cookies. Google's privacy policy applies to them (policies.google.com/privacy).
+        - A map from Google Maps is embedded on the Contacts page. When you open that page, the map loads automatically and your browser connects to Google's servers, which receive your IP address and may set or read their own cookies. Google's privacy policy applies to them (policies.google.com/privacy).
         - The buttons for Facebook, Instagram, TikTok, Viber and WhatsApp are ordinary links. These services receive data only when you open the link.
       list: []
     - t: What are cookies and similar technologies

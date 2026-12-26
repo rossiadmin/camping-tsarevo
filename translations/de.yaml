@@ -27,6 +27,8 @@ description: Camping Tsarevo liegt direkt am Meer, zwischen Tsarevo und Arapya. 
 
 # --- Words used on every page (buttons, menu, footer, photo viewer) ---
 ui:
+  # moving strip at the very top of every page; the words between * * are shown in yellow
+  banner: "Ab dem *10. Januar 2027* nehmen wir Reservierungen für die Saison 2027 an"
   call: Kontaktieren Sie uns
   # label on the "call" tile in the contact menu (under each phone number; Viber and WhatsApp keep their names)
   callHead: Anrufen
@@ -375,10 +377,8 @@ contact:
   street: Popski-Strand, 8260 Zarewo, Bulgarien
   mapTitle: Karte von Camping Tsarevo
   mapOpen: In Google Maps öffnen
-  # box over the drawn map: heading, button and note (the Google map loads only after the click)
-  mapHead: Karte
-  mapShow: Karte anzeigen
-  mapNote: Beim Anzeigen wird die Karte von Google geladen. Google erhält dabei Ihre IP-Adresse und kann Cookies verwenden.
+  # small note under the Google map
+  mapNote: Die Karte wird von Google geladen. Google erhält dabei Ihre IP-Adresse und kann Cookies verwenden.
 
 # =====================================================================
 #  ACCOMMODATION CARDS (photo gallery + text), used on the pages above

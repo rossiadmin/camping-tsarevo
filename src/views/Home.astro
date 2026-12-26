@@ -1,11 +1,12 @@
 ---
+import Logo from '../components/Logo.astro';
 import Base from '../layouts/Base.astro';
 import CTA from '../components/CTA.astro';
 import StatIcon from '../components/StatIcon.astro';
 import CallButton from '../components/CallButton.astro';
+import StayButton from '../components/StayButton.astro';
 import { heroSlides, cardImages } from '../data/photos';
 import { reviews, googleRating } from '../data/reviews';
-import { asset } from '../data/base';
 import { getDict, pagePath, type Lang } from '../i18n';
 
 interface Props { lang: Lang }
@@ -34,11 +35,11 @@ const h = d.home;
           ))}
         </div>
         <div class="btn-row">
-          <a class="ap-btn ap-sea" href={pagePath(lang, 'bungalows')}>{h.btnStay}</a>
+          <StayButton lang={lang} />
           <CallButton lang={lang} variant="ap-ghost" />
         </div>
       </div>
-      <img class="hero-logo" src={asset('/logo-transparent.png')} alt={d.siteName} width="380" height="359" />
+      <Logo class="hero-logo" alt={d.siteName} width={380} height={359} />
     </div>
     {/* the bars show which photo is on; with JavaScript they are buttons, and photos can also be swiped */}
     <div class="hero-dots">

@@ -48,6 +48,7 @@ const label = d.ui.call.replace(/\s*↗\s*$/, '');
   document.addEventListener('toggle', (e) => {
     const d = e.target;
     if (!(d instanceof HTMLDetailsElement) || !d.open || !d.classList.contains('ap-call')) return;
+    document.querySelectorAll<HTMLDetailsElement>('details.ap-call[open]').forEach((o) => { if (o !== d) o.open = false; }); // only one menu open at a time
     if (d.closest('.site-header')) return; // the header menu always opens downwards
     const menu = d.querySelector<HTMLElement>('.ap-call-menu');
     const btn = d.querySelector('summary')?.getBoundingClientRect();

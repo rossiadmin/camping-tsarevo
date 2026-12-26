@@ -28,6 +28,8 @@ description: Къмпинг Царево е на първа линия до мо
 
 # --- Words used on every page (buttons, menu, footer, photo viewer) ---
 ui:
+  # moving strip at the very top of every page; the words between * * are shown in yellow
+  banner: "От *10 януари 2027 г.* приемаме резервации за сезон 2027"
   call: Свържете се с нас
   # label on the "call" tile in the contact menu (under each phone number; Viber and WhatsApp keep their names)
   callHead: Обаждане
@@ -376,10 +378,8 @@ contact:
   street: Попски плаж, 8260 Царево
   mapTitle: Карта на Къмпинг Царево
   mapOpen: Отворете в Google Maps
-  # box over the drawn map: heading, button and note (the Google map loads only after the click)
-  mapHead: Карта
-  mapShow: Покажи картата
-  mapNote: При показване картата се зарежда от Google, който получава Вашия IP адрес и може да използва бисквитки.
+  # small note under the Google map
+  mapNote: Картата се зарежда от Google, който получава Вашия IP адрес и може да използва бисквитки.
 
 # =====================================================================
 #  ACCOMMODATION CARDS (photo gallery + text), used on the pages above

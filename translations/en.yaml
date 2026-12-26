@@ -27,6 +27,8 @@ description: Camping Tsarevo is right on the sea, between Tsarevo and Arapya. Bu
 
 # --- Words used on every page (buttons, menu, footer, photo viewer) ---
 ui:
+  # moving strip at the very top of every page; the words between * * are shown in yellow
+  banner: "From *10 January 2027* we accept reservations for the 2027 season"
   call: Contact us
   # label on the "call" tile in the contact menu (under each phone number; Viber and WhatsApp keep their names)
   callHead: Call
@@ -375,10 +377,8 @@ contact:
   street: Popski Beach, 8260 Tsarevo, Bulgaria
   mapTitle: Map of Camping Tsarevo
   mapOpen: Open in Google Maps
-  # box over the drawn map: heading, button and note (the Google map loads only after the click)
-  mapHead: Map
-  mapShow: Show the map
-  mapNote: When shown, the map is loaded from Google, which receives your IP address and may use cookies.
+  # small note under the Google map
+  mapNote: The map is loaded from Google, which receives your IP address and may use cookies.
 
 # =====================================================================
 #  ACCOMMODATION CARDS (photo gallery + text), used on the pages above

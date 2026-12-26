@@ -1,8 +1,9 @@
 ---
+import Logo from './Logo.astro';
+import TopBanner from './TopBanner.astro';
 import { site } from '../data/site';
 import CallButton from './CallButton.astro';
 import LangSwitch from './LangSwitch.astro';
-import { asset } from '../data/base';
 import { getDict, pagePath, type Lang, type PageKey } from '../i18n';
 
 interface Props { lang: Lang; page: PageKey }
@@ -20,6 +21,7 @@ const labels: Record<string, string> = {
 };
 ---
 <div class="site-top">
+<TopBanner lang={lang} />
 <div class="topbar">
   <div class="ap-w">
     <span class="topbar-place">{d.place}</span>
@@ -33,7 +35,7 @@ const labels: Record<string, string> = {
 <header class="site-header">
   <div class="ap-w">
     <a class="brand" href={pagePath(lang)}>
-      <img src={asset('/logo-transparent.png')} alt="" width="50" height="46" />
+      <Logo width={50} height={46} />
       <span>{d.siteName}</span>
     </a>
     <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label={d.ui.menu} />

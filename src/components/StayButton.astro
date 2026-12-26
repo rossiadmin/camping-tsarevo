@@ -1,0 +1,21 @@
+---
+// Front-page button "Разгледайте настаняването" with a menu of three photo buttons: bungalows, hotel part, campers
+// (owner chose option B, 2026-12-26). Same <details> menu and direction script as CallButton.astro.
+import { cardImages } from '../data/photos';
+import { getDict, pagePath, type Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = getDict(lang);
+// same photos and order as the cards further down the front page
+const items = (['bungalows', 'apartments', 'campers'] as const).map((key, i) => ({ key, img: cardImages[i] }));
+---
+<details class="ap-call stay">
+  <summary class="ap-btn ap-sea">{d.home.btnStay}<span class="ap-call-chev" aria-hidden="true"></span></summary>
+  <div class="ap-call-menu">
+    <div class="stay-tiles">
+      {items.map(({ key, img }) => (
+        <a class="stay-tile" href={pagePath(lang, key)} style={`background-image:url("${img}")`}><span>{d.nav[key]}</span></a>
+      ))}
+    </div>
+  </div>
+</details>
